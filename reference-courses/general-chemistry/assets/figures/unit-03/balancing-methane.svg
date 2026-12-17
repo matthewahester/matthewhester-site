@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 384" width="680" height="384" role="img" aria-labelledby="t d">
+<title id="t">Balancing changes how many molecules, never which ones</title>
+<desc id="d">Two versions of methane burning. With one of each molecule the count is carbon 1 and 1, hydrogen 4 and 2, oxygen 2 and 3. With two oxygen and two water molecules the count is carbon 1 and 1, hydrogen 4 and 4, oxygen 4 and 4.</desc>
+<rect x="0.5" y="0.5" width="679" height="383" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Balancing changes how many molecules, never which ones</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Methane burning in oxygen</text>
+<text x="22.0" y="82.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" font-weight="bold">First attempt: one of each</text>
+<circle cx="51.1" cy="119.2" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="72.8" cy="119.2" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="51.1" cy="140.8" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="72.8" cy="140.8" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="62.0" cy="130.0" r="12.4" fill="#6a6862" stroke="#3b3935" stroke-width="0.9"/>
+<text x="62.0" y="190.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1c1b19" text-anchor="middle">CH<tspan dy="3.30" font-size="11.7">4</tspan></text>
+<circle cx="147.3" cy="130.0" r="11.5" fill="#c9525a" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="164.7" cy="130.0" r="11.5" fill="#c9525a" stroke="#3b3935" stroke-width="0.9"/>
+<text x="156.0" y="190.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1c1b19" text-anchor="middle">O<tspan dy="3.30" font-size="11.7">2</tspan></text>
+<circle cx="295.7" cy="130.0" r="11.5" fill="#c9525a" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="328.3" cy="130.0" r="11.5" fill="#c9525a" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="312.0" cy="130.0" r="12.4" fill="#6a6862" stroke="#3b3935" stroke-width="0.9"/>
+<text x="312.0" y="190.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1c1b19" text-anchor="middle">CO<tspan dy="3.30" font-size="11.7">2</tspan></text>
+<circle cx="398.1" cy="137.8" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="417.9" cy="137.8" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="408.0" cy="130.0" r="11.5" fill="#c9525a" stroke="#3b3935" stroke-width="0.9"/>
+<text x="408.0" y="190.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1c1b19" text-anchor="middle">H<tspan dy="3.30" font-size="11.7">2</tspan><tspan dy="-3.30">O</tspan></text>
+<text x="111.0" y="136.0" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1c1b19" text-anchor="middle">+</text>
+<text x="363.0" y="136.0" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1c1b19" text-anchor="middle">+</text>
+<line x1="212.0" y1="130.0" x2="254.0" y2="130.0" stroke="#1c1b19" stroke-width="2"/>
+<polygon points="262.0,130.0 252.0,134.6 252.0,125.4" fill="#1c1b19"/>
+<text x="508.0" y="96.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">left</text>
+<text x="558.0" y="96.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">right</text>
+<text x="466.0" y="118.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">C</text>
+<text x="508.0" y="118.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2f6d49" text-anchor="middle" font-weight="bold">1</text>
+<text x="558.0" y="118.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2f6d49" text-anchor="middle" font-weight="bold">1</text>
+<text x="586.0" y="118.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#2f6d49">equal</text>
+<text x="466.0" y="141.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">H</text>
+<text x="508.0" y="141.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#a3272f" text-anchor="middle" font-weight="bold">4</text>
+<text x="558.0" y="141.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#a3272f" text-anchor="middle" font-weight="bold">2</text>
+<text x="586.0" y="141.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a3272f">not equal</text>
+<text x="466.0" y="164.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">O</text>
+<text x="508.0" y="164.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#a3272f" text-anchor="middle" font-weight="bold">2</text>
+<text x="558.0" y="164.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#a3272f" text-anchor="middle" font-weight="bold">3</text>
+<text x="586.0" y="164.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#a3272f">not equal</text>
+<line x1="22.0" y1="212.0" x2="658.0" y2="212.0" stroke="#d8d5cc" stroke-width="1.2"/>
+<text x="22.0" y="234.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" font-weight="bold">Balanced</text>
+<circle cx="51.1" cy="271.1" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="72.8" cy="271.1" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="51.1" cy="292.9" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="72.8" cy="292.9" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="62.0" cy="282.0" r="12.4" fill="#6a6862" stroke="#3b3935" stroke-width="0.9"/>
+<text x="62.0" y="342.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1c1b19" text-anchor="middle">CH<tspan dy="3.30" font-size="11.7">4</tspan></text>
+<circle cx="147.3" cy="262.0" r="11.5" fill="#c9525a" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="164.7" cy="262.0" r="11.5" fill="#c9525a" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="147.3" cy="302.0" r="11.5" fill="#c9525a" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="164.7" cy="302.0" r="11.5" fill="#c9525a" stroke="#3b3935" stroke-width="0.9"/>
+<text x="156.0" y="342.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1c1b19" text-anchor="middle">2 O<tspan dy="3.30" font-size="11.7">2</tspan></text>
+<circle cx="295.7" cy="282.0" r="11.5" fill="#c9525a" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="328.3" cy="282.0" r="11.5" fill="#c9525a" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="312.0" cy="282.0" r="12.4" fill="#6a6862" stroke="#3b3935" stroke-width="0.9"/>
+<text x="312.0" y="342.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1c1b19" text-anchor="middle">CO<tspan dy="3.30" font-size="11.7">2</tspan></text>
+<circle cx="398.1" cy="269.8" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="417.9" cy="269.8" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="408.0" cy="262.0" r="11.5" fill="#c9525a" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="398.1" cy="309.8" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="417.9" cy="309.8" r="7.8" fill="#f7f5f0" stroke="#3b3935" stroke-width="0.9"/>
+<circle cx="408.0" cy="302.0" r="11.5" fill="#c9525a" stroke="#3b3935" stroke-width="0.9"/>
+<text x="408.0" y="342.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1c1b19" text-anchor="middle">2 H<tspan dy="3.30" font-size="11.7">2</tspan><tspan dy="-3.30">O</tspan></text>
+<text x="111.0" y="288.0" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1c1b19" text-anchor="middle">+</text>
+<text x="363.0" y="288.0" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#1c1b19" text-anchor="middle">+</text>
+<line x1="212.0" y1="282.0" x2="254.0" y2="282.0" stroke="#1c1b19" stroke-width="2"/>
+<polygon points="262.0,282.0 252.0,286.6 252.0,277.4" fill="#1c1b19"/>
+<text x="508.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">left</text>
+<text x="558.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">right</text>
+<text x="466.0" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">C</text>
+<text x="508.0" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2f6d49" text-anchor="middle" font-weight="bold">1</text>
+<text x="558.0" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2f6d49" text-anchor="middle" font-weight="bold">1</text>
+<text x="586.0" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#2f6d49">equal</text>
+<text x="466.0" y="293.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">H</text>
+<text x="508.0" y="293.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2f6d49" text-anchor="middle" font-weight="bold">4</text>
+<text x="558.0" y="293.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2f6d49" text-anchor="middle" font-weight="bold">4</text>
+<text x="586.0" y="293.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#2f6d49">equal</text>
+<text x="466.0" y="316.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">O</text>
+<text x="508.0" y="316.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2f6d49" text-anchor="middle" font-weight="bold">4</text>
+<text x="558.0" y="316.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2f6d49" text-anchor="middle" font-weight="bold">4</text>
+<text x="586.0" y="316.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#2f6d49">equal</text>
+<text x="22.0" y="372.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Dark, carbon. White, hydrogen. Red, oxygen. The table counts the atoms on each side.</text>
+</svg>

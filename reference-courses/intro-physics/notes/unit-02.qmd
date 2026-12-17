@@ -1,0 +1,233 @@
+# Unit 2: Motion in One Dimension
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as the free-fall acceleration are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+A physical therapist asks a patient to walk down a corridor, turn and come back. A small robot carries a package along a hallway, slows for a doorway and backs up when someone steps out. A cyclist pulls away from a traffic light. How could you describe any of these motions so precisely that someone who was not there could replay them?
+
+This unit answers four questions. How do you state where something is and how far it has moved, when it may turn around? What does "how fast" mean at one instant, rather than over a whole trip? How do you describe a change in velocity, including its direction? And how do you read all of this from a graph, where one picture holds the entire motion?
+
+### Why the description comes before the cause
+
+Physics splits the study of motion in two. First we describe it: where, how fast, and how quickly that changes. Then we explain it with forces. The split is worth keeping, because most early mistakes about forces are really mistakes about motion. If you believe that an object standing still for an instant has stopped accelerating, no force diagram will rescue the problem. So for three units we only describe, and in Unit 5 the causes arrive.
+
+The graph skills travel even further. The slope of a graph is a rate of change, and rates of change are everywhere: the rate at which a fever falls, a drug clears from the blood or a reservoir empties. Learn to read position and velocity graphs fluently and you can read all of those.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- set up an axis for motion along a line and state positions with signs;
+- tell displacement from distance traveled, and average velocity from average speed;
+- explain what velocity at an instant means, and find it as the slope of a tangent to a position-time graph;
+- calculate an acceleration, and say from the signs of velocity and acceleration whether an object is speeding up or slowing down;
+- read position, velocity and acceleration from position-time and velocity-time graphs;
+- sketch one kind of graph from the other.
+
+## Words we will use carefully
+
+- **Position, $x$.** Where an object is, measured from a chosen origin along a chosen axis. It can be negative.
+- **Displacement, $\Delta x$.** The change in position, $\Delta x = x_{\text{final}} - x_{\text{initial}}$. The sign gives the direction. The symbol $\Delta$ always means final minus initial.
+- **Distance traveled.** The total length of the path, never negative, and never smaller than the size of the displacement.
+- **Average velocity.** Displacement divided by the time it took. It has a sign.
+- **Average speed.** Distance traveled divided by the time it took. It has no sign.
+- **Instantaneous velocity, $v$.** The velocity at one moment, equal to the slope of the position-time graph there. When these notes say "velocity" alone, they mean this one.
+- **Speed.** The size of the instantaneous velocity, without its sign.
+- **Acceleration, $a$.** The rate at which velocity changes, in meters per second squared. It has a sign, and that sign is not the same thing as "speeding up" or "slowing down".
+
+## Position, displacement and velocity
+
+### Choosing an axis
+
+Before any number can describe a motion you have to make two choices: where zero is, and which way is positive. Both are up to you. On a corridor you might put zero at the door and count positive toward the window. Someone else could do the opposite, and every position and velocity would change sign while the motion stayed exactly the same.
+
+Because the choice is free, state it. A sentence such as "take the starting line as $x = 0$, with positive toward the finish" costs a few seconds and removes the most common source of sign errors. Once you have chosen, keep the choice for the whole problem.
+
+### Displacement is not distance
+
+Suppose a walker starts at $x = 2$ m, walks forward to 9 m, then turns around and stops at 5 m.
+
+![A walk from 2 m to 9 m and back to 5 m, with its distance and its displacement](../assets/figures/unit-02/distance-displacement.svg){fig-alt="Number line in meters. A walker goes from 2 m forward 7 m to 9 m, then back 4 m to 5 m. Distance traveled is 11 m; the displacement arrow runs from 2 m to 5 m and is +3 m."}
+
+The walker's feet covered $7 + 4 = 11$ m, which is the distance traveled. The displacement compares only the end points:
+
+$$\Delta x = x_{\text{final}} - x_{\text{initial}} = 5\ \mathrm{m} - 2\ \mathrm{m} = +3\ \mathrm{m}.$$
+
+The two differ whenever an object turns around. Displacement forgets the detour, and distance remembers it. Neither is better. A taxi meter needs the distance. Someone meeting you at the far end needs the displacement.
+
+### Average velocity and average speed
+
+Divide each of them by the time and you get two different averages. If that walk took 8.0 s,
+
+$$v_{\text{av}} = \frac{\Delta x}{\Delta t} = \frac{+3\ \mathrm{m}}{8.0\ \mathrm{s}} = +0.38\ \mathrm{m/s}, \qquad \text{average speed} = \frac{11\ \mathrm{m}}{8.0\ \mathrm{s}} = 1.4\ \mathrm{m/s}.$$
+
+The average velocity says that, over the whole interval, the walker's position advanced at 0.38 m/s. That is far below how fast the walker was moving for most of the walk, and the average speed is closer to what a spectator would describe. Swim one length of a pool and back and your average velocity is exactly zero, however hard you worked.
+
+### Velocity at an instant
+
+A speedometer shows a number at this moment, not over a trip. But a moment has no length, so how can anything be divided by it?
+
+The way out is to use shorter and shorter intervals. Take a cyclist who starts from rest and whose position is $x = 0.60\,t^2$, in meters with $t$ in seconds. What is the velocity at $t = 2$ s? Calculate average velocities that all begin there:
+
+| Interval | Displacement | Average velocity |
+|---|---|---|
+| 2 s to 6 s | 19.2 m | 4.8 m/s |
+| 2 s to 3 s | 3.0 m | 3.0 m/s |
+| 2 s to 2.5 s | 1.35 m | 2.7 m/s |
+| 2 s to 2.1 s | 0.246 m | 2.46 m/s |
+| 2 s to 2.01 s | 0.0241 m | 2.41 m/s |
+
+The averages settle toward 2.4 m/s. That settled value is the instantaneous velocity at 2 s. It is what the average becomes when the interval is too short for the velocity to change noticeably.
+
+On a graph the same idea is visible at a glance.
+
+![A chord gives an average velocity and a tangent gives an instantaneous one](../assets/figures/unit-02/average-instantaneous.svg){fig-alt="Position-time curve for a cyclist starting from rest. A dashed chord from 2 s to 6 s rises 19.2 m in 4.0 s, slope 4.8 m/s. A tangent touching the curve at 2 s has slope 2.4 m/s."}
+
+A chord drawn between two places on the curve has a slope equal to the average velocity over that interval. Slide the second place toward the first and the chord turns until it just touches the curve. That line is the tangent, and its slope is the velocity at that instant. Slope is rise over run, so its unit is the unit of position divided by the unit of time: meters per second. Checking the unit of a slope is a fast way to know what it means.
+
+There is a small pattern in this example that will be useful later. The tangent at 4 s, halfway through the interval from 2 s to 6 s, has a slope of 4.8 m/s, the same as the chord. When velocity changes steadily, the average velocity over an interval equals the velocity at the middle of it. Unit 3 uses that fact, and it fails when the change is not steady.
+
+## Acceleration
+
+### The rate at which velocity changes
+
+Acceleration does for velocity what velocity does for position:
+
+$$a = \frac{\Delta v}{\Delta t} = \frac{v_{\text{final}} - v_{\text{initial}}}{\Delta t}.$$
+
+A car that goes from rest to 27 m/s in 9.0 s has an average acceleration of $27/9.0 = 3.0$ m/s². Read the unit slowly, as "three meters per second, every second". After one second the car is moving 3.0 m/s faster, and after the next second another 3.0 m/s faster again.
+
+People often confuse a large velocity with a large acceleration. An airliner cruising at 240 m/s on a straight course has an acceleration of zero. A sprinter leaving the blocks at barely 1 m/s may be accelerating at 8 m/s². One number says how fast the position is changing. The other says how fast the velocity is changing. Neither tells you the other.
+
+### What the sign of an acceleration tells you
+
+Acceleration has a direction, and on a line the direction is a sign. A negative acceleration does not mean "slowing down". It means the velocity is changing toward the negative direction. Whether that makes the object faster or slower depends on which way it is already going.
+
+| Velocity | Acceleration | What the object does |
+|---|---|---|
+| + | + | moves forward, speeding up |
+| + | − | moves forward, slowing down |
+| − | − | moves backward, speeding up |
+| − | + | moves backward, slowing down |
+
+The rule behind the table is short. When velocity and acceleration have the same sign, the object speeds up. When they have opposite signs, it slows down. Imagine a car backing down a driveway, with positive pointing up the driveway. As it backs up faster and faster its velocity goes from 0 to −1 to −2 m/s. Each change is negative, so the acceleration is negative, and yet the car is speeding up.
+
+Everyday speech uses "acceleration" for speeding up and "deceleration" for slowing down. In these notes acceleration covers both, along with turning, and we let the signs say which.
+
+## Reading motion graphs
+
+### Position against time
+
+A position-time graph shows where an object is at every moment. Three things are worth looking for.
+
+- **The height** gives the position.
+- **The slope** gives the velocity. Steep means fast, level means stopped, and downhill means moving in the negative direction.
+- **The curving** shows acceleration. A straight line means a steady velocity. A line that bends upward, like a bowl, means positive acceleration, and one that bends downward, like a hilltop, means negative acceleration.
+
+### Velocity against time
+
+A velocity-time graph shows how fast and which way at every moment, and it must be read with different eyes.
+
+- **The height** gives the velocity. Above the time axis the object moves forward, and below it the object moves backward.
+- **The slope** gives the acceleration, in (m/s)/s.
+- **Crossing the axis** means the object reverses direction.
+
+A level line on this graph does not mean the object is at rest. It means the velocity is not changing. An object at rest is a line lying along the axis itself.
+
+The area between the curve and the axis carries meaning too. It is the displacement, and Unit 3 puts it to work.
+
+### One trip on both graphs
+
+The figure shows a delivery robot's trip along a hallway, drawn twice with the two time axes lined up.
+
+![One trip drawn as position against time and as velocity against time](../assets/figures/unit-02/position-velocity-graphs.svg){fig-alt="Stacked graphs of a robot's trip. A: speeding up from rest to 3.0 m/s by 4 s. B: steady to 8 s. C: slowing to a stop at 21 m by 10 s. D: backing up, reaching −2.0 m/s at 14 s and 17 m."}
+
+Follow one stretch at a time, moving your eyes between the graphs.
+
+- **A, 0 to 4 s.** The position curve bends upward as its slope grows. Below, the velocity climbs in a straight line from 0 to 3.0 m/s, so the acceleration is a steady $3.0/4 = +0.75$ m/s².
+- **B, 4 s to 8 s.** The position graph is a straight climb of 12 m in 4 s, which is 3.0 m/s. The velocity graph is level at 3.0, and the acceleration is zero.
+- **C, 8 s to 10 s.** The position curve still rises but flattens. The velocity falls from 3.0 m/s to 0 in 2 s, so $a = -1.5$ m/s². Velocity is positive and acceleration is negative, so the robot is slowing down.
+- **D, 10 s to 14 s.** The position curve turns downhill, because the robot is moving back. Velocity goes from 0 to −2.0 m/s, so $a = -0.50$ m/s². Both are negative now, so the robot is speeding up, backward.
+
+Look at the moment $t = 10$ s. The position graph is level for an instant and the velocity graph crosses zero, so the robot is at rest. But the velocity graph is not level there. It is on its way through zero, and the acceleration is not zero. Being at rest for an instant is not the same as staying at rest.
+
+### Getting one graph from the other
+
+To go from position to velocity, read slopes. Pick a few times, estimate the slope of the tangent at each, and plot those numbers. A straight stretch above becomes a level stretch below. A level stretch above becomes a stretch at zero below. A peak or a valley above becomes a crossing of the axis below.
+
+To go from velocity to position, work the other way. Start at the known position and draw a curve whose steepness follows the velocity: steep when the velocity is large, level when it is zero, downhill when it is negative. You also need the starting position, because a velocity graph says how the position changes but never where the motion began.
+
+## Worked example 1: a timed walk along a corridor
+
+A therapist times a patient in a corridor. Take $x = 0$ at the start, with positive away from the desk. The patient walks 12.0 m away in 10.0 s, stands still for 4.0 s, and walks 9.0 m back in 6.0 s. Find the velocity in each stretch, the average velocity and the average speed, and describe the position-time graph.
+
+**Step 1: list positions and times.** The patient is at 0 at $t = 0$, at 12.0 m at 10.0 s, still at 12.0 m at 14.0 s, and at $12.0 - 9.0 = 3.0$ m at 20.0 s.
+
+**Step 2: find the velocity in each stretch.**
+
+$$v_1 = \frac{12.0 - 0}{10.0} = +1.20\ \mathrm{m/s}, \qquad v_2 = \frac{12.0 - 12.0}{4.0} = 0, \qquad v_3 = \frac{3.0 - 12.0}{6.0} = -1.50\ \mathrm{m/s}.$$
+
+The patient came back faster than they went out, and in the negative direction.
+
+**Step 3: find the average velocity for the whole test.**
+
+$$v_{\text{av}} = \frac{\Delta x}{\Delta t} = \frac{3.0\ \mathrm{m} - 0}{20.0\ \mathrm{s}} = +0.15\ \mathrm{m/s}.$$
+
+**Step 4: find the average speed.** The path is $12.0 + 9.0 = 21.0$ m long, so the average speed is $21.0/20.0 = 1.05$ m/s.
+
+**Step 5: describe the graph.** It climbs in a straight line from 0 to 12.0 m, runs level from 10.0 s to 14.0 s, and then falls in a steeper straight line to 3.0 m at 20.0 s.
+
+**Checking the result.** The average speed lies between zero and the fastest stretch, 1.50 m/s, as an average must. Notice that it is not the average of the three speeds. Averaging 1.20, 0 and 1.50 gives 0.90 m/s, which is wrong because the stretches lasted different times. Total distance over total time is always safe. Notice also which number is useful. A therapist following a patient's recovery cares about the 1.20 and the 1.50 m/s, not about the 0.15 m/s.
+
+## Worked example 2: reading a trip from its velocity graph
+
+Use the lower graph in the figure of the robot's trip to find the robot's velocity at 2 s, 9 s and 12 s. Say whether it is speeding up or slowing down at each of those times. Then find when and where it turns around.
+
+**Step 1: read the velocities.** At 2 s the line is halfway up its climb from 0 to 3.0 m/s, so $v = +1.5$ m/s. At 9 s it is halfway down from 3.0 m/s to 0, so again $v = +1.5$ m/s. At 12 s it is halfway from 0 to −2.0 m/s, so $v = -1.0$ m/s.
+
+**Step 2: find the acceleration at each time from the slope there.**
+
+$$a_{2\,\mathrm{s}} = \frac{3.0 - 0}{4 - 0} = +0.75\ \mathrm{m/s^2}, \quad a_{9\,\mathrm{s}} = \frac{0 - 3.0}{10 - 8} = -1.5\ \mathrm{m/s^2}, \quad a_{12\,\mathrm{s}} = \frac{-2.0 - 0}{14 - 10} = -0.50\ \mathrm{m/s^2}.$$
+
+**Step 3: compare the signs.** At 2 s both are positive, so the robot is speeding up. At 9 s they are opposite, so it is slowing down. At 12 s both are negative, so it is speeding up while it moves backward.
+
+**Step 4: find the turning place.** The robot reverses where the velocity crosses zero, at 10 s. To see where in the hallway that is, read the upper graph at 10 s: 21 m from the start. Unit 3 will show how to get the same number from the lower graph alone.
+
+**Checking the result.** The times 2 s and 9 s have the same velocity and opposite behavior. That is the lesson of this example. The velocity at an instant cannot tell you whether an object is speeding up. You need the slope as well. As a second check, compare steepness with size. The line falls most steeply between 8 s and 10 s, and that is where we found the largest acceleration.
+
+### The same reasoning in a new setting: a fever chart
+
+A hospital chart records a patient's temperature. It rises from 37.0 °C to 39.1 °C in the first 3.0 h, stays level until 7.0 h, then falls to 37.3 °C by 13.0 h after medicine is given. Nothing on this chart moves, but slopes still tell the story.
+
+$$\frac{39.1 - 37.0}{3.0\ \mathrm{h}} = +0.70\ \mathrm{{}^\circ C/h}, \qquad 0, \qquad \frac{37.3 - 39.1}{6.0\ \mathrm{h}} = -0.30\ \mathrm{{}^\circ C/h}.$$
+
+The height of the graph is the temperature, and the slope is how fast it is changing. A nurse who asks "is the patient hot?" is reading the height. One who asks "is the patient getting better?" is reading the slope. At 8 h the temperature was still high, but the slope had turned negative, so the answer to the second question was already yes. That is the same distinction as the one between position and velocity, and between velocity and acceleration. In each case one quantity tells you where things stand and the other tells you where they are heading.
+
+## A misreading to avoid
+
+It is natural to see a graph as a picture of the scene. A position-time graph that rises and then falls looks like a hill, and many people describe it as someone walking up a hill and down the other side. But the horizontal axis is time, not distance along the ground. The curve says that the position grew and then shrank. The person walked away along a level corridor, stopped and came back. There was no hill.
+
+The cure is a habit: read both axis labels, with their units, before you look at the curve. Then describe the motion in words, in order, starting at time zero. If your description mentions going "up" when nobody climbed, look at the axes again.
+
+A close relative of this misreading is the belief that zero velocity means zero acceleration. Look once more at the robot at 10 s. Its velocity is zero for an instant, but its velocity graph passes straight through the axis without leveling off. If the acceleration had become zero at that moment and stayed zero, the robot would have stopped for good. Something has to be changing for a motion to reverse, and that something is the velocity.
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. State your positive direction first.
+
+1. A swimmer covers one length of a 50.0 m pool in 28.0 s and the return length in 32.0 s. Find the average speed and the average velocity for the whole swim. One of them should come out to be exactly zero. Explain which, and why that is not a mistake.
+2. A car is moving at −18 m/s. Four seconds later it is moving at −6 m/s. Find its average acceleration. The result should be positive. Is the car speeding up or slowing down, and which way is it moving?
+3. An object's position is $x = 1.5\,t^2$, in meters with $t$ in seconds. Calculate its average velocity from 2 s to 3 s, from 2 s to 2.1 s, and from 2 s to 2.01 s. What value are they settling toward? Draw the curve and the tangent whose slope you have found.
+4. An elevator starts from rest, speeds up steadily to 3.0 m/s upward in 2.0 s, moves steadily for 6.0 s, then slows steadily to a stop in 3.0 s. Sketch its velocity-time graph and find the acceleration in each stretch. Below it, sketch the shape of the position-time graph. Where is the position graph steepest?
+5. Find a graph from outside this course, such as a battery level, a bank balance or a river height, and describe one stretch of it twice: once using its height and once using its slope, with units for both.
+
+## Where to read more
+
+These notes are the reading for this unit. If graphs still feel slippery, go back to the section on one trip drawn on both graphs, cover the lower one with your hand, and predict it from the upper one. The companion lab, [Lab 1: Cart on an Inclined Track](../labs/unit-02.qmd), uses the same skills on motion-sensor readings: you will read a cart's acceleration from the slope of a velocity-time plot. For units, slopes as rates and how many digits to keep, return to [Unit 1](unit-01.qmd).
+
+## Where this goes next
+
+You can now describe a motion from its graphs. [Unit 3](unit-03.qmd) looks at the most useful special case, in which the acceleration stays the same. Then the velocity graph is a straight line, the area under it can be worked out with a rectangle and a triangle, and a few short equations let you predict where an object will be without drawing anything. Objects falling near Earth's surface are the most important example, and they hold a surprise about heavy and light things.

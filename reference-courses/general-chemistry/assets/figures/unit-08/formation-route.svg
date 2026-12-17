@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 424" width="680" height="424" role="img" aria-labelledby="t d">
+<title id="t">Formation values measure every compound from the same zero</title>
+<desc id="d">Enthalpy levels measured from the elements at zero. Calcium carbonate lies at −1207.6 kJ and calcium oxide plus carbon dioxide at −1028.4 kJ. Going from the first to the second climbs 179.2 kJ.</desc>
+<rect x="0.5" y="0.5" width="679" height="423" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Formation values measure every compound from the same zero</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Heating limestone to make lime: CaCO<tspan dy="2.86" font-size="11">3</tspan><tspan dy="-2.86"> → CaO + CO</tspan><tspan dy="2.86" font-size="11">2</tspan></text>
+<line x1="86.0" y1="92.9" x2="648.0" y2="92.9" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="81.0" y1="92.9" x2="86.0" y2="92.9" stroke="#6b6862" stroke-width="1"/>
+<text x="77.0" y="97.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0</text>
+<line x1="86.0" y1="135.8" x2="648.0" y2="135.8" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="81.0" y1="135.8" x2="86.0" y2="135.8" stroke="#6b6862" stroke-width="1"/>
+<text x="77.0" y="140.4" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">−200</text>
+<line x1="86.0" y1="178.8" x2="648.0" y2="178.8" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="81.0" y1="178.8" x2="86.0" y2="178.8" stroke="#6b6862" stroke-width="1"/>
+<text x="77.0" y="183.4" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">−400</text>
+<line x1="86.0" y1="221.7" x2="648.0" y2="221.7" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="81.0" y1="221.7" x2="86.0" y2="221.7" stroke="#6b6862" stroke-width="1"/>
+<text x="77.0" y="226.3" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">−600</text>
+<line x1="86.0" y1="264.6" x2="648.0" y2="264.6" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="81.0" y1="264.6" x2="86.0" y2="264.6" stroke="#6b6862" stroke-width="1"/>
+<text x="77.0" y="269.2" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">−800</text>
+<line x1="86.0" y1="307.6" x2="648.0" y2="307.6" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="81.0" y1="307.6" x2="86.0" y2="307.6" stroke="#6b6862" stroke-width="1"/>
+<text x="77.0" y="312.2" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">−1000</text>
+<line x1="86.0" y1="350.5" x2="648.0" y2="350.5" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="81.0" y1="350.5" x2="86.0" y2="350.5" stroke="#6b6862" stroke-width="1"/>
+<text x="77.0" y="355.1" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">−1200</text>
+<line x1="86.0" y1="80.0" x2="86.0" y2="372.0" stroke="#6b6862" stroke-width="1.3"/>
+<text x="31.5" y="226.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 31.5 226.0)">Enthalpy (kJ)</text>
+<line x1="102.9" y1="92.9" x2="631.1" y2="92.9" stroke="#1c1b19" stroke-width="2.6"/>
+<text x="367.0" y="112.9" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">the elements: Ca(<tspan font-style="italic">s</tspan>) + C(<tspan font-style="italic">s</tspan>) + 3/2 O<tspan dy="3.19" font-size="11.3">2</tspan><tspan dy="-3.19">(</tspan><tspan font-style="italic">g</tspan>)</text>
+<line x1="102.9" y1="352.2" x2="423.2" y2="352.2" stroke="#1c1b19" stroke-width="2.6"/>
+<text x="260.2" y="371.2" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">CaCO<tspan dy="3.19" font-size="11.3">3</tspan><tspan dy="-3.19">(</tspan><tspan font-style="italic">s</tspan>), limestone</text>
+<line x1="327.7" y1="313.7" x2="631.1" y2="313.7" stroke="#1c1b19" stroke-width="2.6"/>
+<text x="440.1" y="303.7" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">CaO(<tspan font-style="italic">s</tspan>) + CO<tspan dy="3.19" font-size="11.3">2</tspan><tspan dy="-3.19">(</tspan><tspan font-style="italic">g</tspan>)</text>
+<line x1="153.4" y1="95.9" x2="153.4" y2="338.8" stroke="#2a5d7b" stroke-width="3.2"/>
+<polygon points="153.4,349.2 147.5,336.2 159.4,336.2" fill="#2a5d7b"/>
+<text x="165.4" y="213.1" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2a5d7b" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−1207.6 kJ</text>
+<line x1="569.3" y1="95.9" x2="569.3" y2="300.3" stroke="#7d5a0e" stroke-width="3.2"/>
+<polygon points="569.3,310.7 563.3,297.7 575.3,297.7" fill="#7d5a0e"/>
+<text x="557.3" y="193.8" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#7d5a0e" text-anchor="end" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−634.9 − 393.5</text>
+<text x="557.3" y="212.8" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#7d5a0e" text-anchor="end" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">= −1028.4 kJ</text>
+<line x1="375.4" y1="349.2" x2="375.4" y2="326.3" stroke="#9a4524" stroke-width="3.4"/>
+<polygon points="375.4,316.7 380.9,328.7 369.9,328.7" fill="#9a4524"/>
+<text x="387.4" y="336.6" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#9a4524" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Δ<tspan font-style="italic">H</tspan> = +179.2 kJ</text>
+<text x="22.0" y="410.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19">Δ<tspan font-style="italic">H</tspan> = (products) − (reactants) = −1028.4 − (−1207.6) = +179.2 kJ</text>
+</svg>

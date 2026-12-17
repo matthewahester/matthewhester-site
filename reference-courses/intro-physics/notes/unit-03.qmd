@@ -1,0 +1,233 @@
+# Unit 3: Constant-Acceleration Kinematics and Free Fall
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as the free-fall acceleration are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+A driver sees a fallen tree across the road and hits the brakes. Will the car stop in time? A ball leaves your hand going straight up. How high will it get, and when will it come back? In both cases something about the motion is simple: the velocity changes by the same amount in every second. When that is true, you can calculate the whole future of the motion from a few starting numbers.
+
+This unit answers four questions. What does a motion with constant acceleration look like on a graph, and what equations come out of that graph? How do you choose the right equation for a problem? What happens when the only influence on an object is gravity? And why does a heavy object fall no faster than a light one?
+
+### Why one special case deserves a whole unit
+
+Real accelerations vary. A car does not brake perfectly evenly, and a falling leaf flutters. But constant acceleration is close enough to the truth often enough that it is the first thing an engineer, an accident investigator or a sports scientist tries. Near Earth's surface, gravity gives every falling object very nearly the same constant acceleration. Steady braking, a cart rolling down a ramp and a train leaving a station all come close.
+
+It is also the case in which every step can be seen. You will not need calculus here, because the area under a straight line can be cut into a rectangle and a triangle. Each equation below is one of those shapes written in symbols, and if you remember the picture you can rebuild the equation.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- get a displacement from the area under a velocity-time graph, counting area below the axis as negative;
+- explain where each constant-acceleration equation comes from on that graph;
+- list the known and unknown quantities in a problem and choose the equation that connects them;
+- solve problems with two stages, such as reacting and then braking;
+- treat vertical free fall with one acceleration for the way up, the top and the way down;
+- explain why free-fall acceleration does not depend on mass, and when air resistance spoils that rule.
+
+## Words we will use carefully
+
+- **Constant acceleration.** Velocity changes by equal amounts in equal times, so the velocity-time graph is a straight line.
+- **Initial velocity, $v_0$.** The velocity at $t = 0$, the moment you choose to start the clock. The initial position is $x_0$.
+- **Final velocity, $v$.** The velocity at the later time $t$ you are interested in. It is "final" only for the stretch you are studying.
+- **Area under the graph.** The area between a velocity-time graph and the time axis. Its unit is (m/s)(s), or meters, because it is a displacement.
+- **Free fall.** Motion with gravity as the only influence. A ball on its way up is in free fall too.
+- **Free-fall acceleration, $g$.** The size of the acceleration of any object in free fall near Earth's surface, 9.80 m/s². The symbol $g$ is always positive, and the sign comes from your choice of axis.
+- **Reaction distance and braking distance.** How far a vehicle travels before the brakes act, and how far it travels while they act.
+
+## From a graph to the equations
+
+### Velocity: a straight line
+
+If the acceleration is constant, the velocity-time graph is a straight line that starts at $v_0$ and has slope $a$. After a time $t$ the velocity has changed by $at$, so
+
+$$v = v_0 + at.$$
+
+This is the definition of acceleration rearranged, with the clock started at zero. Read it as a sentence: the velocity now is the velocity at the start plus what the acceleration has added since.
+
+### Displacement: the area under the line
+
+At a steady velocity the displacement is velocity times time, which is the area of a rectangle under the graph. When the velocity changes, imagine cutting the time into many thin strips. Within each strip the velocity hardly changes, so each strip's displacement is the area of a thin rectangle. Adding all the strips gives the whole area under the line, whatever the line's shape.
+
+![The area under a velocity-time line splits into a rectangle and a triangle](../assets/figures/unit-03/area-under-velocity.svg){fig-alt="Velocity rising in a straight line from 4.0 to 10.0 m/s over 3.0 s. The area below splits into a rectangle of 12.0 m and a triangle of 9.0 m, a displacement of 21.0 m."}
+
+For a straight line the area is easy. In the figure, an object moving at 4.0 m/s speeds up at 2.0 m/s² for 3.0 s. The rectangle has height $v_0$ and width $t$, so its area is $v_0 t = 12.0$ m. That is how far the object would have gone without accelerating. The triangle has width $t$ and height $at$, so its area is $\tfrac12 (t)(at) = \tfrac12 a t^2 = 9.0$ m. That is the extra distance gained by speeding up. Together,
+
+$$x - x_0 = v_0 t + \tfrac12 a t^2.$$
+
+You can find the same area another way. The line's average height is halfway between its two ends, so the displacement is the average velocity times the time:
+
+$$x - x_0 = \tfrac12 (v_0 + v)\,t.$$
+
+In the figure the average velocity is 7.0 m/s, and $7.0 \times 3.0 = 21.0$ m, as before. This "halfway" average works only because the graph is a straight line. It fails when the acceleration changes.
+
+Area below the time axis counts as negative, because there the velocity is negative and the object is moving backward. If the areas above and below are equal, the object ends where it began.
+
+### The equation without time
+
+Sometimes nobody tells you the time and you do not care. From the velocity equation, $t = (v - v_0)/a$. Put that into the average-velocity form:
+
+$$x - x_0 = \tfrac12 (v_0 + v)\,\frac{v - v_0}{a} = \frac{v^2 - v_0^2}{2a}.$$
+
+Rearranged, it becomes the third workhorse of this unit:
+
+$$v^2 = v_0^2 + 2a\,(x - x_0).$$
+
+It contains squares of velocity, and that has consequences. Set the final velocity to zero and the stopping distance is $v_0^2/(2|a|)$. Twice the speed means four times the distance.
+
+### Choosing an equation
+
+Five quantities describe a stretch of constant-acceleration motion: displacement, initial velocity, final velocity, acceleration and time. Each equation leaves one of them out.
+
+| Equation | Leaves out |
+|---|---|
+| $v = v_0 + at$ | displacement |
+| $x - x_0 = v_0 t + \tfrac12 a t^2$ | final velocity |
+| $x - x_0 = \tfrac12(v_0 + v)t$ | acceleration |
+| $v^2 = v_0^2 + 2a(x - x_0)$ | time |
+
+Only the initial velocity appears in all four. If that is the quantity you neither know nor want, use two of the equations together.
+
+The table gives a reliable method.
+
+1. Draw the axis and mark the positive direction and the origin.
+2. List the five quantities. Write in the three you know, with signs, and put a question mark beside the one you want.
+3. One quantity is neither known nor wanted. Use the equation that leaves it out.
+4. Solve in symbols first, then put in numbers with units.
+5. Ask whether the sign and the size make sense.
+
+Hidden information matters in step 2. "Starts from rest" means $v_0 = 0$. "Comes to a stop" means $v = 0$. "Dropped" means $v_0 = 0$, but "thrown" does not. If the acceleration changes partway through, as it does when a driver first reacts and then brakes, treat the motion as two stages. The final velocity of the first stage is the initial velocity of the second.
+
+## Free fall
+
+### One acceleration for the whole flight
+
+Let go of a ball and gravity pulls it down. Its velocity grows by 9.80 m/s for every second it falls. Throw the ball upward and gravity still changes its velocity by 9.80 m/s downward every second. On the way up that change makes the ball slower, and on the way down it makes the ball faster. The acceleration never changes.
+
+In these notes up is positive for vertical motion unless a problem says otherwise, so the acceleration is $a = -g = -9.80$ m/s². The equations become
+
+$$v = v_0 - gt, \qquad y - y_0 = v_0 t - \tfrac12 g t^2, \qquad v^2 = v_0^2 - 2g\,(y - y_0).$$
+
+The value 9.80 m/s² is an average for Earth's surface. It varies from about 9.78 at the equator to 9.83 at the poles, a difference far too small to matter in this course.
+
+![Height and velocity of a ball thrown straight up at 14.7 m/s](../assets/figures/unit-03/throw-up-graphs.svg){fig-alt="Stacked graphs for a ball thrown up at 14.7 m/s: height peaks at 11.0 m at 1.50 s and returns to zero at 3.00 s; velocity falls along one straight line from +14.7 to −14.7 m/s, through zero at the top."}
+
+Look at the lower graph first. It is a single straight line with slope −9.80 m/s². There is no kink at the top and no separate rule for going up and coming down. The velocity passes through zero at 1.50 s and keeps changing. That is why the ball does not hang there. It is at rest for an instant, and its acceleration at that instant is the same −9.80 m/s² as always.
+
+The graphs also show a symmetry. The ball takes 1.50 s to rise and 1.50 s to fall back. At any height it has the same speed going up as coming down, with the opposite sign, and it returns to your hand at 14.7 m/s, the speed it left with. The third equation says the same thing: put $y = y_0$ and you get $v^2 = v_0^2$.
+
+### When an equation offers two times
+
+Ask when the ball in the figure is 9.0 m above your hand and you get a quadratic equation, $9.0 = 14.7t - 4.90t^2$, with two results:
+
+$$t = \frac{14.7 \pm \sqrt{(14.7)^2 - 4(4.90)(9.0)}}{2(4.90)} = \frac{14.7 \pm 6.3}{9.80} = 0.86\ \mathrm{s}\ \text{or}\ 2.14\ \mathrm{s}.$$
+
+Both are real. The ball passes that height once on the way up and once on the way down, and the two times lie equally far on either side of 1.50 s. The question decides which one you want, so read it again before you choose.
+
+Sometimes one of the two times is negative. It describes where the object would have been before the clock started, if it had been moving the same way then. Usually it was sitting in someone's hand, so you set that time aside. Setting it aside is a decision about the situation, not a rule of algebra, and it deserves a few words in your work. If the number under the square root is negative, there is no real time at all. The equation is telling you that the ball never gets that high.
+
+### Why mass does not matter
+
+Drop a bunch of keys and a heavy dictionary together, flat side down, and they land together. Most people expect the dictionary to win, because it is pulled harder. It is pulled harder. So why does it not fall faster?
+
+![A 0.50 kg ball and a 5.0 kg ball fall side by side](../assets/figures/unit-03/two-balls-falling.svg){fig-alt="Two balls, 0.50 kg and 5.0 kg, drawn every 0.20 s of fall. Both have fallen 0.20, 0.78, 1.76 and 3.14 m at the same times and have the same speeds. Weight over mass is 9.8 N per kilogram for both."}
+
+Two effects of mass are at work, and they cancel exactly. A ball with ten times the mass is pulled down by gravity ten times as strongly. It is also ten times as hard to accelerate, because mass is what resists a change in velocity. Ten times the pull on ten times the resistance gives the same acceleration. Unit 5 will put this in symbols: the pull is $mg$, the resistance is $m$, and dividing one by the other leaves $g$ with no mass in it.
+
+So the spacing in the figure depends only on the time. Starting from rest, the distance fallen is $\tfrac12 g t^2$: 0.20 m after 0.20 s, 0.78 m after 0.40 s, 1.76 m after 0.60 s. In equal times the ball covers distances in the ratio 1 to 3 to 5 to 7, because its average velocity in each interval is higher than in the one before.
+
+On the Moon there is no air. In 1971 the astronaut David Scott dropped a hammer and a feather there at the same moment, on camera, and they landed together. They fell more slowly than they would have here, because the Moon's free-fall acceleration is about 1.62 m/s², but they fell together.
+
+### When the air matters
+
+On Earth a feather loses to a hammer because the air pushes back on both. The push depends on speed, size and shape rather than on mass, so it can nearly balance the tiny weight of a feather while hardly troubling the hammer. As an object falls faster the air's push grows, until it balances the weight and the velocity stops changing. That steady value is called the terminal velocity. It is around 55 m/s for a skydiver lying flat and roughly 9 m/s for a large raindrop.
+
+For compact, dense objects falling a few meters, ignoring the air changes the result by about a percent or less. In this course you may ignore air resistance unless a problem tells you otherwise, and you should say that you are doing so.
+
+## Worked example 1: will the car stop in time?
+
+A car travels at 25.0 m/s, about 90 km/h, when the driver sees a fallen tree 60.0 m ahead. It takes 0.75 s for the driver's foot to reach the brake, and then the car slows at 7.0 m/s². Does it stop in time? If not, how fast is it moving when it reaches the tree?
+
+![Reaction and braking distances at three speeds](../assets/figures/unit-03/stopping-distance.svg){fig-alt="Stopping distances with a 0.75 s reaction and 7.0 m/s² braking. At 10 m/s: 7.5 + 7.1 = 14.6 m. At 20 m/s: 15.0 + 28.6 = 43.6 m. At 30 m/s: 22.5 + 64.3 = 86.8 m."}
+
+**Step 1: split the motion into stages.** During the reaction time the velocity is constant. During braking the acceleration is constant. Take the direction of travel as positive, so the braking acceleration is −7.0 m/s².
+
+**Step 2: find the reaction distance.**
+
+$$x_1 = (25.0\ \mathrm{m/s})(0.75\ \mathrm{s}) = 18.75\ \mathrm{m}.$$
+
+Nearly a third of the available road is gone before the car begins to slow.
+
+**Step 3: find the braking distance.** The time is neither known nor wanted, so use the equation without time, with $v = 0$:
+
+$$x_2 = \frac{v^2 - v_0^2}{2a} = \frac{0 - (25.0)^2}{2(-7.0)} = 44.6\ \mathrm{m}.$$
+
+**Step 4: compare.** The car needs $18.75 + 44.6 = 63.4$ m and has 60.0 m. It does not stop in time.
+
+**Step 5: find the speed at the tree.** The braking stage now covers only $60.0 - 18.75 = 41.25$ m:
+
+$$v^2 = (25.0)^2 + 2(-7.0)(41.25) = 625 - 577.5 = 47.5\ \mathrm{m^2/s^2}, \qquad v = 6.9\ \mathrm{m/s}.$$
+
+**Checking the result.** The units work, because (m/s²)(m) is m²/s². The size may surprise you: the car was only 3.4 m short of stopping, and yet it hits at 6.9 m/s, about 25 km/h. The squares explain it. The last few meters of braking remove a large share of the speed, because the car covers them slowly and so spends a long time on them. The bar chart makes the other half of the point. From 10 to 20 m/s the reaction distance doubles and the braking distance grows fourfold.
+
+## Worked example 2: a ball thrown up from a balcony
+
+A ball is thrown straight up at 9.00 m/s from a balcony 12.0 m above the ground. It just misses the railing on the way down. How high does it go, when does it hit the ground, and how fast is it moving then?
+
+**Step 1: choose the axis.** Let $y = 0$ at the ground, with up positive. Then $y_0 = 12.0$ m, $v_0 = +9.00$ m/s and $a = -9.80$ m/s² for the entire flight.
+
+**Step 2: find the highest point.** There $v = 0$. Time is neither known nor wanted, so
+
+$$y - y_0 = \frac{v^2 - v_0^2}{2a} = \frac{0 - (9.00)^2}{2(-9.80)} = 4.13\ \mathrm{m}.$$
+
+The ball rises 4.13 m above the balcony, to $12.0 + 4.13 = 16.1$ m above the ground.
+
+**Step 3: find the velocity at the ground.** Go straight from the throw to the ground in one step, with $y - y_0 = 0 - 12.0 = -12.0$ m:
+
+$$v^2 = (9.00)^2 + 2(-9.80)(-12.0) = 81.0 + 235.2 = 316.2\ \mathrm{m^2/s^2}.$$
+
+The square root is $\pm 17.8$ m/s. The ball is moving down, so $v = -17.8$ m/s.
+
+**Step 4: find the time.** Now the velocity equation has only one unknown:
+
+$$t = \frac{v - v_0}{a} = \frac{-17.8 - 9.00}{-9.80} = 2.73\ \mathrm{s}.$$
+
+**Checking the result.** Put the time back into the equation that has not been used: $9.00(2.73) - \tfrac12(9.80)(2.73)^2 = 24.6 - 36.5 = -11.9$ m, which matches −12.0 m within rounding. The time makes sense too. The ball needs 0.92 s to reach the top and 1.81 s to fall 16.1 m, and those add to 2.73 s. Notice that no separate calculation was needed for the way up and the way down. One acceleration, one equation and careful signs handled the whole flight. If you had taken the positive square root in step 3, the time would have come out as $-0.90$ s, a moment before the ball was thrown, and that would have told you to look again at the sign.
+
+### The same reasoning in a new setting: timing a reaction with a ruler
+
+You can measure a reaction time with nothing but a ruler. A friend holds a 30 cm ruler upright with the zero mark level with your open fingers, then lets go without warning. You catch it as fast as you can, and it has fallen 18.0 cm. How long did you take?
+
+The ruler starts from rest and falls freely, so with down as positive this time,
+
+$$d = \tfrac12 g t^2 \quad\text{gives}\quad t = \sqrt{\frac{2d}{g}} = \sqrt{\frac{2(0.180\ \mathrm{m})}{9.80\ \mathrm{m/s^2}}} = 0.192\ \mathrm{s}.$$
+
+Nothing here looks like a car or a balcony, but it is the same equation. Its square root has a practical side. If your fingers close 1.0 cm later, at 19.0 cm, the time comes out as 0.197 s, a change of only 5 thousandths of a second. The ruler therefore measures a short time quite finely. It also shows why the 0.75 s in the braking example is longer than 0.19 s: a driver has to notice, decide and move a foot, while you were already waiting for the drop.
+
+## A misreading to avoid
+
+"Heavier things fall faster" is one of the most durable beliefs in physics, and everyday life seems to support it. A stone beats a leaf every time. The evidence is real, but the explanation is wrong. The leaf loses because of the air, not because of its small mass. Crumple a sheet of paper into a tight ball and drop it beside a flat sheet. The mass has not changed at all, and the crumpled one wins easily.
+
+There is an argument that needs no experiment. Suppose heavy objects did fall faster. Tie a light stone to a heavy one with a string. The light stone, falling more slowly, should hold the heavy one back, so the pair should fall more slowly than the heavy stone alone. But the pair together is heavier than the heavy stone, so it should fall faster. Both conclusions cannot be true. The only way out is that the two stones fall alike in the first place.
+
+When you meet a falling-object problem, then, do not ask for the mass. If a problem gives you one, it may be there for another part of the question, or to see whether you know you do not need it.
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. List the five quantities before you choose an equation.
+
+1. An airliner must reach 70.0 m/s to take off and gains speed at 2.50 m/s². How much runway does it use, and how long does the run take? The distance should be just under 1 km.
+2. A stone dropped into a dry well is heard to hit bottom after 2.4 s. How deep is the well? Sound itself takes a little time to come back up. Does ignoring that make your depth too large or too small?
+3. A volleyball player is off the ground for 0.60 s in a vertical jump. With what speed did the player leave the floor, and how far did the player's body rise? Use the symmetry of the flight. The rise should be a bit less than half a meter.
+4. In thick fog a driver can see 30 m ahead. With a reaction time of 0.75 s and braking at 7.0 m/s², what is the highest speed from which the car can stop within that distance? You will need to solve a quadratic equation. The result should be just under 16 m/s.
+5. The velocity of a cart changes steadily from −6.0 m/s to +6.0 m/s in 4.0 s. Draw its velocity-time graph. Find the acceleration and the displacement from the graph alone, and describe in words what the cart does.
+
+## Where to read more
+
+These notes are the reading for this unit. If an equation feels like something to memorize, go back to the figure that splits the area into a rectangle and a triangle, and write the equation from the picture. The [Unit 2 notes](unit-02.qmd) cover slopes and signs, and [Lab 1](../labs/unit-02.qmd) gives you readings from a cart whose acceleration really is nearly constant, so that you can test a straight-line velocity graph for yourself.
+
+## Where this goes next
+
+Everything so far has happened on one line. [Unit 4](unit-04.qmd) lets an object move sideways and up and down at the same time. The good news is that nothing new is needed for either direction: horizontal motion and vertical motion each follow the equations of this unit, with their own velocities and their own accelerations, and only the clock is shared. After that, [Unit 5](unit-05.qmd) explains where accelerations come from, and the argument about why mass drops out of free fall gets its proper form.

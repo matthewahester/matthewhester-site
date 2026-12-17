@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" role="img" aria-labelledby="t d">
+  <title id="t">Adding up the work on a dragged crate</title>
+  <desc id="d">Bars of the work done on a crate dragged 6.00 meters: the rope plus 624 joules, the weight 0, the normal force 0, friction minus 420 joules, and the net work plus 204 joules.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="379" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Adding up the work on a dragged crate</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">A 25.0 kg crate dragged 6.00 m: rope 120 N at 30.0°, friction 70.0 N</text>
+  <line x1="84" y1="299.21" x2="648" y2="299.21" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="84" y1="260.73" x2="648" y2="260.73" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="84" y1="222.24" x2="648" y2="222.24" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="84" y1="183.76" x2="648" y2="183.76" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="84" y1="145.27" x2="648" y2="145.27" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="84" y1="106.79" x2="648" y2="106.79" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="84" y1="222.24" x2="648" y2="222.24" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="84" y1="76" x2="84" y2="330" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="76" y="303.21" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">−400</text>
+  <text x="76" y="264.73" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">−200</text>
+  <text x="76" y="226.24" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="76" y="187.76" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">200</text>
+  <text x="76" y="149.27" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">400</text>
+  <text x="76" y="110.79" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">600</text>
+  <text x="28" y="203" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 28 203)">work (J)</text>
+  <rect x="106.4" y="102.27" width="68" height="119.98" rx="2" fill="#1f6fc4" class="ok"/>
+  <text x="140.4" y="93.27" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">+624 J</text>
+  <text x="140.4" y="352" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">rope</text>
+  <text x="253.2" y="213.24" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">0</text>
+  <text x="253.2" y="352" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">weight</text>
+  <text x="366" y="213.24" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">0</text>
+  <text x="366" y="352" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">normal force</text>
+  <rect x="444.8" y="222.24" width="68" height="80.82" rx="2" fill="#c4571f" class="ok"/>
+  <text x="478.8" y="321.06" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">−420 J</text>
+  <text x="478.8" y="352" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">friction</text>
+  <rect x="557.6" y="183.08" width="68" height="39.16" rx="2" fill="#00876c" class="ok"/>
+  <text x="591.6" y="174.08" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">+204 J</text>
+  <text x="591.6" y="352" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">net work</text>
+  <line x1="535.2" y1="87.55" x2="535.2" y2="322.3" stroke="#8a8780" stroke-width="1.2" stroke-dasharray="4 4"/>
+</svg>

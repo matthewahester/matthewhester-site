@@ -1,0 +1,27 @@
+# Syllabus summary
+
+## Course identity
+
+General Chemistry I (SYN-CHEM-1402) — 3 credits.
+
+## Purpose
+
+Emphasis is on stoichiometric and dimensional reasoning, particle-level mental models, gas-law relationships, thermochemical energy accounting, atomic and molecular structure, intermolecular forces, reaction kinetics, and predicting how chemical equilibria respond to disturbances.
+
+## Outcomes overview
+
+- Measure and convert cleanly among mass, moles, particles, and solution concentration, and determine limiting reactants, theoretical yield, and percent yield in balanced chemical equations.
+- Classify aqueous reactions (precipitation, acid-base, redox) and predict pressure, volume, temperature, and molar relationships using gas laws, Dalton's law, and kinetic molecular theory.
+- Calculate heat transfer and reaction enthalpy changes using calorimetry ($q = m c \Delta T$), Hess's law, and standard enthalpies of formation, distinguishing endothermic from exothermic processes.
+- Connect atomic electronic structure, periodic trends, Lewis structures, VSEPR molecular geometry, and intermolecular forces to macroscopic physical properties.
+- Interpret reaction rates, rate laws, activation energy, and catalysis, and separate kinetic speed effects from thermodynamic equilibrium shifts ($K$, $Q$, ICE tables, Le Chatelier's principle, and introductory acid-base equilibria).
+
+## Materials and access
+
+All course materials are provided on this site at no cost. Open sources in support:
+
+- [Chemistry 2e](https://openstax.org/books/chemistry-2e) (Paul Flowers, Klaus Theopold, Richard Langley and William R. Robinson; OpenStax) — required text. Openly available (access checked); licence CC BY-NC-SA 4.0, confirmed.
+
+## Logistics
+
+This is a draft site. Your section's meeting days and times are in its syllabus and in your course's learning management system. The LMS remains authoritative for section logistics and graded details.

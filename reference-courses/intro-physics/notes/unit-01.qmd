@@ -1,0 +1,272 @@
+# Unit 1: Measurement, Units, Estimation and Vectors
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as the free-fall acceleration are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+A nurse sets how many drops a minute should fall from a bag of saline. A surveyor walks a property line and writes down distances and bearings. A coach times a sprinter with a stopwatch. Each of them turns something in the world into a number, and each number is useful only if someone else can read it, trust it and calculate with it.
+
+This unit answers four questions. What does a number need beside it before it means anything? How do you change units without changing the quantity? How many digits of a measurement deserve to be believed? And how do you add quantities, such as two legs of a hike or two pulls on a tendon, that point in different directions?
+
+### Why physics starts with measurement
+
+In 1999 a spacecraft called the Mars Climate Orbiter was lost as it arrived at Mars. Part of the cause was simple: one computer program reported the effect of the thrusters in pound-force seconds, and another read the same numbers as newton-seconds. Each program did its arithmetic perfectly. The numbers crossed between them without their units, and the craft flew too low.
+
+Smaller versions of that mistake happen every day, in kitchens, clinics and workshops. The habits in this unit prevent them. They are also the habits every later unit depends on. When you find the speed of a cart, the tension in a cable or the energy of a falling rock, the unit tells you whether the calculation could be right, the number of digits tells your reader how well you know it, and the direction, where there is one, is half the result. Learn them here, where the physics is light, and they will carry you through the rest of the course.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- name the SI base units used in mechanics and move between prefixes such as milli, centi and kilo;
+- convert a quantity from one unit to another by multiplying by fractions equal to one, including squared and cubed units;
+- use dimensions to test whether an equation could be right;
+- make an order-of-magnitude estimate and say how far to trust it;
+- read an instrument, report the reading with an uncertainty, and round a calculated result to a sensible number of significant figures;
+- split a vector into components, and rebuild its length and direction from them;
+- add two vectors both by drawing them tip to tail and by adding their components.
+
+## Words we will use carefully
+
+- **Physical quantity.** Something you can measure, reported as a number together with a unit: 1.75 m, 62 kg, 0.80 s. The number alone is not a quantity.
+- **SI base units.** The units the others are built from. Mechanics needs three: the meter (m) for length, the kilogram (kg) for mass and the second (s) for time.
+- **Dimension.** The kind of quantity, whatever the unit. Meters, miles and nanometers all have the dimension of length.
+- **Significant figures.** The digits of a measured value that carry information about its size: every certain digit plus one estimated digit.
+- **Uncertainty.** A range around a reported value within which the true value is believed to lie. In $6.37 \pm 0.02$ cm the uncertainty is 0.02 cm. Divided by the value and written as a percentage, it is the **percent uncertainty**, here 0.3 percent.
+- **Order of magnitude.** The nearest power of ten. A quantity of about 7000 has an order of magnitude of $10^4$, and one of about 2000 has an order of magnitude of $10^3$.
+- **Scalar.** A quantity with a size but no direction, such as time, mass or temperature.
+- **Vector.** A quantity with a size and a direction, such as a displacement, a velocity or a force. Its size is its **magnitude**.
+- **Component.** The part of a vector that lies along a chosen axis. It can be positive or negative.
+- **Resultant.** The single vector equal to the sum of two or more vectors.
+
+## Units and dimensions
+
+### SI units and prefixes
+
+Scientists everywhere share one system, the International System of Units, or SI. Its base units for mechanics are the meter, the kilogram and the second, and every other unit in this course is built from them. A speed is in meters per second, m/s. A force will turn out to be in kg·m/s², a combination that gets its own name, the newton.
+
+Nature does not stay near one meter, so SI uses prefixes that step through sizes by factors of a thousand. The figure places some familiar lengths on a scale of powers of ten. Each labeled step to the right multiplies the length by 1000, so equal distances on the page mean equal factors, not equal differences.
+
+![Lengths from a DNA molecule to Earth on a power-of-ten scale](../assets/figures/unit-01/length-scale.svg){fig-alt="A power-of-ten number line from nanometers to megameters: DNA width 2 nm, virus 100 nm, red blood cell 8 µm, human hair 80 µm, ant 4 mm, person 1.7 m, marathon 42 km, Earth's radius 6400 km."}
+
+Read two things from it. A red blood cell is roughly a tenth as wide as a hair, so about ten would line up across one hair. And a person sits near the middle of the scale: you are about as many factors of ten larger than a virus as Earth is larger than you. The prefixes you will use most are in this table.
+
+| Prefix | Symbol | Factor | Example |
+|---|---|---|---|
+| nano | n | $10^{-9}$ | 2 nm, the width of DNA |
+| micro | µ | $10^{-6}$ | 8 µm, a red blood cell |
+| milli | m | $10^{-3}$ | 250 mL, a cup of water |
+| centi | c | $10^{-2}$ | 30 cm, a ruler |
+| kilo | k | $10^{3}$ | 70 kg, an adult |
+| mega | M | $10^{6}$ | 6.4 Mm, Earth's radius |
+
+The kilogram is the one base unit that already carries a prefix. When a formula asks for SI units it wants kilograms, not grams, and forgetting that is one of the most common ways to be wrong by a factor of 1000.
+
+### Converting units by multiplying by one
+
+A conversion must change the unit and leave the quantity alone. The safe method is to multiply by a fraction whose top and bottom are equal, because such a fraction is equal to one. Since 1 km is 1000 m and 1 h is 3600 s, a speed of 25 m/s becomes
+
+$$25\ \frac{\mathrm{m}}{\mathrm{s}} \times \frac{1\ \mathrm{km}}{1000\ \mathrm{m}} \times \frac{3600\ \mathrm{s}}{1\ \mathrm{h}} = 90\ \frac{\mathrm{km}}{\mathrm{h}}.$$
+
+Write the units in every fraction and cancel them as you go. Meters cancel meters, seconds cancel seconds, and what is left is what you wanted. If you turn a fraction upside down by mistake, the units refuse to cancel and warn you before the number misleads you.
+
+Squared and cubed units need one more thought. A cubic centimeter is a cube one centimeter on each side, so all three sides convert:
+
+$$1\ \mathrm{cm^3} = (10^{-2}\ \mathrm{m})^3 = 10^{-6}\ \mathrm{m^3}.$$
+
+One cubic meter therefore holds a million cubic centimeters, not a hundred. A useful anchor for everyday volumes is that 1 mL is exactly 1 cm³, and 1 L is 1000 cm³.
+
+### Dimensional analysis: can this equation be right?
+
+Two quantities can be added, subtracted or set equal only if they are the same kind of thing. You can add a length to a length, but three meters plus two seconds means nothing. This gives a quick test for any equation, called dimensional analysis: replace each symbol with its dimension and see whether the two sides match. We write L for length, M for mass and T for time.
+
+Suppose you half remember that the distance covered from rest at a steady acceleration is either $d = \tfrac12 a t$ or $d = \tfrac12 a t^2$. An acceleration has dimensions L/T². The first version gives (L/T²)(T), which is L/T, a speed and not a distance. The second gives (L/T²)(T²), which is L. Only the second could be right.
+
+The method can even suggest a formula. The time a pendulum takes for one full swing might depend on its length $L$ and on the free-fall acceleration $g$, which has dimensions L/T². The only way to combine the two into a time is $\sqrt{L/g}$, because L divided by L/T² is T². That is not quite the formula you will meet in Unit 13, because a pure number is missing, but it already tells you something useful: to double the time of a swing you must make the pendulum four times as long.
+
+Keep the limits in mind. Dimensional analysis cannot see pure numbers such as $\tfrac12$ or $2\pi$, and it cannot tell you that you used the wrong length. A mismatch proves an equation wrong. A match only says it might be right.
+
+## Measurement and its uncertainty
+
+### Reading an instrument
+
+No instrument reports an exact value. Lay a rod along a ruler marked in millimeters and its end will usually fall between two marks. You can be certain of the marks the end has passed, and you can judge by eye about how far it has gone toward the next one.
+
+![Reading a centimeter ruler: certain digits and one estimated digit](../assets/figures/unit-01/ruler-reading.svg){fig-alt="A rod on a centimeter ruler ends between the 6.3 and 6.4 cm marks. Magnified, its end is about seven tenths of the way across, read as 6.37 cm, with a shaded band of plus or minus 0.02 cm."}
+
+In the figure the end has clearly passed 6.3 cm and is roughly seven tenths of the way to 6.4 cm. You would write 6.37 cm. The 6 and the 3 are certain and the 7 is an estimate. Another careful reader might say 6.36 or 6.38 cm, so an honest report is $6.37 \pm 0.02$ cm. Writing 6.3724 cm would claim a precision nobody has, and writing 6 cm would throw away information you do have.
+
+A digital display needs the same honesty. A stopwatch reading 12.48 s shows hundredths of a second, but if a person starts and stops it by hand, reaction time makes the result uncertain by a tenth or two. The uncertainty belongs to the whole measurement, not only to the display.
+
+Two words are worth separating. Repeated readings that lie close together are **precise**. Readings that lie close to the true value are **accurate**. A bathroom scale that always reads 2 kg too high can be very precise and not accurate at all. Repeating a measurement shows you its scatter, but it will never reveal a fixed offset like that one.
+
+### Significant figures
+
+Significant figures are a shorthand for uncertainty. Each digit counts from the first one that is not zero, so 0.0052 m has two significant figures and 0.00520 m has three. The final zero was written on purpose, to say it was measured. Numbers such as 1200 m are ambiguous, and scientific notation clears them up: $1.2 \times 10^3$ m has two significant figures and $1.200 \times 10^3$ m has four.
+
+When you calculate with measured values, the result cannot be better known than what went into it.
+
+- **Multiplying or dividing:** keep as many significant figures as the least well-known factor has. An examination table 1.22 m long and 0.760 m wide has an area of $1.22 \times 0.760 = 0.9272$ m², reported as 0.927 m².
+- **Adding or subtracting:** keep the decimal place of the least well-known term. A 12.4 kg load plus a 0.38 kg strap gives 12.78 kg, reported as 12.8 kg, because the first mass is known only to the nearest tenth.
+
+Counted items and defined conversions are exact and never limit you: 3 trips means exactly 3, and 1 h is exactly 3600 s.
+
+Carry one or two extra digits through the middle of a calculation and round only once, at the end. Rounding at every step lets small errors pile up. In these notes most results are given to three significant figures, because most of the values we start from have three.
+
+### Uncertainty in a calculated result
+
+Significant figures are quick but coarse. When you know the actual uncertainties, two simple rules give a cautious estimate of how they combine.
+
+- When quantities are added or subtracted, add their uncertainties.
+- When quantities are multiplied or divided, add their percent uncertainties.
+
+Return to the table. Suppose its length is $1.22 \pm 0.01$ m and its width is $0.760 \pm 0.005$ m. The percent uncertainties are 0.8 percent and 0.7 percent, so the area is uncertain by about 1.5 percent:
+
+$$A = 0.927\ \mathrm{m^2} \pm 1.5\% = 0.927 \pm 0.014\ \mathrm{m^2}.$$
+
+You can see where the rule comes from by trying the extremes. With both sides as long as they could be, the area is $1.23 \times 0.765 = 0.941$ m², which is 0.014 m² above the reported value. The rules are cautious because they assume both errors push the same way. In practice they often partly cancel.
+
+Uncertainty is also what lets you compare results. If two students measure an acceleration as $9.6 \pm 0.3$ m/s² and $9.9 \pm 0.2$ m/s², their ranges overlap, so the two values agree as far as anyone can tell. Without the uncertainties the question "do these agree?" has no reply. Several of the companion labs ask the same question in a simpler form: is a difference larger than the scatter in the readings?
+
+### Order-of-magnitude estimation
+
+Sometimes you need a rough value and have almost nothing to go on. Break the question into pieces you can guess, keep one significant figure in each, and multiply.
+
+How much blood does a resting heart pump in a day? A typical pulse is about 70 beats a minute, and each beat moves roughly 70 mL, about a third of a cup. A day has $24 \times 60 = 1440$ minutes. So
+
+$$70\ \frac{\text{beats}}{\text{min}} \times 0.070\ \frac{\mathrm{L}}{\text{beat}} \times 1440\ \text{min} \approx 7000\ \mathrm{L}.$$
+
+That is about seven cubic meters, a small truckload, pumped by a muscle the size of a fist. Any of the guesses could be off by a fifth, so you should not claim 7056 L. But the value is surely thousands of liters, not hundreds and not hundreds of thousands, and often that is all a decision needs.
+
+Estimation has a second use: checking. Before you trust a calculator, ask what size of result would make sense. If your method says a sprinter runs at 340 m/s, or a car has a mass of 2 kg, you do not need to find the slip to know there is one.
+
+## Vectors
+
+### Quantities with a direction
+
+"The trailhead is 5 km away" is not enough to find it. You also need to know which way. A quantity that needs both a size and a direction is a vector, and we draw it as an arrow whose length shows the magnitude and whose direction shows where it points. In print a vector is often written with an arrow on top, $\vec{A}$, and its magnitude as plain $A$.
+
+An arrow does not care where you draw it. Slide it across the page without turning it or stretching it, and it is the same vector. That freedom is what makes adding vectors easy.
+
+### Splitting a vector into components
+
+Choose two perpendicular axes, such as east and north. Any vector in that plane can be replaced by two pieces, one along each axis, that together have the same effect. Walking 5.0 km at 37° north of east gets you to exactly the same place as walking 4.0 km east and then 3.0 km north.
+
+![A 5.0 km displacement at 37° and its east and north components](../assets/figures/unit-01/vector-components.svg){fig-alt="A 5.0 km arrow at 37° above east on a grid, with components 4.0 km east and 3.0 km north forming a right triangle, beside the cosine, sine and tangent formulas that split and rebuild it."}
+
+The vector is the hypotenuse of a right triangle and the components are the other two sides. If $\theta$ is measured from the positive $x$ axis,
+
+$$A_x = A\cos\theta, \qquad A_y = A\sin\theta.$$
+
+To go back from components to the vector, use the Pythagorean theorem and the tangent:
+
+$$A = \sqrt{A_x^2 + A_y^2}, \qquad \tan\theta = \frac{A_y}{A_x}.$$
+
+Two cautions save a great deal of trouble. First, cosine goes with $x$ only when the angle is measured from the $x$ axis. If a problem gives you an angle from the vertical, draw the triangle and use cosine for the side that touches the angle. Second, a component's sign shows its direction: a vector pointing west of north has a negative east component. A calculator's inverse tangent returns only angles between −90° and 90°, so it cannot tell northeast from southwest. Always compare the angle with a sketch, and add 180° if the arrow points to the left.
+
+### Adding vectors
+
+To add two displacements, draw the first, then draw the second starting where the first one ends. The sum, or resultant, runs from the tail of the first to the tip of the last. This tip-to-tail picture is exactly what a walker does.
+
+A drawing shows the idea, and components give the number. East adds to east, north adds to north, and the two directions never mix:
+
+$$R_x = A_x + B_x, \qquad R_y = A_y + B_y.$$
+
+![Two displacements added tip to tail, beside the same sum in components](../assets/figures/unit-01/vector-addition.svg){fig-alt="Displacement A, 3.20 km at 30.0°, then B, 2.50 km at 110°, drawn tip to tail. The resultant is 4.39 km at 64.1° north of east, with components 1.916 km east and 3.949 km north."}
+
+The table in the figure is worth imitating. Give each vector a row and each axis a column, write the signs, and add down the columns. The method works just as well for five vectors as for two, and you will use it for velocities in Unit 4 and for forces from Unit 5 onward.
+
+To subtract a vector, add its opposite, which is the same arrow turned around: $\vec{A} - \vec{B} = \vec{A} + (-\vec{B})$. In components you simply subtract each column. Changes are found this way, and in Unit 2 the change in a velocity will define the acceleration.
+
+## Worked example 1: how fast should the drip run?
+
+A patient is to receive 1.00 L of saline over 8.0 hours. The tubing is labeled 20 drops per milliliter. How many drops per minute should fall, and how carefully can that rate be set?
+
+**Step 1: decide what unit the result needs.** We want drops per minute. We have liters and hours, and a label that links milliliters to drops.
+
+**Step 2: write the given rate, then multiply by fractions equal to one.**
+
+$$\frac{1.00\ \mathrm{L}}{8.0\ \mathrm{h}} \times \frac{1000\ \mathrm{mL}}{1\ \mathrm{L}} \times \frac{20\ \text{drops}}{1\ \mathrm{mL}} \times \frac{1\ \mathrm{h}}{60\ \mathrm{min}} = 41.7\ \frac{\text{drops}}{\mathrm{min}}.$$
+
+Liters cancel, milliliters cancel and hours cancel. Drops per minute remain.
+
+**Step 3: round sensibly.** The time has two significant figures, so the rate is 42 drops per minute.
+
+**Step 4: turn it into something you can check.** Forty-two drops a minute is one drop every $60/42 = 1.4$ s. Someone with a watch can confirm that at a glance.
+
+**Step 5: ask how well the rate is known.** The label is a nominal value. If the true figure could be 10 percent higher or lower, the volume delivered at 42 drops a minute is uncertain by about 10 percent as well: between roughly 0.9 L and 1.1 L over the eight hours. That uncertainty comes from the tubing, not from the arithmetic, and no extra digits on a calculator can remove it.
+
+**Checking the result.** One liter over eight hours is about 125 mL an hour, or 2 mL a minute. At 20 drops for each milliliter, that is about 40 drops a minute, which agrees. If you had multiplied by 60 instead of dividing, the result would have been 150,000 drops a minute, and the units would have come out as drops·min/h², which is nonsense. The units catch the slip first.
+
+## Worked example 2: a hike with a turn in it
+
+A hiker walks 3.20 km in a direction 30.0° north of east, then turns and walks 2.50 km in a direction 20.0° west of north. How far is the hiker from the start, and in which direction?
+
+**Step 1: choose axes and find each angle from the same axis.** Let $x$ point east and $y$ north. The first leg is at 30.0°. North is at 90°, so a direction 20.0° west of north is at $90^\circ + 20.0^\circ = 110.0^\circ$.
+
+**Step 2: find the components of each leg.**
+
+$$A_x = 3.20\cos 30.0^\circ = 2.771\ \mathrm{km}, \qquad A_y = 3.20\sin 30.0^\circ = 1.600\ \mathrm{km}$$
+
+$$B_x = 2.50\cos 110.0^\circ = -0.855\ \mathrm{km}, \qquad B_y = 2.50\sin 110.0^\circ = 2.349\ \mathrm{km}$$
+
+The negative sign on $B_x$ is right, because the second leg points partly west.
+
+**Step 3: add each column.**
+
+$$R_x = 2.771 - 0.855 = 1.916\ \mathrm{km}, \qquad R_y = 1.600 + 2.349 = 3.949\ \mathrm{km}$$
+
+**Step 4: rebuild the vector.**
+
+$$R = \sqrt{(1.916)^2 + (3.949)^2} = 4.39\ \mathrm{km}, \qquad \theta = \tan^{-1}\!\left(\frac{3.949}{1.916}\right) = 64.1^\circ.$$
+
+The hiker ends 4.39 km from the start, 64.1° north of east.
+
+**Checking the result.** Both components are positive, so the arrow points northeast, and the inverse tangent needs no correction. The hiker walked $3.20 + 2.50 = 5.70$ km along the path but is only 4.39 km away. A resultant can never be longer than the sum of the lengths, so that also makes sense. And the second leg points nearly north, so the resultant should be steeper than the first leg's 30°, which it is.
+
+### The same reasoning in a new setting: two muscles pulling on one tendon
+
+The large calf muscle has two heads that join the same tendon at the heel. Suppose each head pulls with a force of 450 N, one slanting 12° to the left of the leg's axis and the other 12° to the right. Forces are measured in newtons and are vectors, so they add exactly as displacements do. What single pull does the tendon feel?
+
+Let $y$ point along the leg and $x$ across it. Here the angles are measured from the $y$ axis, so cosine goes with $y$. Along the leg the two parts add:
+
+$$R_y = 2 \times (450\ \mathrm{N})\cos 12^\circ = 880\ \mathrm{N}.$$
+
+Across the leg they are equal and opposite:
+
+$$R_x = (450\ \mathrm{N})\sin 12^\circ - (450\ \mathrm{N})\sin 12^\circ = 0.$$
+
+The tendon feels 880 N straight along the leg, a little less than the 900 N you would get by adding the two sizes. Each head spends about 94 N pulling sideways against the other, and the body pays for that effort without any lift in return. The smaller the angle between the heads, the less is wasted. Nothing in this calculation was about walking or maps. The same two columns did the work.
+
+## A misreading to avoid
+
+A tempting idea is that vectors add the way numbers do: a 3.0 km walk and a 4.0 km walk must leave you 7.0 km from home. They might, but only if both walks go in the same direction. In fact the distance from home can be anything from 1.0 km to 7.0 km, depending on the angle between the two legs.
+
+| Angle between the two legs | Distance from the start |
+|---|---|
+| 0°, same direction | 7.0 km |
+| 60° | 6.1 km |
+| 90° | 5.0 km |
+| 180°, straight back | 1.0 km |
+
+The sizes 3.0 and 4.0 never change. Only the directions do, and the directions decide the sum. The habit of adding sizes causes trouble all through mechanics. Two ropes that each pull with 100 N do not always pull with 200 N together. A boat that moves at 2 m/s through water flowing at 1 m/s does not always move at 3 m/s past the bank. When quantities have directions, split them into components first. Add numbers only within a column.
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. Write units on every line.
+
+1. A medicine is prescribed at 5.0 mg for each kilogram of body mass. A patient has a mass of 62 kg, and the bottle holds 250 mg in every 5.0 mL. What volume should be given? It should come out between 5 and 8 mL. Which fractions equal to one did you use?
+2. The speed of long waves in shallow water depends on the depth $d$ and the free-fall acceleration $g$. Use dimensions to choose among $v = gd$, $v = \sqrt{gd}$ and $v = \sqrt{g/d}$. Then say what dimensional analysis cannot tell you about the formula you chose.
+3. Estimate how many liters of air you breathe in a day. Write down each guess before you multiply, and keep one significant figure in each. Most careful estimates land near $10^4$ L.
+4. A small block measures $5.1 \pm 0.1$ cm by $3.2 \pm 0.1$ cm by $2.0 \pm 0.1$ cm. Find its volume and the uncertainty in the volume. The uncertainty should be about a tenth of the volume. Which side would you measure again with a better tool, and why that one?
+5. A drone flies 240 m due east, then 310 m in a direction 35.0° west of north. Make a table of components and find its displacement from the start. The result should be a good deal shorter than 550 m and should point mostly north. Sketch the two legs tip to tail to confirm the direction.
+
+## Where to read more
+
+This course has no textbook to buy, and these notes are its reading. Two ways of reading them help most at the start. First, cover the worked examples and try each step before you look. Second, make your own copy of the component table from the hike and redo it with different angles, until you can predict the sign of each entry before you calculate it. The [syllabus summary](../syllabus.qmd) shows where this unit sits in the course, and the [resources page](../resources/index.qmd) lists what the site offers. The practice labs, beginning with [Lab 1](../labs/unit-02.qmd), will ask how far you can trust a measurement, so come back to the section on measurement when you get there.
+
+## Where this goes next
+
+You can now describe where something is and how well you know it. [Unit 2](unit-02.qmd) lets it move. Displacement becomes a change in position along a line, dividing it by time gives velocity, and the unit of a slope tells you what the slope means. For two units everything stays on one line, so a plus or minus sign is all the direction you need. Components return in full in [Unit 4](unit-04.qmd), when motion spreads into two dimensions, and again in [Unit 5](unit-05.qmd), where the vectors to be added are forces.

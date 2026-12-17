@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 452" width="680" height="452" role="img" aria-labelledby="t d">
+  <title id="t">Two ways to turn a corner</title>
+  <desc id="d">A 1200 kilogram car seen from behind, turning to the left at 15.0 meters per second. On a flat road friction of 3375 newtons points toward the center. On a road banked at 16 degrees the normal force leans toward the center and its sideways part, 3375 newtons, does the job without friction.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="451" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Two ways to turn a corner</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">A 1200 kg car seen from behind at 15.0 m/s, turning left on an 80.0 m circle</text>
+  <text x="40" y="88" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">Flat road</text>
+  <line x1="40" y1="290" x2="316" y2="290" stroke="#55524c" stroke-width="3"/>
+  <rect x="148" y="242" width="76" height="36" rx="7" fill="#ecebe7" stroke="#55524c" stroke-width="1.8"/>
+  <rect x="154" y="272" width="12" height="17" rx="2" fill="#55524c"/>
+  <rect x="206" y="272" width="12" height="17" rx="2" fill="#55524c"/>
+  <line x1="186" y1="260" x2="186" y2="165.31" stroke="#00876c" stroke-width="3.2"/>
+  <polygon points="186,156.51 190.3,166.64 181.7,166.64" fill="#00876c"/>
+  <line x1="186" y1="260" x2="186" y2="354.69" stroke="#1f6fc4" stroke-width="3.2"/>
+  <polygon points="186,363.49 181.7,353.36 190.3,353.36" fill="#1f6fc4"/>
+  <line x1="148" y1="282" x2="126.3" y2="282" stroke="#c4571f" stroke-width="3.2"/>
+  <polygon points="118.3,282 127.51,278.09 127.51,285.91" fill="#c4571f"/>
+  <circle cx="186" cy="260" r="5" fill="#1c1b19"/>
+  <text x="198" y="172" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">normal force</text>
+  <text x="198" y="352" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">weight</text>
+  <text x="86" y="268" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">friction 3375 N</text>
+  <line x1="340" y1="76" x2="340" y2="432" stroke="#e6e3dc" stroke-width="1.4" class="g"/>
+  <text x="362" y="88" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">Road banked at 16°, no friction needed</text>
+  <line x1="375.51" y1="329.16" x2="636.96" y2="254.15" stroke="#55524c" stroke-width="3"/>
+  <line x1="375.51" y1="329.16" x2="642" y2="329.16" stroke="#8a8780" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <polyline points="459.51,329.16 459.42,325.25 459.14,321.35 458.69,317.47 458.05,313.61 457.24,309.78 456.25,306" fill="none" stroke="#55524c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="467.51" y="321.16" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">16°</text>
+  <rect x="474" y="242" width="76" height="36" rx="7" fill="#ecebe7" stroke="#55524c" stroke-width="1.8" transform="rotate(-16.01 512 290)"/>
+  <rect x="480" y="272" width="12" height="17" rx="2" fill="#55524c" transform="rotate(-16.01 512 290)"/>
+  <rect x="532" y="272" width="12" height="17" rx="2" fill="#55524c" transform="rotate(-16.01 512 290)"/>
+  <line x1="503.73" y1="261.16" x2="503.73" y2="355.85" stroke="#1f6fc4" stroke-width="3.2"/>
+  <polygon points="503.73,364.65 499.43,354.53 508.02,354.53" fill="#1f6fc4"/>
+  <line x1="503.73" y1="261.16" x2="503.73" y2="157.68" stroke="#00876c" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <line x1="503.73" y1="157.68" x2="481.23" y2="157.68" stroke="#00876c" stroke-width="2.4"/>
+  <polygon points="474.03,157.68 482.32,154.16 482.32,161.19" fill="#00876c"/>
+  <line x1="503.73" y1="261.16" x2="476.46" y2="166.13" stroke="#00876c" stroke-width="3.2"/>
+  <polygon points="474.03,157.68 480.96,166.22 472.69,168.59" fill="#00876c"/>
+  <circle cx="503.73" cy="261.16" r="5" fill="#1c1b19"/>
+  <text x="468.03" y="147.68" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">sideways part 3375 N</text>
+  <text x="476.88" y="211.42" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">normal force</text>
+  <text x="515.73" y="359.16" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">weight</text>
+  <text x="40" y="424" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">The center of the turn is to the left in both pictures.</text>
+</svg>

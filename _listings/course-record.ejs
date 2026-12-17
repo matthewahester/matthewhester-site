@@ -67,9 +67,12 @@ const ordered = items.slice().sort(function (a, b) { return Number(a.order) - Nu
    their own section because their blurb asserts something a sequence record
    would contradict. */
 const sections = [
-  { id: 'undergraduate-course-sites', title: 'Undergraduate course sites',
-    blurb: 'Public course-material sites, each a self-contained collection of notes, labs, and references.',
-    match: function (i) { return i.level === 'Undergraduate' && i.kind === 'site'; } },
+  { id: 'live-course-sites', title: 'Live university course',
+    blurb: 'Real open-source Quarto course materials actively refined through classroom teaching. Graded work and section logistics remain in Blackboard.',
+    match: function (i) { return i.level === 'Undergraduate' && i.kind === 'site' && i.status !== 'Synthetic reference'; } },
+  { id: 'synthetic-reference-courses', title: 'Synthetic reference courses',
+    blurb: 'Full 15-week synthetic demonstration sites built with governed-courseware-harness to test multi-discipline structure, visuals, and open-license governance. No real university, offering, instructor, or students stand behind them.',
+    match: function (i) { return i.kind === 'site' && i.status === 'Synthetic reference'; } },
   { id: 'graduate-statistics-curriculum', title: 'Graduate statistics curriculum',
     blurb: 'The mathematical-statistics sequence. These are established catalog courses; what is still being assembled is their public material.',
     match: function (i) { return i.level === 'Graduate' && (i.kind === 'course' || i.kind === 'site'); } },
@@ -123,7 +126,7 @@ const thumbImg = hasThumb ? '<img src="' + item.image + '"' + markAttrs + ' alt=
 <p class="course-record-meta"><span class="course-record-level listing-level"><%- item.level %></span><% if (item.code) { %><span class="course-record-code listing-code"><%- item.code %></span><% } %><span class="course-record-group listing-group"><%- item.group %></span><span class="course-status <%= statusClass %>"><span class="visually-hidden">Course status:</span> <span class="listing-status"><%- item.status %></span></span></p>
 <p class="course-record-summary listing-summary"><%- item.summary %></p>
 <% if (item.reviewed) { %><p class="course-record-reviewed">Last substantively reviewed <span class="listing-reviewed"><%- item.reviewed %></span></p><% } %>
-<% if (isSite) { %><p class="course-record-cta"><a href="<%= item.path %>">Open the course site</a></p><% } else if (item.kind === 'direction') { %><p class="course-record-nolink">Not a scheduled course</p><% } else { %><p class="course-record-nolink">No public course site yet</p><% } %>
+<% if (isSite) { %><p class="course-record-cta"><a href="<%= item.path %>"><%= item.status === 'Synthetic reference' ? 'Open the reference site' : 'Open the course site' %></a></p><% } else if (item.kind === 'direction') { %><p class="course-record-nolink">Not a scheduled course</p><% } else { %><p class="course-record-nolink">No public course site yet</p><% } %>
 </div>
 </div>
 <% }); %>

@@ -1,0 +1,225 @@
+# Unit 4: Aqueous Solutions and Reaction Classes
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The water samples, tablets and readings in them are invented for teaching. Atomic masses, conductivities and other constants are ordinary reference values, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+In some towns the kettle slowly grows a white crust, and soap leaves a gray scum where it should make a lather. People there say that the water is "hard." It looks perfectly clear, and running it through a filter makes no difference. Yet a few spoonfuls of washing soda, which is sodium carbonate, set the laundry right.
+
+What is in that water, what does the powder do to it, and how much powder is enough? To find out you need a way to describe what is dissolved in a liquid you cannot take apart by hand, and a way to predict what happens when two such liquids meet. This unit supplies both, and by the first worked example you will be able to give the dose in grams.
+
+### Why water gets a unit of its own
+
+Two solids stirred together usually do nothing, because their particles stay locked in place. Dissolve them and the particles can wander, meet and react within seconds. Blood, sap, seawater, groundwater and most of the bottles on a laboratory shelf are all solutions in water, and so most of the reactions that matter to a nurse, a farmer or a water engineer happen in one.
+
+There is also a practical reason. A dissolved substance cannot be weighed directly, since it comes mixed with water. But a solution can be measured by volume, which is quick. So this unit adds one more conversion factor to your collection: the one that turns a volume of solution into moles.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- say which particles are present in a solution, and classify the solute as a strong electrolyte, a weak electrolyte or a nonelectrolyte;
+- calculate a molarity and use it to move between volume and moles;
+- plan a dilution;
+- predict whether a precipitate forms when two solutions are mixed;
+- write the net ionic equation for a precipitation or a neutralization;
+- assign oxidation numbers, recognize a redox reaction, and say what is oxidized and what is reduced;
+- use volumes and molarities in stoichiometry, including titrations.
+
+## Words we will use carefully
+
+- **Solution, solvent and solute.** A uniform mixture, the substance that does the dissolving (here, water), and the substance that is dissolved.
+- **Electrolyte.** A solute whose solution conducts electricity because it contains ions. A *strong* electrolyte is present entirely as ions and a *weak* one only partly. A *nonelectrolyte* dissolves as whole molecules.
+- **Molarity, M.** Moles of solute in each liter of solution. A concentration of 0.100 mol/L is written 0.100 M.
+- **Precipitate.** A solid that forms when solutions are mixed.
+- **Spectator ion.** An ion that is present but takes no part in the reaction.
+- **Net ionic equation.** An equation that shows only the particles that change.
+- **Neutralization.** The reaction of an acid with a base.
+- **Titration.** Finding an unknown amount by adding a solution of known concentration until the reaction is just complete.
+- **Oxidation number.** A charge assigned to each atom by a set of rules, used to keep track of electrons.
+- **Oxidation and reduction.** Losing electrons, and gaining them. The two always happen together, in a *redox* reaction.
+
+## What is really dissolved
+
+### Ions, molecules, or a little of each
+
+Salt and sugar both dissolve to give clear, colorless liquids. Test them with a conductivity meter and they could hardly be more different.
+
+![Dissolved particles and electrical conductivity for three solutions of equal concentration](../assets/figures/unit-04/electrolytes.svg){fig-alt="Three beakers at 0.100 mol per liter. Sodium chloride is all ions and conducts 10.7 mS/cm. Acetic acid is mostly molecules with a few ions and conducts 0.52 mS/cm. Sucrose is all molecules and conducts almost nothing."}
+
+Sodium chloride comes apart completely into Na^+^ and Cl^−^ ions, which are free to move, so the solution conducts well. Every soluble ionic compound behaves this way. Sucrose dissolves as whole molecules, with no charged particles to carry a current. Acetic acid, the acid in vinegar, falls between the two: nearly all of it stays as molecules, and about one molecule in 75 has given up a hydrogen ion.
+
+So before thinking about any reaction in water, ask what is actually there. A beaker labeled "CaCl~2~" contains no CaCl~2~ units at all. It contains calcium ions and chloride ions, and twice as many of the second as of the first.
+
+### Molarity: moles by the liter
+
+Molarity is the number of moles of solute divided by the volume of the *whole solution* in liters:
+
+$$M = \frac{n}{V}.$$
+
+The definition explains how solutions are made. To prepare one liter of a 0.154 M solution of sodium chloride, the concentration of hospital saline, you weigh out 0.154 mol (9.00 g), dissolve it in some of the water, and then add water *up to* the one-liter mark. Adding a full liter of water to the salt would give slightly more than a liter.
+
+As a conversion factor, molarity turns a volume into moles. A 500. mL bag of saline holds
+
+$$0.500\ \mathrm{L} \times \frac{0.154\ \mathrm{mol}}{1\ \mathrm{L}} = 0.0770\ \mathrm{mol\ NaCl},$$
+
+or 4.50 g. The concentration of each *ion* follows from the formula. A 0.100 M solution of CaCl~2~ is 0.100 M in Ca^2+^ and 0.200 M in Cl^−^.
+
+Water reports and medical reports often use other units, and molar mass connects them. A lab that finds 2.40 × 10^−3^ mol of calcium ion in a liter of tap water might print it as 2.40 mmol/L, or it might multiply by 40.078 g/mol and print 96.2 mg/L. Both say the same thing. Moles per liter is the form to use whenever a reaction is involved, because the equation counts particles. Milligrams per liter, the unit of the nitrate result in [Unit 1](unit-01.qmd), is handier when you want a total mass.
+
+### Dilution: the same moles in more water
+
+Laboratories store concentrated stock solutions and dilute them as needed.
+
+![A dilution from 1.50 M to 0.300 M: the amount of solute stays the same](../assets/figures/unit-04/dilution.svg){fig-alt="Two beakers with the same 15 solute particles. Left, 10.0 mL of a 1.50 M solution, particles crowded. Right, after water is added to 50.0 mL, 0.300 M, particles spread out. Both hold 0.0150 mol of solute."}
+
+Adding water changes the volume and the concentration but not the number of moles of solute. Moles are volume times molarity, so the product is the same before and after:
+
+$$M_1V_1 = M_2V_2.$$
+
+To make 50.0 mL of a 0.300 M solution from a 1.50 M stock, you need
+
+$$V_1 = \frac{(0.300\ \mathrm{M})(50.0\ \mathrm{mL})}{1.50\ \mathrm{M}} = 10.0\ \mathrm{mL}$$
+
+of the stock, with enough water added to bring the total to 50.0 mL. The equation describes a single solution being diluted. It does not apply to two solutions that react with each other, where the coefficients of the equation come in.
+
+## Three families of reaction
+
+### Precipitation: when ions leave the water
+
+Mix two solutions of ionic compounds and there are suddenly four kinds of ion in one beaker. If a positive and a negative ion attract each other more strongly than water can hold them apart, they come together as a solid. Whether that happens is a matter of experiment, and the results fit on a small grid.
+
+![Solubility of forty ionic compounds in water at room temperature](../assets/figures/unit-04/solubility-grid.svg){fig-alt="Grid of 8 cations by 5 anions. Nitrates and all sodium and ammonium salts dissolve. Chlorides of silver and lead are solids. Barium and lead sulfates are solids. Carbonates and most hydroxides of other metals are solids."}
+
+A few patterns are worth remembering. All nitrates dissolve, and so do all compounds of sodium, potassium and ammonium. Most chlorides and sulfates dissolve, apart from a handful of heavy metals such as silver, lead and barium. Most carbonates and hydroxides do not. For anything else, read the grid.
+
+### Net ionic equations leave out the spectators
+
+Hard water contains Ca^2+^, usually picked up as rain soaks through limestone. Washing soda supplies CO~3~^2−^. The grid says that this pair comes out of solution as a solid, calcium carbonate.
+
+![Mixing calcium chloride and sodium carbonate, as particles and as three equations](../assets/figures/unit-04/net-ionic.svg){fig-alt="Calcium and chloride ions in one beaker, sodium and carbonate ions in another. Mixed, calcium and carbonate form a solid at the bottom while sodium and chloride stay dissolved. Net equation: calcium ion plus carbonate ion gives solid CaCO3."}
+
+The figure follows a laboratory version of the same reaction through three equations. The first, in whole formulas, shows what was poured from each bottle. The second writes every dissolved ionic compound as the separate ions it really is. Anything that appears unchanged on both sides is a spectator and can be dropped. What is left is the net ionic equation:
+
+$$\mathrm{Ca^{2+}}(aq) + \mathrm{CO_3^{2-}}(aq) \longrightarrow \mathrm{CaCO_3}(s).$$
+
+Only strong electrolytes are split into ions. Solids, gases, water and weak electrolytes such as acetic acid stay whole, because that is how they are present in the beaker.
+
+Check that a net ionic equation balances in charge as well as in atoms. Here the left side is 2+ and 2−, and the right side is neutral.
+
+### Neutralization: a hydrogen ion meets a hydroxide ion
+
+An acid supplies hydrogen ions in water, and a base such as sodium hydroxide supplies hydroxide ions. When they meet, they form water. For hydrochloric acid and sodium hydroxide, both strong electrolytes, the sodium and chloride ions are spectators:
+
+$$\mathrm{H^+}(aq) + \mathrm{OH^-}(aq) \longrightarrow \mathrm{H_2O}(l).$$
+
+Six common acids are strong, meaning fully ionized: HCl, HBr, HI, HNO~3~, HClO~4~ and, for its first hydrogen, H~2~SO~4~. Nearly every other acid you will meet is weak. A weak acid is written as a whole molecule, so for vinegar the net ionic equation is
+
+$$\mathrm{CH_3COOH}(aq) + \mathrm{OH^-}(aq) \longrightarrow \mathrm{CH_3COO^-}(aq) + \mathrm{H_2O}(l).$$
+
+Neutralization also gives chemists a way to measure. In a *titration*, a solution of known concentration is run slowly from a buret into a measured sample until the acid and the base have exactly used each other up. That moment is the *equivalence point*. Nothing about two clear liquids announces it, so a drop of *indicator* is added beforehand, a dye that changes color when the last of the acid is gone. The volume read from the buret then gives the moles of one reactant, and the equation gives the moles of the other.
+
+Carbonates react with acids too, and they fizz, because the products are water and carbon dioxide gas. That is what the antacid tablet and the baking soda were doing in the last two units.
+
+### Redox: electrons change hands
+
+Put a strip of zinc into blue copper(II) sulfate solution and within minutes it grows a reddish-brown coat, while the blue fades.
+
+![Zinc metal in copper(II) sulfate solution, with the oxidation number of each element](../assets/figures/unit-04/zinc-copper.svg){fig-alt="Left: at a zinc strip, a zinc atom enters the solution as a 2+ ion, leaving two electrons that a copper 2+ ion takes up to become copper metal. Right: zinc rises from oxidation number 0 to +2 while copper falls from +2 to 0."}
+
+Zinc atoms are leaving the strip as Zn^2+^ ions, and the electrons they leave behind are picked up by Cu^2+^ ions, which settle as copper metal. Zinc loses electrons, so it is *oxidized*. The copper ions gain them, so they are *reduced*. Neither can happen alone, since the electrons have to come from somewhere and go somewhere.
+
+When ions are in plain view, the transfer is easy to see. In a reaction such as burning methane it is hidden, and *oxidation numbers* bring it out. The rules, used in this order, are:
+
+1. an element by itself is 0, as in Zn, O~2~ or Cl~2~;
+2. a one-atom ion has its charge, so Cu^2+^ is +2 and Cl^−^ is −1;
+3. in compounds, hydrogen is usually +1 and oxygen is usually −2;
+4. the numbers in a formula add up to its charge, which fixes whatever is left.
+
+In the permanganate ion, MnO~4~^−^, four oxygens contribute −8 and the total must be −1, so manganese is +7. In methane, four hydrogens contribute +4, so carbon is −4. In carbon dioxide, carbon is +4. When methane burns, then, the carbon climbs from −4 to +4 and is oxidized, while the oxygen falls from 0 to −2 and is reduced. If no oxidation number changes, as in a precipitation or a neutralization, the reaction is not redox.
+
+Redox reactions are the ones that people run for energy. Batteries, engines and your own cells all move electrons from something that gives them up readily, such as zinc, gasoline or glucose, to something that takes them readily, which is very often oxygen. Rusting is the same kind of reaction with no one harvesting the energy.
+
+### Telling the families apart
+
+Given two solutions to be mixed, three questions in a fixed order will usually settle what happens. List the ions first. Is there a pair that the grid marks as a solid? Then expect a precipitate. Is there an acid on one side and a base, or a carbonate, on the other? Then expect water, and perhaps a gas. Does an element appear by itself on either side of the equation, or does any oxidation number change? Then electrons have moved. And if none of these applies, nothing happens beyond mixing. "No reaction" is a perfectly good conclusion, and for two soluble salts with no insoluble partner it is the right one.
+
+## Worked example: washing soda for a tub of hard water
+
+A washing machine holds 150. L of water with a calcium ion concentration of 2.40 × 10^−3^ M. What mass of sodium carbonate removes all of the calcium?
+
+**Step 1: write the net ionic equation.** It is the one above, and the ratio is one carbonate to one calcium.
+
+**Step 2: find the moles of calcium.** Volume times molarity:
+
+$$150.\ \mathrm{L} \times \frac{2.40 \times 10^{-3}\ \mathrm{mol\ Ca^{2+}}}{1\ \mathrm{L}} = 0.360\ \mathrm{mol\ Ca^{2+}}.$$
+
+**Step 3: cross the equation and turn moles into grams.**
+
+$$0.360\ \mathrm{mol\ Ca^{2+}} \times \frac{1\ \mathrm{mol\ Na_2CO_3}}{1\ \mathrm{mol\ Ca^{2+}}} \times \frac{105.99\ \mathrm{g}}{1\ \mathrm{mol\ Na_2CO_3}} = 38.2\ \mathrm{g\ Na_2CO_3}.$$
+
+**Checking the result.** Thirty-eight grams is two or three heaping tablespoons, which agrees with the "few spoonfuls" that people use. The reaction also makes 0.360 mol of CaCO~3~, about 36 g of fine white powder that rinses away with the wash. That powder is the substance on the inside of the kettle. It was going to come out of the water somewhere, and the washing soda decided where.
+
+## Worked example: how concentrated is the vinegar?
+
+A 5.00 mL sample of vinegar is titrated with 0.1012 M sodium hydroxide. An indicator changes color when 41.35 mL has been added. What is the molarity of acetic acid in the vinegar?
+
+**Step 1: find the moles of base added.**
+
+$$0.04135\ \mathrm{L} \times \frac{0.1012\ \mathrm{mol\ NaOH}}{1\ \mathrm{L}} = 4.185 \times 10^{-3}\ \mathrm{mol\ NaOH}.$$
+
+**Step 2: cross the equation.** One hydroxide reacts with one molecule of acetic acid, so the sample held 4.185 × 10^−3^ mol of the acid.
+
+**Step 3: divide by the volume of the sample**, not by the volume of base:
+
+$$\frac{4.185 \times 10^{-3}\ \mathrm{mol}}{0.00500\ \mathrm{L}} = 0.837\ \mathrm{M}.$$
+
+**Checking the result.** Multiply by the molar mass of acetic acid, 60.05 g/mol, and you get 50.3 g in each liter. That is about 5% by mass, the usual figure on a vinegar label. It also agrees with the 0.0833 mol in 100 mL that [Unit 3](unit-03.qmd) asked you to take on trust. Notice that the acid is weak and the titration did not care. Hydroxide takes hydrogen ions from the molecules that still hold them, so every molecule is counted in the end.
+
+### The same reasoning in a new setting: checking an iron tablet
+
+An iron supplement claims 65 mg of iron per tablet, in the form of Fe^2+^. A technician dissolves one tablet in dilute acid and adds 0.01000 M potassium permanganate. Permanganate ion is deep purple, and it loses its color as it reacts:
+
+$$\mathrm{MnO_4^-} + 5\,\mathrm{Fe^{2+}} + 8\,\mathrm{H^+} \longrightarrow \mathrm{Mn^{2+}} + 5\,\mathrm{Fe^{3+}} + 4\,\mathrm{H_2O}.$$
+
+The first faint pink that stays, after 23.28 mL, shows that the Fe^2+^ is used up. The reaction is redox this time, not acid and base, but the calculation is the one you just did: volume times molarity, then the mole ratio, then whatever unit the question asks for.
+
+$$0.02328\ \mathrm{L} \times \frac{0.01000\ \mathrm{mol\ MnO_4^-}}{1\ \mathrm{L}} \times \frac{5\ \mathrm{mol\ Fe^{2+}}}{1\ \mathrm{mol\ MnO_4^-}} \times \frac{55.845\ \mathrm{g}}{1\ \mathrm{mol\ Fe}} = 0.0650\ \mathrm{g}.$$
+
+That is 65.0 mg, so the label holds up. Oxidation numbers explain the 5 in the ratio. Manganese drops from +7 to +2 and takes up five electrons, while each iron goes from +2 to +3 and gives up one. It takes five irons to feed one manganese.
+
+## A misreading to avoid
+
+In everyday speech, "strong" coffee is coffee with a lot in it, and it is natural to read "strong acid" the same way. In chemistry they are separate ideas. *Strong* says what fraction of the molecules are ionized. *Concentrated* says how much is dissolved in each liter.
+
+All four combinations exist. Hydrochloric acid at 12 M is both strong and concentrated. The same acid at 0.001 M is still strong, because every molecule is ionized, but it is very dilute. Acetic acid is weak at every concentration you are likely to meet, and vinegar is a moderately concentrated solution of it.
+
+Put two of these side by side. The 0.001 M hydrochloric acid has a hydrogen ion concentration of 0.001 M. Vinegar is 0.84 M in a weak acid, and even though only a small fraction of it is ionized, its hydrogen ion concentration is close to 0.004 M, about four times higher. The solution of the weak acid is the more acidic of the two. [Unit 14](unit-14.qmd) shows how that number is found. For now, when you read "strong," think "fully ionized," and look elsewhere for how much there is.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. Begin each one by listing the particles that are really present.
+
+1. A beaker holds 0.050 M aluminum sulfate, Al~2~(SO~4~)~3~. Find the concentration of each ion. All the ions together should come to five times 0.050 M.
+2. How would you prepare 250. mL of 0.600 M HCl from a 12.0 M stock? The volume of stock should be between 10 and 15 mL. Say what you would do with it, step by step.
+3. Use the solubility grid to decide what happens when these are mixed: silver nitrate and magnesium chloride; sodium sulfate and barium nitrate; ammonium chloride and copper(II) nitrate. Write net ionic equations where something happens. One of the three pairs does nothing.
+4. You mix 25.0 mL of 0.150 M AgNO~3~ with 35.0 mL of 0.0800 M CaCl~2~. Find the limiting ion and the mass of AgCl that forms. Remember how many chloride ions each CaCl~2~ brings. The mass should be a little over half a gram.
+5. Assign oxidation numbers, then say which of these are redox reactions: hydrochloric acid with sodium hydroxide; sodium metal with chlorine gas; barium chloride with sodium sulfate; carbon monoxide burning to carbon dioxide. You should find two.
+6. Milk of magnesia is solid magnesium hydroxide in water. What mass of Mg(OH)~2~ neutralizes 20.0 mL of 0.120 M HCl? Expect about 70 mg.
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 3.3, Molarity](https://openstax.org/books/chemistry-2e/pages/3-3-molarity), for concentration and dilution;
+- [Section 4.2, Classifying Chemical Reactions](https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions), for precipitation, neutralization and redox;
+- [Section 4.5, Quantitative Chemical Analysis](https://openstax.org/books/chemistry-2e/pages/4-5-quantitative-chemical-analysis), for titrations;
+- [Section 11.2, Electrolytes](https://openstax.org/books/chemistry-2e/pages/11-2-electrolytes), for ions and molecules in water.
+
+The [resources page](../resources/index.qmd) lists the course's free materials, and the [schedule](../schedule.qmd) shows what follows.
+
+## Where this goes next
+
+Some of the reactions in this unit fizzed. You can weigh a precipitate and titrate an acid, but a gas escapes, spreads out and will not sit still on a balance. [Unit 5](unit-05.qmd) shows how to count the molecules of a gas anyway. It turns out that four quantities you can read from instruments, pressure, volume, temperature and amount, are tied together by one short equation, and that equation takes the place that molar mass and molarity have held so far.

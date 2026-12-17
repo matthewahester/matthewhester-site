@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" role="img" aria-labelledby="t d">
+  <title id="t">Where the mass sits decides the rotational inertia</title>
+  <desc id="d">Five objects with their rotational inertia. A hoop has M R squared, a disk one half M R squared, a solid sphere two fifths M R squared. A thin rod turning about its center has one twelfth M L squared and about its end one third M L squared.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="359" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Where the mass sits decides the rotational inertia</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">M is the mass, R the radius and L the length; the dot marks the axis</text>
+  <circle cx="86" cy="152" r="46" fill="#fdfcfa" stroke="#1f6fc4" stroke-width="8"/>
+  <circle cx="212" cy="152" r="49" fill="#dce9f8" stroke="#1f6fc4" stroke-width="2"/>
+  <circle cx="338" cy="152" r="49" fill="#dce9f8" stroke="#1f6fc4" stroke-width="2"/>
+  <path d="M 289 152 Q 338 176 387 152" fill="none" stroke="#1f6fc4" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 289 152 Q 338 128 387 152" fill="none" stroke="#1f6fc4" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+  <rect x="412" y="147" width="104" height="10" rx="3" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.8"/>
+  <rect x="542" y="147" width="104" height="10" rx="3" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.8"/>
+  <circle cx="86" cy="152" r="4.5" fill="#1c1b19"/>
+  <circle cx="212" cy="152" r="4.5" fill="#1c1b19"/>
+  <circle cx="338" cy="152" r="4.5" fill="#1c1b19"/>
+  <circle cx="464" cy="152" r="4.5" fill="#1c1b19"/>
+  <circle cx="546" cy="152" r="4.5" fill="#1c1b19"/>
+  <text x="86" y="234" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">hoop</text>
+  <text x="86" y="284" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#1c1b19" font-weight="bold"><tspan font-style="italic">MR</tspan><tspan dy="-6.12" font-size="12.92">2</tspan></text>
+  <text x="212" y="234" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">solid disk</text>
+  <text x="212" y="284" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#1c1b19" font-weight="bold">½<tspan font-style="italic">MR</tspan><tspan dy="-6.12" font-size="12.92">2</tspan></text>
+  <text x="338" y="234" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">solid sphere</text>
+  <text x="338" y="284" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#1c1b19" font-weight="bold">⅖<tspan font-style="italic">MR</tspan><tspan dy="-6.12" font-size="12.92">2</tspan></text>
+  <text x="464" y="234" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">thin rod,</text>
+  <text x="464" y="251" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">about its center</text>
+  <text x="464" y="284" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#1c1b19" font-weight="bold">¹⁄₁₂<tspan font-style="italic">ML</tspan><tspan dy="-6.12" font-size="12.92">2</tspan></text>
+  <text x="594" y="234" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">thin rod,</text>
+  <text x="594" y="251" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">about one end</text>
+  <text x="594" y="284" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" fill="#1c1b19" font-weight="bold">⅓<tspan font-style="italic">ML</tspan><tspan dy="-6.12" font-size="12.92">2</tspan></text>
+  <text x="40" y="330" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">The hoop keeps all its mass at the rim, so it is the hardest of the three round shapes to start or stop.</text>
+</svg>

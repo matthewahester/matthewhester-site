@@ -1,0 +1,183 @@
+# Unit 11: Molecular Geometry and Intermolecular Forces
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The situations in them are invented for teaching. Bond angles, dipole moments, boiling points and solubilities are ordinary reference values, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+A gecko can run up a clean window and across the ceiling. It has no glue on its feet and no suction cups. What it has is about half a million tiny hairs on each foot, every one split into hundreds of finer tips, so small that they come within a few molecules' width of the glass. At that distance the molecules of the foot and the molecules of the glass attract one another. Each attraction is next to nothing. Added together, they hold up the animal.
+
+Attractions of the same kind act between any two molecules that come close. They decide whether a substance is a gas, a liquid or a solid on your kitchen table, whether it will dissolve in water, and how long a vitamin stays in your body. How can you tell from a formula how strong they will be? The trail begins, perhaps surprisingly, with the molecule's shape.
+
+### Why shape comes first
+
+Sulfur dioxide and carbon dioxide look like close relatives on paper. Each has one central atom joined to two oxygens. Yet sulfur dioxide dissolves in water dozens of times better, and it turns to a liquid at −10 °C, a temperature at which carbon dioxide is still firmly a gas. The difference comes down to geometry: one molecule is bent and the other is straight. A Lewis structure does not show that, so the first job is to get from the flat drawing to the real shape.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- predict the shape and the approximate bond angles of a molecule from its Lewis structure;
+- explain how lone pairs change the shape and the angles;
+- decide whether a molecule is polar by combining its shape with the polarity of its bonds;
+- name the attractions that act between molecules of a given substance;
+- rank substances by boiling point, and predict which will dissolve in water;
+- explain the difference between breaking a molecule apart and separating molecules from one another.
+
+## Words we will use carefully
+
+- **Electron group.** A lone pair or a bond of any kind around an atom. A double or triple bond counts as one group.
+- **VSEPR.** Short for valence shell electron pair repulsion: the rule that electron groups around an atom settle as far apart as they can.
+- **Bond dipole.** The uneven sharing of electrons in a polar bond, drawn as an arrow toward the more electronegative atom.
+- **Polar molecule.** A molecule whose bond dipoles do not cancel, so that it has a slightly negative side and a slightly positive one.
+- **Intermolecular forces.** The attractions *between* molecules.
+- **Dispersion force.** An attraction that comes from brief, shifting unevenness in the electrons. Every molecule has it.
+- **Dipole-dipole force.** The attraction between the opposite ends of polar molecules.
+- **Hydrogen bond.** The attraction between a hydrogen atom that is bonded to N, O or F and a lone pair on another N, O or F atom.
+
+## From drawing to shape
+
+### Electron groups keep apart
+
+Electrons repel one another, so the groups of electrons around an atom spread out as far as they can. That single idea, called VSEPR, predicts most molecular shapes. Draw the Lewis structure, count the groups around the central atom, and place them as far apart as possible. Two groups end up on opposite sides. Three point to the corners of a triangle. Four point to the corners of a *tetrahedron*, which gives them more room than a flat square would.
+
+![Eight common molecular shapes, with their bond angles](../assets/figures/unit-11/vsepr-shapes.svg){fig-alt="Eight shapes. Linear CO2, 180 degrees; trigonal planar BF3, 120; bent SO2, 119; tetrahedral CH4, 109.5; trigonal pyramidal NH3, 107; bent H2O, 104.5; trigonal bipyramidal PF5, 90 and 120; octahedral SF6, 90."}
+
+You can make the first four arrangements with party balloons. Tie two, three or four together at their necks, and they will push one another into exactly these positions.
+
+### Lone pairs take up room but do not show
+
+The name of a shape describes only where the *atoms* are. A lone pair helps push the groups into position and is then left out of the name. Methane, ammonia and water all have four groups around the central atom. Methane has four atoms there and is tetrahedral. Ammonia has three atoms and a lone pair, and is a low pyramid. Water has two atoms and two lone pairs, and is bent.
+
+A lone pair is held by one nucleus and not two, so it spreads out more than a shared pair does and pushes harder. The angles show it. They go from 109.5° in methane to 107° in ammonia, and to 104.5° in water.
+
+For a larger molecule, treat each inner atom on its own. In ethanol, CH~3~CH~2~OH, each carbon has four groups and is tetrahedral, while the oxygen, with two bonds and two lone pairs, is bent.
+
+## Polar bonds and polar molecules
+
+### Adding up the pulls
+
+In a polar bond the electrons are drawn toward one end. Whether the whole *molecule* has a negative side and a positive side depends on how its bonds are arranged.
+
+![Bond dipoles in carbon dioxide, sulfur dioxide and water, and the total for each](../assets/figures/unit-11/bond-dipoles.svg){fig-alt="Three molecules with bond dipole arrows. In linear CO2 the two arrows are opposite and cancel, total 0. In bent SO2 and bent H2O the arrows add, giving dipole moments of 1.63 and 1.85 debye."}
+
+Picture each bond as a person pulling on a rope tied to the central atom. In carbon dioxide two people of equal strength pull in exactly opposite directions, and nothing moves. The bonds are polar, and the molecule is not. In water and in sulfur dioxide the two pulls are at an angle, so part of each adds to the other.
+
+This gives a quick test. If every outer atom is the same and the central atom has no lone pairs, the pulls cancel and the molecule is nonpolar. So CCl~4~, BF~3~ and SF~6~ are all nonpolar, although their bonds are strongly polar. Replace one outer atom, as in CHCl~3~, or add lone pairs, as in NH~3~, and the balance is usually lost. Molecules made only of carbon and hydrogen are nonpolar, or very nearly so, because C–H bonds have almost no polarity to begin with.
+
+## Attractions between molecules
+
+### Dispersion: the force that is always there
+
+Even in a nonpolar molecule, the electrons are in motion. At any instant there may be a few more on one side than on the other, and for that instant the molecule has a positive and a negative end. This disturbs the electrons of a molecule nearby, and the two attract. A moment later the pattern has changed, but the attraction remains on average.
+
+Molecules with more electrons are easier to disturb, and so they attract more strongly. The halogens show it well. None of them is polar. Chlorine, with 34 electrons per molecule, boils at −34 °C and is a gas at room temperature. Bromine, with 70, boils at 59 °C and is a liquid. Iodine, with 106, is a solid. For large molecules dispersion can be the strongest attraction of all, and it is the one that holds up the gecko.
+
+### Dipole-dipole attraction
+
+Polar molecules attract one another as well because the positive end of one tends to settle near the negative end of the next. This comes *in addition to* dispersion, so compare molecules with similar numbers of electrons when you want to see its effect.
+
+### Hydrogen bonds
+
+When hydrogen is bonded to nitrogen, oxygen or fluorine, the pair of electrons is pulled so far away that the hydrogen is left nearly bare. It is then strongly attracted to a lone pair on an N, O or F atom of a neighboring molecule. This is a *hydrogen bond*. Other bonds to hydrogen are not polar enough for it, and other atoms are too large to let the hydrogen come close.
+
+![Hydrogen bonds between water molecules, compared with the covalent bonds inside them](../assets/figures/unit-11/hydrogen-bonds-in-water.svg){fig-alt="A water molecule joined by four dashed hydrogen bonds to neighbors: two through its own hydrogens and two to its oxygen. Bars compare the energies: O–H covalent bond 464 kJ per mole, hydrogen bond about 20 kJ per mole."}
+
+Water is exceptionally good at this. Each molecule has two hydrogens to offer and two lone pairs to accept them, so it can hold on to four neighbors at once. Ice is open and airy because of this arrangement, and that is why it floats. Hydrogen bonds also hold together the two strands of DNA: strongly enough to keep them paired, and weakly enough that a cell can unzip them.
+
+| Attraction | Where it acts | Typical energy, kJ/mol |
+|---|---|---|
+| dispersion | between all molecules | under 1 to about 40 |
+| dipole-dipole | between polar molecules | about 5 to 25 |
+| hydrogen bond | between N–H, O–H or F–H and a lone pair on N, O or F | about 10 to 40 |
+| covalent bond, for comparison | *inside* a molecule | about 150 to 1000 |
+
+## What the attractions decide
+
+### Boiling points
+
+A liquid boils when its molecules have enough energy to leave one another for good. The stronger the attractions, the higher the temperature has to be.
+
+![Boiling points of hydrogen compounds in Groups 14 to 17, by period](../assets/figures/unit-11/hydride-boiling-points.svg){fig-alt="Boiling points by period for four groups. Group 14 rises steadily from methane, −161 °C. In the others the Period 2 compound sits far above the trend: water 100, HF 20, ammonia −33 °C. On trend, water would be about −80."}
+
+In Group 14 the boiling points climb steadily from methane to SnH~4~, because the number of electrons grows. The other three groups follow the same trend from Period 3 on. But ammonia, water and hydrogen fluoride stand far above it. If water had only dispersion and ordinary dipole forces, it would boil near −80 °C, and there would be no oceans. Hydrogen bonding adds roughly 180 °C.
+
+### Solubility
+
+For one substance to dissolve in another, the molecules of each must make room for the other. That works when the new attractions are about as good as the old ones. The short version is *like dissolves like*: polar and hydrogen-bonding substances mix with water, and nonpolar substances mix with oil.
+
+Many molecules have a part of each kind, and then the question is which part wins.
+
+![Solubility in water of straight-chain alcohols with one to eight carbon atoms](../assets/figures/unit-11/alcohol-solubility.svg){fig-alt="Solubility on a log scale against carbon atoms. Alcohols with 1 to 3 carbons mix with water in any amount. Then 4 carbons 7.4 g per 100 g of water, 5: 2.2, 6: 0.60, 7: 0.17, 8: 0.054."}
+
+The OH group of an alcohol fits well among water molecules. The carbon chain does not, since water molecules would have to give up some of their hydrogen bonds to make room for it and would get little in return. With up to three carbons, the OH group wins completely. With eight, the chain wins almost completely. Ionic solids were covered in [Unit 4](unit-04.qmd): water's δ− side surrounds the positive ions and its δ+ side the negative ones, and for many salts that is enough to take the crystal apart.
+
+## Worked example: two gases from a chimney
+
+A coal-fired power plant gives off both CO~2~ and SO~2~. Spraying the smoke with water, usually with lime added, takes out most of the SO~2~ and leaves nearly all the CO~2~ behind. Use shape and polarity to explain why SO~2~ is so much more soluble.
+
+**Step 1: draw the Lewis structures.** CO~2~ has 16 valence electrons, and its structure is O=C=O, with no lone pairs on carbon. SO~2~ has 6 + 2(6) = 18. The two extra electrons form a lone pair on the sulfur.
+
+**Step 2: count the groups around the central atom.** Carbon has two, the two double bonds. Sulfur has three, two bonds and a lone pair.
+
+**Step 3: name the shapes.** Two groups give a linear molecule, 180°. Three groups point to the corners of a triangle, and with one corner taken by a lone pair the molecule is bent. Its angle is a little under 120°; the measured value is 119°.
+
+**Step 4: add up the bond dipoles.** The electronegativity differences are almost the same, 3.44 − 2.55 = 0.89 for C–O and 3.44 − 2.58 = 0.86 for S–O. In linear CO~2~ the two dipoles cancel. In bent SO~2~ they add.
+
+**Checking the result.** The polarity of the bonds is nearly equal, so it cannot be the cause. The shape is. Sulfur dioxide is polar and is drawn to water molecules, while carbon dioxide is not. The boiling points point the same way, since SO~2~ molecules also hold on to one another better. Note that a single lone pair, which does not even appear in the formula, made all the difference.
+
+## Worked example: three substances of the same size
+
+Put these in order of boiling point: ethanol, CH~3~CH~2~OH; propane, CH~3~CH~2~CH~3~; and dimethyl ether, CH~3~OCH~3~.
+
+**Step 1: compare the dispersion forces.** Count electrons. Propane has 3(6) + 8(1) = 26. Ethanol and dimethyl ether both have 2(6) + 6(1) + 8 = 26. The numbers are equal, and so dispersion will be similar in all three.
+
+**Step 2: look for polar molecules.** Propane contains only carbon and hydrogen and is practically nonpolar. Dimethyl ether has an oxygen with two lone pairs, so it is bent there and polar. Ethanol is polar too.
+
+**Step 3: look for hydrogen bonds.** In ethanol one hydrogen is attached to the oxygen, so ethanol molecules can form hydrogen bonds with one another. In dimethyl ether every hydrogen is attached to carbon, so they cannot.
+
+**Step 4: rank them.** Propane is lowest, dimethyl ether next, and ethanol highest.
+
+**Checking the result.** The measured values are −42 °C, −25 °C and 78 °C. The order is right, and the gaps are instructive. Ordinary polarity is worth 17 °C here, and hydrogen bonding another 103 °C. Ethanol and dimethyl ether even have the same molecular formula, C~2~H~6~O. The same atoms joined in a different order give a liquid in one case and a gas in the other.
+
+### The same reasoning in a new setting: which vitamins does the body store?
+
+A nutrition leaflet says that vitamin C has to be eaten almost every day, while the body can store vitamin D for months. Can the structures explain this?
+
+Vitamin C is C~6~H~8~O~6~, with four OH groups on a frame of only six carbons. Vitamin D~3~ is C~27~H~44~O, with a single OH group on a frame of 27. The earlier examples compared whole small molecules. Here the useful measure is the one from the alcohol figure: how many carbons does each OH group have to carry? For vitamin C it is one and a half, well inside the range that mixes freely with water. For vitamin D~3~ it is 27, far beyond octanol, which is already almost insoluble.
+
+So vitamin C travels in the blood and in urine, and any surplus is soon washed out. Vitamin D~3~ dissolves in fat and stays there. The same reasoning carries a warning. A surplus of vitamin C mostly leaves, but a surplus of vitamin D builds up, and over time it can reach a harmful level.
+
+## A misreading to avoid
+
+What is inside the bubbles of boiling water? Many people say hydrogen and oxygen, because they have been told that heat "breaks the bonds" in water when it boils.
+
+The bubbles contain water: whole H~2~O molecules, in the gas phase. (The small bubbles that appear much earlier, as a pan warms up, are air that had been dissolved.) The energies make the point. Turning a mole of liquid water into vapor takes about 41 kJ. Breaking both O–H bonds in a mole of water takes 2 × 464 = 928 kJ, more than twenty times as much. If boiling broke water molecules apart, every kettle would fill the kitchen with an explosive mixture.
+
+The trouble lies in the word "bond." A hydrogen bond is an attraction between one molecule and the next, and boiling overcomes it. The O–H bond is a shared pair of electrons inside a molecule, and boiling does not touch it. When you read that "bonds are broken," ask which kind is meant, between the molecules or within them.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. Start each one with a Lewis structure, even if it feels unnecessary.
+
+1. Predict the shape and the approximate bond angles of CS~2~, PCl~3~ and SiF~4~. All three are different.
+2. Which of these molecules are polar: CCl~4~, CHCl~3~, NH~3~, BF~3~, H~2~S? Two of the five are not.
+3. Pentane and neopentane are both C~5~H~12~, and neither is polar. Pentane is a long chain and boils at 36 °C. Neopentane is compact, almost a ball, and boils at 10 °C. Suggest a reason. Think about how closely two molecules can lie side by side.
+4. Which of these can form hydrogen bonds with other molecules of its own kind: CH~3~F, CH~3~OH, CH~3~OCH~3~, CH~3~NH~2~? Exactly two can. Check what each hydrogen is attached to.
+5. A soap particle has a long hydrocarbon chain with a charged group at one end. Explain how many such particles together can lift grease from a plate into water, and say which end points which way.
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 7.6, Molecular Structure and Polarity](https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity), for VSEPR and dipole moments;
+- [Section 10.1, Intermolecular Forces](https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces), for the three kinds of attraction;
+- [Section 10.3, Phase Transitions](https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions), for what happens when a liquid boils;
+- [Section 11.3, Solubility](https://openstax.org/books/chemistry-2e/pages/11-3-solubility), for what dissolves in what.
+
+The [resources page](../resources/index.qmd) lists the course's free materials.
+
+## Where this goes next
+
+Most of the course so far has asked *whether* something happens: which products form, how much heat comes out, what mixes with what. It has said nothing about how long you will have to wait. Hydrogen and oxygen can share a flask for years without reacting, although the change to water would release a great deal of energy, and then a spark finishes the job in a thousandth of a second. [Unit 12](unit-12.qmd) is about time: what sets the speed of a reaction, and how to change it.

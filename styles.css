@@ -563,6 +563,85 @@ main a {
   font-weight: inherit;
 }
 
+/* Featured single course hero card (index.qmd and teaching.qmd):
+   sets the uncropped 4:3 poster beside its caption in the 800px column
+   on wide screens, collapsing to a stacked card on narrow screens. */
+.course-hero-card-featured {
+  display: grid;
+  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  align-items: start;
+  border: 1px solid var(--stone-200);
+  margin: 1.25rem 0 1.75rem 0;
+  transition: border-color 160ms ease;
+}
+.course-hero-card-featured:hover {
+  border-color: var(--stone-900);
+}
+.course-hero-card-featured > p {
+  margin: 0;
+}
+.course-hero-card-featured img,
+.course-hero-card-featured .course-hero-card-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.course-hero-card-featured .course-hero-card-caption {
+  padding: 1.1rem 1.25rem;
+}
+.course-hero-card-meta {
+  margin-bottom: 0.55rem;
+  font-size: 0.85rem;
+  color: var(--stone-500);
+}
+.course-hero-card-meta p {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+@media (max-width: 660px) {
+  .course-hero-card-featured {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Ruled two-column showcase for text-led synthetic reference courses on
+   the homepage. Follows the .feature-card grammar: white paper, firm
+   top rule darkening to iron on hover, square edges, no placeholder art. */
+.reference-course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1.5rem;
+  margin: 1.25rem 0 2rem 0;
+}
+.reference-course-card {
+  border-top: 2px solid var(--stone-900);
+  padding: 0.85rem 0 0 0;
+  transition: border-top-color 160ms ease;
+}
+.reference-course-card:hover {
+  border-top-color: var(--iron-accent);
+}
+.reference-course-card h3 {
+  margin: 0 0 0.45rem 0;
+  font-size: 1.08rem;
+}
+.reference-course-card h3 a {
+  color: var(--stone-900);
+  font-weight: inherit;
+  text-decoration: none;
+  border-bottom: none;
+}
+.reference-course-card h3 a:hover {
+  color: var(--iron-accent);
+}
+.reference-course-card p {
+  margin: 0.45rem 0 0 0;
+  font-size: 0.95rem;
+}
+
 /* -------------------------------------------------------------
    Course status labels
    -------------------------------------------------------------
@@ -598,6 +677,16 @@ main a {
 /* Maintained public reference — the base pill, named explicitly so
    every state has a class of its own. */
 .course-status-maintained-public-reference {
+  color: var(--stone-700);
+}
+/* Synthetic reference — full demonstration course site with no real
+   institution, instructor, or students. Dashed shale border on light
+   stone plate distinguishes it from a live Current offering without
+   introducing a second accent color. */
+.course-status-synthetic-reference {
+  border-style: dashed;
+  border-color: var(--stone-500);
+  background-color: var(--stone-50);
   color: var(--stone-700);
 }
 /* In development — a dashed edge reads as "provisional" without

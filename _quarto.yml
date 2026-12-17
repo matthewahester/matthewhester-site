@@ -12,6 +12,7 @@ project:
   render:
     - "*.qmd"
     - "!course-*/"
+    - "!reference-courses/"
 
   # Registry gate. courses.yml is the authoritative course source, so a
   # violation must stop the render rather than reach the Course Library.
@@ -27,8 +28,8 @@ project:
   # course marks the Library rows show, and the hero thumbnails that
   # index.qmd and teaching.qmd name in srcset.
   resources:
-    - assets/images/course-motifs/thumbs/*.webp
-    - assets/images/course-motifs/marks/*.webp
+    - assets/images/course-motifs/thumbs/intro-stats-hero*.webp
+    - assets/images/course-motifs/marks/intro-stats-mark*.webp
 website:
   title: "Matt Hester"
   site-url: https://matthewhester.com

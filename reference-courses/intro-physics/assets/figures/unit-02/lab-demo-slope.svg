@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="680" height="390" role="img" aria-labelledby="t d">
+  <title id="t">Reading an acceleration from a velocity-time plot</title>
+  <desc id="d">Five velocity readings from 0.20 meters per second at zero seconds to 1.18 meters per second at 2.0 seconds lie close to a straight line. A slope triangle shows a rise of 0.98 meters per second over 2.0 seconds, a slope of 0.49 meters per second squared.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="389" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Reading an acceleration from a velocity-time plot</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">Demonstration readings for a track tilted at 3.0°</text>
+  <line x1="72" y1="72" x2="72" y2="336" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="203.82" y1="72" x2="203.82" y2="336" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="335.64" y1="72" x2="335.64" y2="336" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="467.45" y1="72" x2="467.45" y2="336" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="599.27" y1="72" x2="599.27" y2="336" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="336" x2="652" y2="336" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="298.29" x2="652" y2="298.29" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="260.57" x2="652" y2="260.57" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="222.86" x2="652" y2="222.86" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="185.14" x2="652" y2="185.14" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="147.43" x2="652" y2="147.43" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="109.71" x2="652" y2="109.71" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="72" x2="652" y2="72" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="336" x2="652" y2="336" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="72" y1="72" x2="72" y2="336" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="72" y="353" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.0</text>
+  <text x="203.82" y="353" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.5</text>
+  <text x="335.64" y="353" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1.0</text>
+  <text x="467.45" y="353" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1.5</text>
+  <text x="599.27" y="353" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">2.0</text>
+  <text x="64" y="340" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0.0</text>
+  <text x="64" y="302.29" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0.2</text>
+  <text x="64" y="264.57" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0.4</text>
+  <text x="64" y="226.86" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0.6</text>
+  <text x="64" y="189.14" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0.8</text>
+  <text x="64" y="151.43" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">1.0</text>
+  <text x="64" y="113.71" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">1.2</text>
+  <text x="64" y="76" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">1.4</text>
+  <text x="362" y="374" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">time (s)</text>
+  <text x="28" y="204" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 28 204)">velocity (m/s)</text>
+  <polyline points="72,297.53 638.82,98.87" fill="none" stroke="#c4571f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="72" y1="297.53" x2="599.27" y2="297.53" stroke="#8a8780" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="599.27" y1="297.53" x2="599.27" y2="115.37" stroke="#8a8780" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <circle cx="72" cy="298.29" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="72" cy="298.29" r="5" fill="#1f6fc4"/>
+  <circle cx="203.82" cy="249.26" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="203.82" cy="249.26" r="5" fill="#1f6fc4"/>
+  <circle cx="335.64" cy="207.77" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="335.64" cy="207.77" r="5" fill="#1f6fc4"/>
+  <circle cx="467.45" cy="156.86" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="467.45" cy="156.86" r="5" fill="#1f6fc4"/>
+  <circle cx="599.27" cy="113.49" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="599.27" cy="113.49" r="5" fill="#1f6fc4"/>
+  <text x="335.64" y="289.53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke">run 2.0 s</text>
+  <text x="591.27" y="232.29" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke">rise 0.98 m/s</text>
+  <text x="235.45" y="136.11" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke">slope 0.49 m/s<tspan dy="-4.68" font-size="9.88">2</tspan><tspan dy="4.68">: the acceleration</tspan></text>
+  <text x="103.64" y="322.8" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke">intercept 0.20 m/s: the velocity when recording began</text>
+</svg>

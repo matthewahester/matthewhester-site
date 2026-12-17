@@ -1,0 +1,257 @@
+# Unit 12: Chemical Kinetics and Catalysis
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The readings, doses and shelf lives in them are invented for teaching. Activation energies and other constants are ordinary reference values, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+Bend a glow stick until it snaps, and it shines for a night. Put it in the freezer when the party is over, and it goes dim. Take it out the next evening, let it warm up, and it brightens again, with hours of light to spare. Nothing was added. The chemicals are the same as before. All that changed was the speed of the reaction.
+
+[Unit 11](unit-11.qmd) ended with a flask of hydrogen and oxygen that can stand for years without reacting, although the reaction would release a great deal of energy. What sets the speed of a chemical change? And once you know, how could you slow down the reactions you dislike, such as milk turning sour, and hurry along the ones you want?
+
+### Why speed is a question of its own
+
+The energy a reaction releases tells you where it would like to go. It does not tell you when it will get there. The pages of a book would give out heat if they turned into carbon dioxide and water, but a library does not burst into flames, because at room temperature that reaction is too slow to notice.
+
+People who work with reactions need to know the timing. A pharmacist has to say how often a medicine should be taken. An engineer has to decide how large a reactor must be, and that depends on how long the chemicals have to stay in it. The study of reaction speed is called *kinetics*.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- find average and instantaneous rates from a graph of concentration against time;
+- find a rate law and its rate constant from measurements of initial rates;
+- tell zero-, first- and second-order reactions apart, and use their integrated rate laws;
+- use a half-life to predict how much of a substance remains;
+- explain the effect of temperature by collisions and activation energy, and calculate it with the Arrhenius equation;
+- check a proposed mechanism against a rate law, and explain how a catalyst works.
+
+## Words we will use carefully
+
+- **Reaction rate.** The change in concentration per unit of time, usually in M/s.
+- **Rate law.** An equation, found by experiment, that gives the rate from the concentrations.
+- **Order.** The exponent of a concentration in the rate law.
+- **Rate constant, $k$.** The fixed number in a rate law. It depends on temperature and on any catalyst, but not on concentration.
+- **Half-life.** The time it takes for a concentration to fall to half its value.
+- **Activation energy, $E_\mathrm{a}$.** The smallest energy with which molecules must collide in order to react.
+- **Mechanism.** The series of simple steps by which a reaction takes place.
+- **Intermediate.** A substance made in one step of a mechanism and used up in a later one.
+- **Catalyst.** A substance that speeds up a reaction and is given back at the end.
+
+## Measuring a rate
+
+### Rate is a slope
+
+Add bleach to water colored with blue food dye, and the color fades. An instrument that measures how much light gets through can follow the dye's concentration from second to second.
+
+![Concentration of a fading dye against time, with the rate at two moments](../assets/figures/unit-12/rate-from-a-curve.svg){fig-alt="Dye concentration falls from 10.0 micromolar along a curve that flattens. A tangent at the start is steep, 0.150 micromolar per second. A tangent at 60 seconds, where 4.07 remains, is shallower, 0.061 micromolar per second."}
+
+In the first minute the concentration drops from 10.0 to 4.07 µM, so the *average rate* is
+
+$$\frac{10.0 - 4.07}{60}\ \mathrm{\mu M/s} = 0.099\ \mathrm{\mu M/s}.$$
+
+That number hides something, because the curve keeps changing its slope. The rate at one moment, the *instantaneous rate*, is the slope of the line that just touches the curve there. It is 0.150 µM/s at the start and only 0.061 µM/s after a minute. As the dye is used up, the reaction slows down.
+
+### One reaction, several speeds
+
+In a reaction such as
+
+$$2\,\mathrm{N_2O_5} \longrightarrow 4\,\mathrm{NO_2} + \mathrm{O_2},$$
+
+NO~2~ appears twice as fast as N~2~O~5~ disappears, and O~2~ forms only half as fast. To give the reaction a single rate, divide the change for each substance by its coefficient, and count a decrease as positive:
+
+$$\text{rate} = -\frac{1}{2}\,\frac{\Delta [\mathrm{N_2O_5}]}{\Delta t} = \frac{1}{4}\,\frac{\Delta [\mathrm{NO_2}]}{\Delta t} = \frac{\Delta [\mathrm{O_2}]}{\Delta t}.$$
+
+## Rate laws
+
+### How concentration enters
+
+Look again at the dye. At the start, the rate divided by the concentration is 0.150/10.0 = 0.015. After a minute it is 0.061/4.07 = 0.015. The ratio has not changed, so the rate is proportional to the concentration:
+
+$$\text{rate} = k\,[\mathrm{dye}], \qquad k = 0.015\ \mathrm{s^{-1}}.$$
+
+This is a *rate law*. For a reaction between A and B its general form is
+
+$$\text{rate} = k\,[\mathrm{A}]^m\,[\mathrm{B}]^n.$$
+
+The exponents $m$ and $n$ are the *orders*. They are usually 0, 1 or 2, and they have to be measured. If doubling [A] doubles the rate, the order in A is 1. If doubling [A] makes the rate four times as large, the order is 2. If it changes nothing, the order is 0.
+
+### Following a reaction through time
+
+A rate law tells you the speed at each concentration. With some calculus, it can be turned into a law for the concentration at each time. The results for the three simple orders are worth having side by side.
+
+| Order | Rate law | Concentration at time $t$ | Straight-line plot | Half-life |
+|---|---|---|---|---|
+| zero | rate $= k$ | $[\mathrm{A}] = [\mathrm{A}]_0 - kt$ | $[\mathrm{A}]$ against $t$ | $[\mathrm{A}]_0 / 2k$ |
+| first | rate $= k[\mathrm{A}]$ | $\ln[\mathrm{A}] = \ln[\mathrm{A}]_0 - kt$ | $\ln[\mathrm{A}]$ against $t$ | $0.693/k$ |
+| second | rate $= k[\mathrm{A}]^2$ | $1/[\mathrm{A}] = 1/[\mathrm{A}]_0 + kt$ | $1/[\mathrm{A}]$ against $t$ | $1/(k[\mathrm{A}]_0)$ |
+
+The fourth column is a practical test. Plot your readings in all three ways, and see which plot is a straight line.
+
+![The same concentration readings plotted in the three ways that test for reaction order](../assets/figures/unit-12/finding-the-order.svg){fig-alt="Six readings of NO2 over 300 s in three plots. Concentration against time curves, and so does its logarithm. One over concentration rises in a straight line from 50 to 212 per molar, so the reaction is second order."}
+
+The body gives examples of the first two orders. The enzyme that breaks down alcohol is fully occupied after even a single drink, so it works at one steady speed. The alcohol level falls by about the same *amount* every hour, which is zero order. Most medicines, at the much smaller concentrations used, leave at a rate proportional to the amount present, which is first order.
+
+### Half-life
+
+For a first-order process the half-life does not depend on how much you start with. Whatever is there now, half of it will be gone after one half-life, and half of the rest after the next.
+
+![Concentration of a medicine in the blood over five half-lives](../assets/figures/unit-12/half-life.svg){fig-alt="Medicine in blood, starting at 12.0 mg per liter. It halves every 4 hours: 6.0 at 4 h, 3.0 at 8 h, 1.5 at 12 h, 0.75 at 16 h. It reaches the lowest useful level, 3.0, after 8 hours."}
+
+This is special to first order, and it gives you a quick check on real data. If the first half of a substance takes 10 minutes to disappear and the next quarter takes 20, the process is not first order. A half-life that keeps doubling is the mark of a second-order reaction.
+
+## Why temperature matters so much
+
+### Collisions that count
+
+For two molecules to react, three things must happen. They must collide. They must be turned the right way, so that the right atoms meet. And they must hit hard enough to stretch and break the old bonds. The energy needed is the *activation energy*, $E_\mathrm{a}$.
+
+The first condition explains why concentration matters. Crowd more molecules into the same space, and they meet more often. It also explains why a solid reacts faster as a powder, since only the molecules at its surface can be hit. A log burns all evening, while the same wood as fine sawdust, blown into the air, can go up in a flash.
+
+In a gas at ordinary pressure each molecule has billions of collisions every second. If every one of them led to a reaction, everything that could react would be finished in an instant. Most collisions are simply too gentle. [Unit 6](unit-06.qmd) showed that the molecules of a gas have a wide range of speeds, with a thin tail of very fast ones. Those few do nearly all the chemistry.
+
+![Distribution of molecular energies at 300 K and 450 K, with an activation energy marked](../assets/figures/unit-12/energies-and-barrier.svg){fig-alt="Energy distributions at 300 K and 450 K with a barrier at 15 kJ per mole. The warmer curve is lower and wider. Beyond the barrier lie 0.7% of molecules at 300 K and 4.6% at 450 K."}
+
+Warming the gas moves the whole distribution only a little, but it fills the tail. This explains why a small rise in temperature can make such a large difference to a reaction, while the molecules move only slightly faster.
+
+### The Arrhenius equation
+
+The rate constant depends on temperature through
+
+$$k = A\,e^{-E_\mathrm{a}/RT},$$
+
+where $A$ depends on how often molecules collide and how well they are lined up, $R$ is 8.314 J/(mol·K), and $T$ is in kelvins. To compare two temperatures, use the form in which $A$ has dropped out:
+
+$$\ln\frac{k_2}{k_1} = \frac{E_\mathrm{a}}{R}\left(\frac{1}{T_1} - \frac{1}{T_2}\right).$$
+
+With an activation energy of 50 kJ/mol, going from 25 °C to 35 °C multiplies the rate by 1.9. This is where the rule of thumb comes from that ten degrees doubles the speed. It is only a rule of thumb. It fits reactions with activation energies near 50 kJ/mol, close to room temperature, and no others.
+
+## Routes: mechanisms and catalysts
+
+### Most reactions take several steps
+
+A balanced equation shows the start and the finish. It does not say how the atoms got from one to the other, and for most reactions that takes several simple collisions, one after another. The list of steps is the *mechanism*.
+
+Hydrogen peroxide, the antiseptic from [Unit 6](unit-06.qmd), breaks down quickly if a little iodide is added. The steps are
+
+$$\mathrm{H_2O_2} + \mathrm{I^-} \longrightarrow \mathrm{H_2O} + \mathrm{IO^-} \qquad \text{(slow)}$$
+
+$$\mathrm{H_2O_2} + \mathrm{IO^-} \longrightarrow \mathrm{H_2O} + \mathrm{O_2} + \mathrm{I^-} \qquad \text{(fast)}$$
+
+and they add up to 2 H~2~O~2~ → 2 H~2~O + O~2~. The IO^−^ is an *intermediate*. It is made in the first step and used in the second, so it does not appear in the overall equation.
+
+The slow step controls the whole, just as the narrowest stretch of a road controls the traffic. It is called the *rate-determining step*. Since it is a single collision between H~2~O~2~ and I^−^, it predicts
+
+$$\text{rate} = k\,[\mathrm{H_2O_2}]\,[\mathrm{I^-}],$$
+
+and this is the rate law that experiments give. Agreement of this kind supports a mechanism but does not prove it, since another mechanism might predict the same law. Disagreement rules a mechanism out.
+
+### What a catalyst does
+
+Iodide is used in the first step and given back in the second. It is a *catalyst*. It does not push the molecules any harder. It opens another route, and the new route has a lower barrier.
+
+![Energy along the uncatalyzed and the iodide-catalyzed routes for hydrogen peroxide](../assets/figures/unit-12/catalyzed-route.svg){fig-alt="Energy against reaction progress. Without catalyst, one barrier of 75 kJ. With iodide, two steps: a barrier of 56 kJ, then a small one, with IO− in the valley between. Both routes start at 0 and end at −189 kJ."}
+
+Lowering the barrier from 75 to 56 kJ/mol may not look dramatic. But the rate depends on it exponentially, and at 25 °C that change alone makes the reaction about 2000 times as fast. Catalase, an enzyme in your blood, does better still. It is the reason peroxide foams on a cut.
+
+Catalysts are everywhere. Enzymes run nearly every reaction in a living cell. A car's catalytic converter holds platinum and rhodium, on whose surfaces carbon monoxide and nitrogen oxides react before they can leave the tailpipe. And a catalyst can be unwelcome. [Unit 9](unit-09.qmd) left some chlorine atoms high in the atmosphere, where they do this:
+
+$$\mathrm{Cl} + \mathrm{O_3} \longrightarrow \mathrm{ClO} + \mathrm{O_2}, \qquad \mathrm{ClO} + \mathrm{O} \longrightarrow \mathrm{Cl} + \mathrm{O_2}.$$
+
+The chlorine atom comes out of the second step ready to begin again. The activation energy for attacking ozone falls from 17 kJ/mol to about 2 kJ/mol, and one chlorine atom can destroy many thousands of ozone molecules before some other reaction finally removes it.
+
+Notice what a catalyst does *not* do. In the figure both routes begin and end at the same levels. The enthalpy change is the same, and so is the amount of product you can get in the end. You only get there sooner.
+
+## Worked example: a rate law for exhaust gas
+
+In hot exhaust, nitrogen dioxide can react with carbon monoxide: NO~2~ + CO → NO + CO~2~. Three runs at one temperature gave these initial rates. Find the rate law and the rate constant.
+
+| Run | [NO~2~], M | [CO], M | Initial rate, M/s |
+|---|---|---|---|
+| 1 | 0.0100 | 0.0100 | 4.1 × 10^−5^ |
+| 2 | 0.0200 | 0.0100 | 1.6 × 10^−4^ |
+| 3 | 0.0200 | 0.0300 | 1.6 × 10^−4^ |
+
+**Step 1: find two runs in which only NO~2~ changes.** From run 1 to run 2, [NO~2~] doubles and [CO] stays the same. The rate grows by a factor of
+
+$$\frac{1.6 \times 10^{-4}}{4.1 \times 10^{-5}} = 3.9 \approx 4 = 2^2,$$
+
+so the order in NO~2~ is 2.
+
+**Step 2: find two runs in which only CO changes.** From run 2 to run 3, [CO] triples and the rate stays the same. The order in CO is 0.
+
+**Step 3: write the rate law and solve for $k$**, using any run:
+
+$$\text{rate} = k\,[\mathrm{NO_2}]^2, \qquad k = \frac{4.1 \times 10^{-5}\ \mathrm{M/s}}{(0.0100\ \mathrm{M})^2} = 0.41\ \mathrm{M^{-1}\,s^{-1}}.$$
+
+**Checking the result.** Test it on a run you did not use: 0.41 × (0.0200)^2^ = 1.6 × 10^−4^ M/s, which matches run 3. The units work as well, since M/s divided by M^2^ is M^−1^ s^−1^.
+
+How can CO be a reactant and yet make no difference? The rate law is telling you about the mechanism. Two NO~2~ molecules first collide in a slow step and make NO~3~. Carbon monoxide then reacts with the NO~3~ quickly. Extra CO only waits longer for something to do.
+
+## Worked example: how often should a medicine be taken?
+
+A medicine leaves the blood by a first-order process with a half-life of 4.0 h. Just after a dose its concentration is 12.0 mg/L. How much is left after 10.0 h, and when does the level reach 3.0 mg/L, the lowest at which it still works?
+
+**Step 1: find the rate constant.**
+
+$$k = \frac{0.693}{t_{1/2}} = \frac{0.693}{4.0\ \mathrm{h}} = 0.173\ \mathrm{h^{-1}}.$$
+
+**Step 2: use the integrated law for 10.0 h.**
+
+$$\ln[\mathrm{A}] = \ln(12.0) - (0.173)(10.0) = 2.485 - 1.73 = 0.75,$$
+
+$$[\mathrm{A}] = e^{0.75} = 2.1\ \mathrm{mg/L}.$$
+
+**Step 3: find the time to reach 3.0 mg/L.** Going from 12.0 to 6.0 to 3.0 takes two half-lives, or 8.0 h.
+
+**Checking the result.** After 10 h the level should be between the values at 8 h (3.0) and 12 h (1.5), and 2.1 is. So a dose every 8 hours keeps the medicine working.
+
+Would a double dose last twice as long? No. Starting at 24 mg/L adds just one more half-life, 4 hours, before the level falls to 3.0, while the peak becomes twice as high. This is why a label says how *often* to take a medicine and not only how much.
+
+### The same reasoning in a new setting: how long will the milk last?
+
+A carton of milk keeps for 10 days at 5 °C but only 2 days at 20 °C. How long would it last in a refrigerator set to 8 °C?
+
+The worked examples kept the temperature fixed and followed concentration. Now the temperature changes and the "product" is spoiled milk. The time to spoil is short when the rate is high, so the ratio of the rates is 10/2 = 5. First find the activation energy:
+
+$$E_\mathrm{a} = \frac{R \ln 5}{\dfrac{1}{278.15} - \dfrac{1}{293.15}} = \frac{(8.314)(1.609)}{1.840 \times 10^{-4}}\ \mathrm{J/mol} = 7.3 \times 10^4\ \mathrm{J/mol},$$
+
+or 73 kJ/mol.
+
+Then compare 8 °C with 5 °C. The Arrhenius equation gives a rate 1.40 times as high, so the milk lasts 10/1.40, or about 7 days. Three degrees cost you three days.
+
+Milk is soured by living bacteria, and no single reaction is responsible. Over a small range of temperature the equation still describes it well, and food scientists use it in just this way. It would fail at 80 °C, where the bacteria die.
+
+## A misreading to avoid
+
+It is natural to think that the coefficients in the balanced equation are the exponents in the rate law. This unit has already shown two cases where they are not. In NO~2~ + CO → NO + CO~2~ the coefficients are 1 and 1, and the orders are 2 and 0. In 2 H~2~O~2~ → 2 H~2~O + O~2~ with iodide, the coefficient of peroxide is 2, its order is 1, and iodide, which is not even in the equation, has an order of 1.
+
+The overall equation is a summary of what goes in and what comes out. The rate depends on the *slowest step*, and the summary does not show the steps. Only for a single elementary step can you read the orders from the equation.
+
+The mistake is all the more tempting because [Unit 13](unit-13.qmd) introduces an expression, the equilibrium constant, in which coefficients *do* become exponents. Keep the two apart. A rate law is measured. An equilibrium constant is written down from the balanced equation.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. Check the units of every rate constant, because they tell you the order.
+
+1. In the reaction 2 N~2~O~5~ → 4 NO~2~ + O~2~, the N~2~O~5~ is disappearing at 0.0080 M/s. How fast is NO~2~ forming? It should be faster.
+2. A reaction has the rate law rate = $k\,[\mathrm{A}]\,[\mathrm{B}]^2$. By what factor does the rate change if both concentrations are doubled? If only [A] is halved?
+3. Caffeine leaves the body by a first-order process with a half-life of about 5 hours. If a coffee at 4 p.m. contains 200 mg, how much caffeine is left at 11 p.m.? Expect between 50 and 100 mg.
+4. A reaction has an activation energy of 75 kJ/mol. How many times as fast does it go at body temperature, 37 °C, as at 25 °C? The factor should be a little more than 3.
+5. Here is a mechanism: NO + O~3~ → NO~2~ + O~2~, followed by NO~2~ + O → NO + O~2~. Write the overall equation. Which substance is the catalyst, and which is the intermediate?
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 12.1, Chemical Reaction Rates](https://openstax.org/books/chemistry-2e/pages/12-1-chemical-reaction-rates), and [Section 12.2, Factors Affecting Reaction Rates](https://openstax.org/books/chemistry-2e/pages/12-2-factors-affecting-reaction-rates), for what a rate is and what changes it;
+- [Section 12.3, Rate Laws](https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws), and [Section 12.4, Integrated Rate Laws](https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws), for orders, plots and half-lives;
+- [Section 12.5, Collision Theory](https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory), for activation energy;
+- [Section 12.6, Reaction Mechanisms](https://openstax.org/books/chemistry-2e/pages/12-6-reaction-mechanisms), and [Section 12.7, Catalysis](https://openstax.org/books/chemistry-2e/pages/12-7-catalysis), for steps and catalysts.
+
+The [resources page](../resources/index.qmd) lists the course's free materials.
+
+## Where this goes next
+
+Every reaction in this unit ran in one direction until something ran out. Many reactions do not finish. As products build up they begin to react with each other, and the change runs backward at the same time as it runs forward. [Unit 13](unit-13.qmd) asks what happens when the two directions come into balance, and how you can calculate the mixture that results.

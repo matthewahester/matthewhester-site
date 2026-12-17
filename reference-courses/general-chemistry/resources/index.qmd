@@ -1,0 +1,7 @@
+# Resources
+
+The course site is the primary source of truth for this course, at no cost to students. These open sources support and extend it:
+
+- [Chemistry 2e](https://openstax.org/books/chemistry-2e) (Paul Flowers, Klaus Theopold, Richard Langley and William R. Robinson; OpenStax) — required text. Openly available (access checked); licence CC BY-NC-SA 4.0, confirmed.
+
+Course notes and study materials are hosted publicly at zero student cost.

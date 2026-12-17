@@ -1,13 +1,11 @@
 name: Publish to GitHub Pages
 
-# Manual-only at first. Switching to push-on-main is a separate,
-# deliberate change once we've confirmed a few manual deploys
-# produce a healthy combined site.
+# Manual-only. Switching to push-on-main is a separate, deliberate change.
 on:
   workflow_dispatch:
 
 permissions:
-  contents: read   # checkout of this repo and public course repos
+  contents: read   # checkout of this repo and public course repo
   pages: write     # deploy-pages
   id-token: write  # OIDC for deploy-pages
 
@@ -22,51 +20,19 @@ jobs:
       # --- 1. Hub repo ------------------------------------------------
       - name: Checkout matthewhester-site (hub)
         uses: actions/checkout@v5
-        # No `path:` → checks out at the workflow's working directory.
+        # No `path:` -> checks out at the workflow's working directory.
 
-      # --- 2. Course repos --------------------------------------------
-      # All four active course repos are PUBLIC; the default GITHUB_TOKEN is
-      # enough for `actions/checkout` to read them. If any repo
-      # becomes private, add `token: ${{ secrets.COURSE_REPOS_PAT }}`
-      # to that step and create a PAT with `repo` (read) scope.
-      #
-      # NOTE: each course repo must exist as a public GitHub repo under
-      # matthewahester/ before this workflow can check it out.
-      - name: Checkout math-software (course)
-        uses: actions/checkout@v5
-        with:
-          repository: matthewahester/math-software
-          ref: main
-          path: course-math-software
-
-      - name: Checkout intro-stats (course)
+      # --- 2. External live course repo -------------------------------
+      # The live Spring 2027 course site (intro-stats) lives in its own
+      # public repository. The two full-semester synthetic STEM reference
+      # courses (intro-physics, general-chemistry) live inside this repo
+      # under reference-courses/ and are rendered below.
+      - name: Checkout intro-stats (live course)
         uses: actions/checkout@v5
         with:
           repository: matthewahester/intro-stats
           ref: main
           path: course-intro-stats
-
-      # math-7311 is a DRAFT PREVIEW and is deliberately NOT in courses.yml, so
-      # it never appears in the Course Library; it is reachable only at its own
-      # path. Building it here is what makes that path exist. Eval-free, so
-      # the detect step below leaves needs_r false.
-      - name: Checkout math-7311 (course)
-        uses: actions/checkout@v5
-        with:
-          repository: matthewahester/math-7311
-          ref: main
-          path: course-math-7311
-
-      # math-31103 is a DRAFT PREVIEW on the same footing as math-7311: absent
-      # from courses.yml, so it never appears in the Course Library, and
-      # reachable only at its own path. Building it here is what makes that path
-      # exist. Eval-free, so the detect step below leaves needs_r false.
-      - name: Checkout math-31103 (course)
-        uses: actions/checkout@v5
-        with:
-          repository: matthewahester/math-31103
-          ref: main
-          path: course-math-31103
 
       # --- 3. Quarto --------------------------------------------------
       - name: Set up Quarto
@@ -74,17 +40,8 @@ jobs:
 
       # --- 3b. Executable-visual runtime (conditional) ----------------
       # Most teaching content shows code WITHOUT executing, so R/Python are
-      # usually not needed. But a course that ships executable figures (e.g.
-      # ```{r} chunks producing plots) needs R + knitr at render time, or the
-      # render silently drops the figures. We do NOT install R for every deploy.
-      #
-      # CI cannot see the private build metadata (_state/visual_plans/ with
-      # generation_engine: quarto_r lives only in the Drive build, never in the
-      # public repos). So CI keys off the PUBLIC-SAFE proxy it CAN see: whether
-      # the content it is about to render contains executable code chunks. The
-      # authoritative visual-plan gate (check-release.py --render-ready) runs
-      # LOCALLY before a quarto_r course is promoted to its public repo
-      # (course-builder docs/24 §6c, templates/release_checklist.md).
+      # usually not needed. Keep detection so any executable R/Python chunk
+      # in a rendered course repo gets its runtime automatically.
       - name: Detect executable Quarto chunks (decide if R/Python are needed)
         id: detect
         run: |
@@ -114,7 +71,7 @@ jobs:
           set -euo pipefail
           Rscript -e 'install.packages(c("knitr","rmarkdown"))'
           Rscript -e 'cat("R", as.character(getRversion()), "| knitr", as.character(packageVersion("knitr")), "| rmarkdown", as.character(packageVersion("rmarkdown")), "\n")'
-          quarto check knitr   # render-ready gate: fail BEFORE render if the R runtime is not ready
+          quarto check knitr
 
       - name: Set up Python (only if a rendered repo has executable Python chunks)
         if: steps.detect.outputs.needs_python == 'true'
@@ -123,18 +80,6 @@ jobs:
           python-version: "3.x"
 
       # --- 3c. Course registry gate (UNCONDITIONAL) -------------------
-      # courses.yml is the authoritative course source. _quarto.yml runs
-      # tools/validate_courses.py as a Quarto pre-render step, so "Render hub"
-      # below already gates on it — but that gate is only real if the parser is
-      # present, and the Python setup above is conditional on executable code
-      # chunks the hub does not have. So install PyYAML explicitly and run the
-      # validator once directly, before anything renders.
-      #
-      # The validator fails closed: a missing parser, malformed YAML, or a
-      # violated invariant all exit nonzero. Both this step and the pre-render
-      # print the same marker line, e.g.
-      #     courses.yml: 16 records OK (10 course sites, 6 without a public site).
-      # Its absence from this job's log means the gate did not run.
       - name: Install course-registry validator dependency
         run: |
           set -euo pipefail
@@ -149,56 +94,40 @@ jobs:
         run: quarto render
 
       # The hub render must cover the hub's own pages only. _quarto.yml
-      # excludes the course-* checkouts from its render list; without that
-      # exclusion Quarto renders every course a second time under the hub
-      # theme, and the copies are published at /course-<name>/ and fill the
-      # hub's sitemap and search index (found on the live site 2026-11-12).
-      # A local render cannot show this, because the course folders exist
-      # only here. So fail closed, before any course renders.
-      - name: Guard hub render (no course checkout may reach _site/)
+      # excludes course-*/ and reference-courses/ so neither is rendered
+      # under the hub theme or absorbed into the hub's sitemap/search.json.
+      - name: Guard hub render (no course tree may reach hub _site/)
         run: |
           set -euo pipefail
-          leaked="$(find _site -mindepth 1 -maxdepth 1 -type d -name 'course-*' -print)"
+          leaked="$(find _site -mindepth 1 -maxdepth 1 -type d \( -name 'course-*' -o -name 'reference-courses' \) -print)"
           if [ -n "$leaked" ]; then
-            echo "::error::The hub render published course checkouts: $leaked"
-            echo "Check the render list in _quarto.yml; it must exclude course-*/."
+            echo "::error::The hub render published a nested course tree: $leaked"
+            echo "Check the render list in _quarto.yml; it must exclude course-*/ and reference-courses/."
             exit 1
           fi
-          echo "hub render OK: no course-* folder in _site/"
-
-      - name: Render math-software
-        run: quarto render
-        working-directory: course-math-software
+          echo "hub render OK: no course-* or reference-courses folder in _site/"
 
       - name: Render intro-stats
         run: quarto render
         working-directory: course-intro-stats
 
-      - name: Render math-7311
+      - name: Render intro-physics (synthetic reference)
         run: quarto render
-        working-directory: course-math-7311
+        working-directory: reference-courses/intro-physics
 
-      - name: Render math-31103
+      - name: Render general-chemistry (synthetic reference)
         run: quarto render
-        working-directory: course-math-31103
+        working-directory: reference-courses/general-chemistry
 
       # --- 5. Assemble combined artifact ------------------------------
-      # Copy CONTENTS of each course _site/ into the matching
-      # subdirectory under the hub _site/. The trailing `/.` is
-      # important — without it, `cp -r src dst` copies the directory
-      # itself and produces `_site/math-software/_site/...`.
       - name: Assemble combined _site/
         run: |
-          mkdir -p _site/math-software _site/intro-stats _site/math-7311 _site/math-31103
-          cp -r course-math-software/_site/. _site/math-software/
+          mkdir -p _site/intro-stats _site/intro-physics _site/general-chemistry
           cp -r course-intro-stats/_site/. _site/intro-stats/
-          cp -r course-math-7311/_site/. _site/math-7311/
-          cp -r course-math-31103/_site/. _site/math-31103/
+          cp -r reference-courses/intro-physics/_site/. _site/intro-physics/
+          cp -r reference-courses/general-chemistry/_site/. _site/general-chemistry/
 
       # --- 6. Tidy ---------------------------------------------------
-      # The hub CNAME is the only one that matters at the artifact
-      # root. Any per-course CNAME files would be ignored by Pages
-      # but are dead weight; remove them.
       - name: Ensure root CNAME and drop nested ones
         run: |
           cp CNAME _site/CNAME

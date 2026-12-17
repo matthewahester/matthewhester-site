@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Average velocity is a chord, instantaneous velocity is a tangent</title>
+  <desc id="d">Position against time for a cyclist starting from rest, curving upward. A dashed chord joins the points at 2 and 6 seconds with slope 4.8 meters per second. A tangent at 2 seconds has slope 2.4 meters per second.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="419" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Average velocity is a chord, instantaneous velocity is a tangent</text>
+  <line x1="72" y1="56" x2="72" y2="366" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="154.86" y1="56" x2="154.86" y2="366" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="237.71" y1="56" x2="237.71" y2="366" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="320.57" y1="56" x2="320.57" y2="366" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="403.43" y1="56" x2="403.43" y2="366" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="486.29" y1="56" x2="486.29" y2="366" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="569.14" y1="56" x2="569.14" y2="366" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="652" y1="56" x2="652" y2="366" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="346.62" x2="652" y2="346.62" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="298.19" x2="652" y2="298.19" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="249.75" x2="652" y2="249.75" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="201.31" x2="652" y2="201.31" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="152.88" x2="652" y2="152.88" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="104.44" x2="652" y2="104.44" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="56" x2="652" y2="56" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="346.62" x2="652" y2="346.62" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="72" y1="56" x2="72" y2="366" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="72" y="383" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0</text>
+  <text x="154.86" y="383" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1</text>
+  <text x="237.71" y="383" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">2</text>
+  <text x="320.57" y="383" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">3</text>
+  <text x="403.43" y="383" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">4</text>
+  <text x="486.29" y="383" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">5</text>
+  <text x="569.14" y="383" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">6</text>
+  <text x="652" y="383" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">7</text>
+  <text x="64" y="350.62" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="64" y="302.19" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">5</text>
+  <text x="64" y="253.75" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">10</text>
+  <text x="64" y="205.31" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">15</text>
+  <text x="64" y="156.88" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">20</text>
+  <text x="64" y="108.44" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">25</text>
+  <text x="64" y="60" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">30</text>
+  <text x="362" y="404" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">time (s)</text>
+  <text x="32" y="211" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 32 211)">position (m)</text>
+  <polyline points="72,346.62 78.44,346.59 84.89,346.48 91.33,346.31 97.78,346.06 104.22,345.75 110.67,345.36 117.11,344.9 123.56,344.37 130,343.78 136.44,343.11 142.89,342.37 149.33,341.56 155.78,340.68 162.22,339.73 168.67,338.71 175.11,337.62 181.56,336.46 188,335.23 194.44,333.93 200.89,332.56 207.33,331.12 213.78,329.61 220.22,328.02 226.67,326.37 233.11,324.65 239.56,322.86 246,320.99 252.44,319.06 258.89,317.05 265.33,314.98 271.78,312.83 278.22,310.62 284.67,308.33 291.11,305.98 297.56,303.55 304,301.06 310.44,298.49 316.89,295.85 323.33,293.14 329.78,290.37 336.22,287.52 342.67,284.6 349.11,281.61 355.56,278.55 362,275.42 368.44,272.22 374.89,268.95 381.33,265.61 387.78,262.2 394.22,258.72 400.67,255.17 407.11,251.55 413.56,247.85 420,244.09 426.44,240.26 432.89,236.36 439.33,232.38 445.78,228.34 452.22,224.23 458.67,220.04 465.11,215.79 471.56,211.46 478,207.07 484.44,202.6 490.89,198.07 497.33,193.46 503.78,188.78 510.22,184.04 516.67,179.22 523.11,174.33 529.56,169.37 536,164.34 542.44,159.25 548.89,154.08 555.33,148.84 561.78,143.53 568.22,138.15 574.67,132.7 581.11,127.18 587.56,121.59 594,115.93 600.44,110.2 606.89,104.39 613.33,98.52 619.78,92.58 626.22,86.57 632.67,80.48 639.11,74.33 645.56,68.11 652,61.81" fill="none" stroke="#1f6fc4" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="237.71,323.38 569.14,137.38" fill="none" stroke="#c4571f" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+  <polyline points="163.14,344.3 502.86,248.97" fill="none" stroke="#00876c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="237.71" y1="323.38" x2="569.14" y2="323.38" stroke="#8a8780" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <line x1="569.14" y1="323.38" x2="569.14" y2="137.38" stroke="#8a8780" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <circle cx="237.71" cy="323.38" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="237.71" cy="323.38" r="5" fill="#1c1b19"/>
+  <circle cx="569.14" cy="137.38" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="569.14" cy="137.38" r="5" fill="#1c1b19"/>
+  <text x="403.43" y="176.12" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke">chord from 2 s to 6 s:</text>
+  <text x="403.43" y="194.12" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke">slope 19.2 m / 4.0 s, or 4.8 m/s</text>
+  <text x="449" y="291.41" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke">tangent at 2 s:</text>
+  <text x="449" y="309.41" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke">slope 2.4 m/s</text>
+  <text x="577.14" y="230.38" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke">rise 19.2 m</text>
+  <text x="328.86" y="340.38" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke">run 4.0 s</text>
+</svg>

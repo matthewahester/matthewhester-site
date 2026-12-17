@@ -11,11 +11,14 @@ professional hub for Matt Hester (UA Little Rock): a landing page, a
 teaching overview, the Course Library, a research summary, a short CV, and
 a contact page.
 
-The hub is also the umbrella for the public course sites. Each course site
-lives in its own repo, checked out beside this one (`D:/Github/<course>/`),
-and is served at `matthewhester.com/<course>/`. One manual workflow in this
-repo renders the hub and every course repo and deploys them as a single
-site. See "Build, deploy, DNS" below.
+The hub is also the umbrella for the public course sites: the live
+open-source statistics course lives in its own repo beside this one
+(`D:/Github/intro-stats/` → `matthewhester.com/intro-stats/`), and the two
+full-semester synthetic STEM reference courses live under
+`reference-courses/` in this repo (`matthewhester.com/intro-physics/` and
+`matthewhester.com/general-chemistry/`). One manual workflow in this repo
+renders the hub and all three courses and deploys them as a single site.
+See "Build, deploy, DNS" below.
 
 ## Read these first
 
@@ -96,9 +99,8 @@ items**, and do not add further teaching destinations —
 `teaching-graduate.qmd` is a redirect stub. It was the separate graduate
 page before the unified Course Library; section 10 of the architecture
 control keeps the URL working and forbids it becoming a second catalog.
-It redirects to `courses.html#category=Graduate` — Quarto's listing
-deep-link hash, read by `quarto-listing.js` on load. Do not give it
-course records of its own.
+It redirects cleanly to `courses.html`. Do not give it course records of
+its own.
 
 **One authoritative course source.** Course titles, codes, levels,
 statuses, groupings, summaries, URLs, course marks, and **display order**
@@ -116,12 +118,10 @@ Two hand-written **presentation** exceptions still restate registry
 facts, both predating the registry and both scheduled for a later
 migration tranche — do not add a third:
 
-- `teaching.qmd` — the two current-course hero cards: 2 titles, 2 URLs,
-  2 poster thumbnails, and re-worded summaries. The undergraduate hero
-  collection that used to sit below them was deleted when Teaching and
-  Courses were separated; the full collection lives only in the Library.
-- `index.qmd` — the two featured course cards: 2 titles, 2 URLs, 2
-  poster thumbnails.
+- `teaching.qmd` — the featured live-course hero card (`Intro to
+  Statistics`).
+- `index.qmd` — the featured course showcase (`Intro to Statistics` plus
+  the two synthetic STEM reference cards).
 
 `README.md` and this file also name course URLs, but as deployment and
 repo-layout documentation rather than course presentation. No **graduate**
@@ -155,17 +155,20 @@ URL; its content has been folded into `research.qmd`. Do not revive
 
 ## Featured-card and course-site links
 
-The homepage and Teaching page link to course sites under
-`matthewhester.com/<course>/`. These subpaths are intentional:
+The homepage, Teaching page, and Course Library link to three public
+course sites under `matthewhester.com/<course>/`. These subpaths are
+intentional:
 
-| Link                            | URL                       | Source repo                         |
-| ------------------------------- | ------------------------- | ----------------------------------- |
-| Intro to Mathematical Software  | `/math-software/`         | `D:/Github/math-software/`          |
-| Intro to Statistics             | `/intro-stats/`           | `D:/Github/intro-stats/`            |
+| Link                             | URL                   | Source                                        |
+| -------------------------------- | --------------------- | --------------------------------------------- |
+| Intro to Statistics              | `/intro-stats/`       | `D:/Github/intro-stats/` (external repo)      |
+| Introductory Physics I: Mechanics | `/intro-physics/`    | `reference-courses/intro-physics/` (vendored) |
+| General Chemistry I              | `/general-chemistry/` | `reference-courses/general-chemistry/` (vendored) |
 
-They resolve on the live site, because the publish workflow builds each
-course repo into its subpath. They do not resolve in a local hub render,
-which covers the hub only. Do not rewrite them to hub pages.
+They resolve on the live site because the publish workflow builds all
+three courses into their subpaths. They do not resolve in a bare hub-only
+`quarto render`, which covers the hub only. Do not rewrite them to hub
+pages.
 
 ## Images
 

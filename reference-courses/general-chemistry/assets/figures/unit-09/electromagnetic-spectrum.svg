@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" role="img" aria-labelledby="t d">
+<title id="t">Visible light is one narrow band of a very wide spectrum</title>
+<desc id="d">Spectrum from radio waves, longer than 1 m, through microwave, infrared, visible, ultraviolet and X-ray to gamma rays. The visible band is enlarged: red near 700 nm, 171 kJ per mole of photons, to violet near 400 nm, 299 kJ per mole.</desc>
+<rect x="0.5" y="0.5" width="679" height="409" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Visible light is one narrow band of a very wide spectrum</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Wavelength shrinks by a factor of ten at each tick, from left to right</text>
+<rect x="28.0" y="92.0" width="117.0" height="40.0" rx="0" fill="#dfeee5" stroke="#2f6d49" stroke-width="1.1"/>
+<text x="86.5" y="117.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">radio</text>
+<rect x="145.0" y="92.0" width="117.0" height="40.0" rx="0" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.1"/>
+<text x="203.5" y="117.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">microwave</text>
+<rect x="262.0" y="92.0" width="123.0" height="40.0" rx="0" fill="#f6e4da" stroke="#9a4524" stroke-width="1.1"/>
+<text x="323.5" y="117.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">infrared</text>
+<rect x="385.0" y="92.0" width="9.5" height="40.0" rx="0" fill="#fffbe0" stroke="#1c1b19" stroke-width="1.1"/>
+<rect x="394.5" y="92.0" width="62.5" height="40.0" rx="0" fill="#eae3f1" stroke="#634683" stroke-width="1.1"/>
+<text x="425.8" y="117.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">UV</text>
+<rect x="457.0" y="92.0" width="117.0" height="40.0" rx="0" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.1"/>
+<text x="515.5" y="117.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">X-ray</text>
+<rect x="574.0" y="92.0" width="78.0" height="40.0" rx="0" fill="#e7e4dd" stroke="#1c1b19" stroke-width="1.1"/>
+<text x="613.0" y="117.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">gamma</text>
+<line x1="28.0" y1="132.0" x2="28.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<text x="28.0" y="154.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">1 km</text>
+<line x1="67.0" y1="132.0" x2="67.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<line x1="106.0" y1="132.0" x2="106.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<line x1="145.0" y1="132.0" x2="145.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<text x="145.0" y="154.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">1 m</text>
+<line x1="184.0" y1="132.0" x2="184.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<line x1="223.0" y1="132.0" x2="223.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<line x1="262.0" y1="132.0" x2="262.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<text x="262.0" y="154.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">1 mm</text>
+<line x1="301.0" y1="132.0" x2="301.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<line x1="340.0" y1="132.0" x2="340.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<line x1="379.0" y1="132.0" x2="379.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<text x="378.0" y="154.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">1 µm</text>
+<line x1="418.0" y1="132.0" x2="418.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<line x1="457.0" y1="132.0" x2="457.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<line x1="496.0" y1="132.0" x2="496.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<text x="496.0" y="154.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">1 nm</text>
+<line x1="535.0" y1="132.0" x2="535.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<line x1="574.0" y1="132.0" x2="574.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<line x1="613.0" y1="132.0" x2="613.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<text x="613.0" y="154.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">1 pm</text>
+<line x1="652.0" y1="132.0" x2="652.0" y2="138.0" stroke="#6b6862" stroke-width="1"/>
+<text x="126.4" y="83.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">FM radio, 3 m</text>
+<text x="340.0" y="83.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">body heat, 10 µm</text>
+<text x="542.8" y="83.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">dental X-ray</text>
+<polyline points="385.0,132.0 386.8,164.0 84.0,222.0" fill="none" stroke="#57544d" stroke-width="1" stroke-dasharray="3 3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="394.5,132.0 393.0,164.0 596.0,222.0" fill="none" stroke="#57544d" stroke-width="1" stroke-dasharray="3 3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="84.0" y="226.0" width="136.5" height="44.0" rx="0" fill="#e0736a"/>
+<text x="152.3" y="253.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">red</text>
+<rect x="220.5" y="226.0" width="51.2" height="44.0" rx="0" fill="#eda75c"/>
+<text x="246.1" y="253.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">orange</text>
+<rect x="271.7" y="226.0" width="34.1" height="44.0" rx="0" fill="#f2df6b"/>
+<rect x="305.9" y="226.0" width="128.0" height="44.0" rx="0" fill="#8fcb83"/>
+<text x="369.9" y="253.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">green</text>
+<rect x="433.9" y="226.0" width="76.8" height="44.0" rx="0" fill="#7fb2e0"/>
+<text x="472.3" y="253.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">blue</text>
+<rect x="510.7" y="226.0" width="85.3" height="44.0" rx="0" fill="#b39ad8"/>
+<text x="553.3" y="253.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">violet</text>
+<rect x="84.0" y="226.0" width="512.0" height="44.0" rx="0" fill="none" stroke="#1c1b19" stroke-width="1.2"/>
+<line x1="84.0" y1="270.0" x2="84.0" y2="276.0" stroke="#6b6862" stroke-width="1"/>
+<text x="84.0" y="292.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">700</text>
+<line x1="169.3" y1="270.0" x2="169.3" y2="276.0" stroke="#6b6862" stroke-width="1"/>
+<text x="169.3" y="292.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">650</text>
+<line x1="254.7" y1="270.0" x2="254.7" y2="276.0" stroke="#6b6862" stroke-width="1"/>
+<text x="254.7" y="292.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">600</text>
+<line x1="340.0" y1="270.0" x2="340.0" y2="276.0" stroke="#6b6862" stroke-width="1"/>
+<text x="340.0" y="292.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">550</text>
+<line x1="425.3" y1="270.0" x2="425.3" y2="276.0" stroke="#6b6862" stroke-width="1"/>
+<text x="425.3" y="292.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">500</text>
+<line x1="510.7" y1="270.0" x2="510.7" y2="276.0" stroke="#6b6862" stroke-width="1"/>
+<text x="510.7" y="292.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">450</text>
+<line x1="596.0" y1="270.0" x2="596.0" y2="276.0" stroke="#6b6862" stroke-width="1"/>
+<text x="596.0" y="292.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">400</text>
+<text x="22.0" y="292.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">nm</text>
+<text x="84.0" y="326.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold">171 kJ per mole of photons</text>
+<text x="596.0" y="326.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="end" font-weight="bold">299 kJ per mole of photons</text>
+<line x1="84.0" y1="346.0" x2="586.4" y2="346.0" stroke="#1c1b19" stroke-width="2.4"/>
+<polygon points="596.0,346.0 584.0,351.5 584.0,340.5" fill="#1c1b19"/>
+<text x="340.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">shorter wavelength, higher frequency, more energy in each photon</text>
+<text x="22.0" y="398.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Boundaries between the bands are conventional, and neighboring bands overlap a little.</text>
+</svg>

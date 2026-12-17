@@ -1,0 +1,247 @@
+# Unit 13: Dynamic Chemical Equilibrium and ICE Tables
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The mixtures and readings in them are invented for teaching. Equilibrium constants are ordinary reference values, rounded, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+A sealed bottle, half full of water, stands on a shelf. Come back in a year and the level has not moved. It looks as though nothing is going on. In fact the surface is extremely busy. Water molecules from the vapor strike every square centimeter of it about 10^22^ times a second, and just as many leave. The level stands still because the two crowds are the same size.
+
+Many chemical reactions end in this way. They do not run until something is used up. They run until the forward and the backward change are equally fast, and from then on the mixture stays as it is. How much product will there be when that happens? This unit shows how to calculate it, starting from nothing more than the balanced equation, the starting amounts and one number.
+
+### Why a reaction can stop short
+
+In [Unit 3](unit-03.qmd) a reaction went on until the limiting reactant was gone. For burning methane that is an excellent description. For many other reactions it is a poor one. Making ammonia for fertilizer, binding oxygen to the hemoglobin in your blood, or dissolving carbon dioxide in a soda all leave reactants and products together at the end. A chemical engineer who planned an ammonia plant with the methods of Unit 3 would promise far more product than it could ever deliver.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- explain equilibrium in terms of forward and reverse rates;
+- write the equilibrium constant for a reaction, in concentrations or in pressures;
+- say what the size of $K$ tells you, and how $K$ changes when the equation is reversed or multiplied;
+- compare $Q$ with $K$ to predict which way a mixture will react;
+- use an ICE table to find $K$ from a measurement, or equilibrium amounts from $K$;
+- decide when it is safe to neglect $x$, and check that it was.
+
+## Words we will use carefully
+
+- **Reversible reaction.** A reaction that runs in both directions, written with the double arrow ⇌.
+- **Dynamic equilibrium.** The state in which the forward and reverse reactions go on at equal rates, so that all concentrations stay constant.
+- **Equilibrium constant, $K$.** The value that a certain ratio of products to reactants always has at equilibrium, at a given temperature. It is called $K_c$ when written with concentrations and $K_p$ when written with pressures.
+- **Reaction quotient, $Q$.** The same ratio worked out for any mixture, whether or not it is at equilibrium.
+- **ICE table.** A table with three rows, *initial*, *change* and *equilibrium*, used to keep track of the amounts.
+
+## Two reactions at once
+
+### Rates that meet
+
+Dinitrogen tetroxide, N~2~O~4~, is a colorless gas. Its molecules can split into two molecules of NO~2~, a brown gas, and two molecules of NO~2~ can join again:
+
+$$\mathrm{N_2O_4}(g) \rightleftharpoons 2\,\mathrm{NO_2}(g).$$
+
+Suppose we begin with pure N~2~O~4~. At first only the forward reaction is possible. It slows down as N~2~O~4~ is used up, for the reasons given in [Unit 12](unit-12.qmd). Meanwhile NO~2~ builds up, its molecules meet more often, and the reverse reaction grows faster.
+
+![Forward and reverse rates, and both concentrations, as dinitrogen tetroxide reaches equilibrium](../assets/figures/unit-13/rates-become-equal.svg){fig-alt="Two plots over 30 microseconds. Left: the forward rate falls and the reverse rate rises until both are the same, not zero. Right: N2O4 falls from 0.0050 M to 0.0029 M, NO2 rises from 0 to 0.0042 M, and both then stay level."}
+
+After about 30 millionths of a second the two rates are the same. Each second as many N~2~O~4~ molecules form as fall apart, and the concentrations no longer change. Other reactions may need hours or years to reach this point, but the pattern is the same.
+
+One condition is essential: nothing may escape. An open bottle of water does dry out in the end, because the vapor drifts away and the return traffic never catches up. For the same reason, a reaction that gives off a gas into the open air, such as the baking soda and vinegar of Unit 3, runs until a reactant is used up.
+
+### Either direction will do
+
+Now begin at the other end, with the same atoms all in the form of NO~2~.
+
+![Concentration of nitrogen dioxide approaching one value from two starting mixtures](../assets/figures/unit-13/two-starting-points.svg){fig-alt="NO2 concentration over 30 microseconds. Starting from pure N2O4 it climbs from 0; starting from pure NO2 it falls from 0.0100 M. Both level off at 0.0042 M, where the ratio of NO2 squared to N2O4 is 0.0061."}
+
+The final mixture is identical. Equilibrium does not remember where it came from. It depends on the temperature and on how much of each element is present.
+
+This gives you a way to tell a true equilibrium from a reaction that is merely slow. Both look unchanging from one hour to the next. But if two mixtures that start from opposite ends arrive at the same composition, it is an equilibrium.
+
+## The equilibrium constant
+
+### A ratio that comes out the same
+
+Here are three experiments at 25 °C.
+
+| Starting mixture | [N~2~O~4~] at equilibrium, M | [NO~2~] at equilibrium, M | [NO~2~] / [N~2~O~4~] | [NO~2~]^2^ / [N~2~O~4~] |
+|---|---|---|---|---|
+| 0.0050 M N~2~O~4~ | 0.00290 | 0.00420 | 1.45 | 0.0061 |
+| 0.0100 M NO~2~ | 0.00290 | 0.00420 | 1.45 | 0.0061 |
+| 0.0400 M N~2~O~4~ | 0.0329 | 0.0142 | 0.43 | 0.0061 |
+
+The concentrations differ, and so does the simple ratio in the fourth column. But when the concentration of NO~2~ is squared, because its coefficient is 2, the ratio is the same every time. That is the *equilibrium constant*. For a general reaction
+
+$$a\,\mathrm{A} + b\,\mathrm{B} \rightleftharpoons c\,\mathrm{C} + d\,\mathrm{D}, \qquad K_c = \frac{[\mathrm{C}]^c\,[\mathrm{D}]^d}{[\mathrm{A}]^a\,[\mathrm{B}]^b}.$$
+
+Three rules go with it.
+
+- Products go on top and reactants underneath, each raised to the power of its coefficient. This is different from a rate law, whose exponents must be measured.
+- Pure solids and pure liquids are left out, because their concentrations do not change.
+- $K$ is written without units.
+
+The second rule may look odd. A concentration is an amount divided by a volume, and for a pure solid that is fixed by its density. A bigger lump contains more moles, but it takes up more room in the same proportion. Since its "concentration" can never change, it is built into the value of $K$ once and for all.
+
+Why should coefficients become exponents here? In a reaction that takes place in one step, the forward rate is $k_\mathrm{f}[\mathrm{N_2O_4}]$ and the reverse rate is $k_\mathrm{r}[\mathrm{NO_2}]^2$. Set the two equal, rearrange, and the ratio of the rate constants, $k_\mathrm{f}/k_\mathrm{r}$, turns out to be exactly this expression. The result holds for reactions with many steps as well.
+
+### Concentrations or pressures
+
+For gases it is often easier to measure pressures, and then $K_p$ is written with partial pressures in atmospheres. The ideal gas law connects the two constants:
+
+$$K_p = K_c\,(RT)^{\Delta n},$$
+
+where $\Delta n$ is the number of moles of gas on the right minus the number on the left. For N~2~O~4~, $\Delta n = 2 - 1 = 1$, so $K_p = (0.0061)(0.08206)(298) = 0.15$.
+
+When a solid takes part, the expression can be very short. For heating limestone, CaCO~3~(*s*) ⇌ CaO(*s*) + CO~2~(*g*), the two solids drop out and $K_p$ is simply the pressure of carbon dioxide. However much limestone is in the kiln, at a given temperature the gas above it comes to the same pressure.
+
+### What the size of K tells you
+
+| Reaction | $K$ | At equilibrium |
+|---|---|---|
+| 2 H~2~ + O~2~ ⇌ 2 H~2~O(*g*), 25 °C | about 10^80^ | practically all products |
+| CO + H~2~O ⇌ CO~2~ + H~2~, 800 K | 4.0 | plenty of everything |
+| N~2~O~4~ ⇌ 2 NO~2~, 25 °C | 0.15 ($K_p$) | plenty of both |
+| N~2~ + O~2~ ⇌ 2 NO, 25 °C | about 5 × 10^−31^ | practically all reactants |
+
+A large $K$ means that the products are favored, and a small $K$ that the reactants are. It says nothing about speed. Hydrogen and oxygen have one of the largest constants you will ever meet, and at room temperature they will sit together for years.
+
+$K$ also belongs to the equation as written. Reverse the equation, and the new constant is $1/K$. Double all the coefficients, and it becomes $K^2$. Add two equations, and their constants are *multiplied*. Compare the rules for $\Delta H$ in [Unit 8](unit-08.qmd), where the sign flipped, the value doubled, and the values were added.
+
+### Where are you now? Comparing Q with K
+
+Suppose that someone hands you a mixture of reactants *and* products. Will more product form, or less? Put the present concentrations into the expression for $K$. The result is called $Q$, because it equals $K$ only if the mixture happens to be at equilibrium.
+
+![Three mixtures placed by reaction quotient, with the direction each will move](../assets/figures/unit-13/q-and-k.svg){fig-alt="Scale of Q with K = 4.0 marked. Mixture A, mostly reactants, Q 0.25, moves forward. Mixture B, Q 4.0, is at equilibrium. Mixture C, mostly products, Q 25, moves backward. All three end at K."}
+
+If $Q$ is smaller than $K$, there is too little product, and the reaction runs forward. If $Q$ is larger than $K$, there is too much, and the reaction runs backward. In either case $Q$ moves toward $K$ and stops when it arrives. The three mixtures in the figure contain the same atoms, so all three end as mixture B.
+
+Your blood makes this comparison with every breath. Oxygen binds to hemoglobin in a reversible reaction, which in its simplest form is Hb + O~2~ ⇌ HbO~2~. In the lungs the pressure of oxygen is high. That puts $Q$ below $K$, and the hemoglobin loads up. In a working muscle the pressure of oxygen is less than half as high. The same blood now has $Q$ above $K$, so the reaction runs backward and the oxygen is set free, exactly where it is needed. No signal has to be sent. The difference in pressure decides the direction.
+
+## Finding the equilibrium amounts
+
+### The ICE table
+
+Hydrogen fuel is usually made from natural gas, and one step is the reaction of carbon monoxide with steam, CO + H~2~O ⇌ CO~2~ + H~2~. Suppose a reactor at 800 K, where $K$ is 4.0, starts with 0.060 M of each reactant. Call the amount that reacts $x$. Every change in the table follows from the coefficients:
+
+| Amount (M) | CO | H~2~O | CO~2~ | H~2~ |
+|---|---|---|---|---|
+| Initial | 0.060 | 0.060 | 0 | 0 |
+| Change | −*x* | −*x* | +*x* | +*x* |
+| Equilibrium | 0.060 − *x* | 0.060 − *x* | *x* | *x* |
+
+Put the bottom row into the expression for $K$:
+
+$$\frac{x^2}{(0.060 - x)^2} = 4.0.$$
+
+Here both sides can be square-rooted, which gives $x/(0.060 - x) = 2.0$ and $x = 0.040$.
+
+![Initial amounts, changes and equilibrium amounts for the water-gas shift reaction](../assets/figures/unit-13/ice-as-bars.svg){fig-alt="Bars for four gases at the start and at equilibrium. CO and H2O go from 0.060 M to 0.020 M, each losing 0.040. CO2 and H2 go from 0 to 0.040 M, each gaining 0.040. One change, x = 0.040, fixes all four."}
+
+Check it by putting the final amounts back: (0.040)^2^/(0.020)^2^ = 4.0. Two thirds of the carbon monoxide has reacted, and the rest stays.
+
+The same routine works for every problem of this kind.
+
+1. Write the balanced equation and the expression for $K$.
+2. If some product is there from the beginning, compare $Q$ with $K$, so that you know which way the reaction will run.
+3. Fill in the table. Let $x$ stand for the change, and multiply it by the coefficient in each column.
+4. Put the equilibrium row into the expression, and solve for $x$.
+5. Work out every equilibrium amount, and put them back into the expression. You should get $K$ again.
+
+Step 5 takes half a minute and catches nearly every mistake in algebra.
+
+Most problems do not have such a convenient shape as the one above. For those, multiply out, collect the terms into $ax^2 + bx + c = 0$, and use the quadratic formula. It always gives two values. Only one of them makes sense, because no concentration can be negative.
+
+### When x is small
+
+If $K$ is very small, hardly any reactant is used up, and $C - x$ is almost the same as the starting concentration $C$. Replacing one by the other turns a quadratic equation into a simple square root. But the shortcut is safe only if $x$ really is small.
+
+![Share of reactant that reacts, found exactly and with the small-x shortcut](../assets/figures/unit-13/when-x-is-small.svg){fig-alt="Percent reacted against C divided by K, on a log scale from 10 to 10,000. The exact curve falls from 27% to 1%. The shortcut reads 32% at 10 and then merges with it. Both are below 5% once C/K passes about 400."}
+
+The usual rule is to use the shortcut first and then test it. If $x$ is less than 5% of $C$, keep the result. If not, go back and solve the quadratic equation. As the figure shows, the rule works when the starting concentration is at least about 400 times $K$. You will rely on this for weak acids in the next unit.
+
+## Worked example: finding K from one measurement
+
+A flask at 25 °C is filled with N~2~O~4~ at 0.0400 M and nothing else. When the color stops changing, an instrument that measures the brown color finds [NO~2~] = 0.0142 M. What are $K_c$ and $K_p$?
+
+**Step 1: set up the table.** For every $x$ of N~2~O~4~ that splits, 2*x* of NO~2~ appears.
+
+| Amount (M) | N~2~O~4~ | NO~2~ |
+|---|---|---|
+| Initial | 0.0400 | 0 |
+| Change | −*x* | +2*x* |
+| Equilibrium | 0.0400 − *x* | 2*x* |
+
+**Step 2: find $x$ from the measurement.** Since $2x = 0.0142$, $x = 0.0071$. Then [N~2~O~4~] = 0.0400 − 0.0071 = 0.0329 M.
+
+**Step 3: calculate the constants.**
+
+$$K_c = \frac{(0.0142)^2}{0.0329} = 0.0061,$$
+
+$$K_p = (0.0061)(0.08206)(298) = 0.15.$$
+
+**Checking the result.** One measured number was enough to fix everything, because the equation ties the two changes together. The most common slip is to forget the 2 in +2*x*. Taking the change in NO~2~ as $x$ would leave [N~2~O~4~] at 0.0258 M, and the total amount of nitrogen would no longer match what was put in. Adding up the atoms catches it: 2(0.0329) + 0.0142 = 0.0800, which equals 2(0.0400).
+
+## Worked example: hydrogen from extra steam
+
+Steam is cheap, and carbon monoxide is not. Suppose the reactor at 800 K starts with 0.060 M CO as before but three times as much steam, 0.180 M. How much hydrogen forms?
+
+**Step 1: write the equilibrium row.** [CO] = 0.060 − *x*, [H~2~O] = 0.180 − *x*, and [CO~2~] = [H~2~] = *x*.
+
+**Step 2: put it into $K$ and multiply out.**
+
+$$\frac{x^2}{(0.060 - x)(0.180 - x)} = 4.0, \qquad 3.0x^2 - 0.960x + 0.0432 = 0.$$
+
+**Step 3: use the quadratic formula.**
+
+$$x = \frac{0.960 \pm \sqrt{(0.960)^2 - 4(3.0)(0.0432)}}{2(3.0)} = \frac{0.960 \pm 0.635}{6.0},$$
+
+so $x$ is 0.054 or 0.266.
+
+**Step 4: choose.** The second value would use up more CO than there is, so $x = 0.054$ M.
+
+**Checking the result.** Use one more digit, $x = 0.0542$, and put it back: (0.0542)^2^ / [(0.0058)(0.1258)] = 4.0, as it should be. Compare this with the earlier run. The extra steam raised the share of CO that reacts from 67% to 90%, and $K$ is still exactly 4.0. A given $K$ allows many different equilibrium mixtures, and an engineer can choose a good one.
+
+### The same reasoning in a new setting: brown air over a city
+
+Inside an engine cylinder at about 2000 K, the nitrogen and oxygen of the air react a little: N~2~ + O~2~ ⇌ 2 NO, with $K_p = 4.0 \times 10^{-4}$. Take the pressures as 0.78 atm of N~2~ and 0.21 atm of O~2~. How much NO forms?
+
+This time the amounts are pressures, and $K$ is small enough to try the shortcut. If each reactant loses a pressure $x$ and NO gains $2x$, then
+
+$$\frac{(2x)^2}{(0.78)(0.21)} \approx 4.0 \times 10^{-4}, \qquad 2x = 8.1 \times 10^{-3}\ \mathrm{atm}.$$
+
+Test it: $x$ is 0.0040 atm, only 1.9% of 0.21, so the shortcut was safe. The gas is now 0.8% NO, hundreds of times more than is safe to breathe.
+
+Now do the same with the constant for 25 °C, about $5 \times 10^{-31}$. The equilibrium pressure of NO comes out near $3 \times 10^{-16}$ atm, which is practically none. So as the exhaust cools, the NO ought to turn back into nitrogen and oxygen. It does not, because at low temperature the reverse reaction is far too slow. The gas is stuck away from equilibrium. In the open air it goes on to form the brown NO~2~ of smog. The catalytic converter from Unit 12 exists to help the mixture reach the equilibrium that it cannot reach unaided.
+
+## A misreading to avoid
+
+The word "equilibrium" sounds like "equal," and it is easy to conclude that at equilibrium the amounts of reactants and products are equal. Look back at the table of three experiments. Not one of them has equal concentrations. What is equal is the two *rates*. The concentrations are merely constant.
+
+A second idea is just as tempting: that the reaction has stopped. An experiment shows that it has not. Take a mixture of hydrogen, iodine and hydrogen iodide at equilibrium, and replace a little of the iodine with radioactive iodine. No concentration changes. Yet before long the radioactivity is found in the hydrogen iodide as well. The only way for it to get there is for molecules to go on reacting, in both directions, the whole time.
+
+Picture a busy store during a sale, with ten people a minute coming in and ten going out. The number inside stays the same all afternoon. Nobody would say that the doors were closed.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. Write the expression for $K$ before you use any numbers.
+
+1. Write $K_c$ for (a) 2 SO~2~(*g*) + O~2~(*g*) ⇌ 2 SO~3~(*g*) and (b) NH~4~Cl(*s*) ⇌ NH~3~(*g*) + HCl(*g*). One of the two has nothing in the denominator.
+2. For N~2~O~4~ ⇌ 2 NO~2~ at 25 °C, $K_p$ is 0.15. Find $K_p$ for 2 NO~2~ ⇌ N~2~O~4~ and for ½ N~2~O~4~ ⇌ NO~2~. One of the two should be larger than 1.
+3. A mixture at 800 K has [CO] = 0.010 M, [H~2~O] = 0.020 M, [CO~2~] = 0.030 M and [H~2~] = 0.040 M. Find $Q$, compare it with $K = 4.0$, and say which way the reaction will run. $Q$ should come out a little larger than $K$.
+4. For H~2~ + I~2~ ⇌ 2 HI at 448 °C, $K_c$ is 50. A flask starts with 0.0100 M each of H~2~ and I~2~. Find all three concentrations at equilibrium. Taking the square root of both sides helps, and [HI] should be close to 0.016 M.
+5. Carbon monoxide competes with oxygen for hemoglobin: HbO~2~ + CO ⇌ HbCO + O~2~, with $K$ about 200. The air in a closed garage contains 0.21 atm of O~2~ and 0.00105 atm of CO. Find the ratio of HbCO to HbO~2~. It should be close to 1, which shows why so small an amount of carbon monoxide is so dangerous.
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 13.1, Chemical Equilibria](https://openstax.org/books/chemistry-2e/pages/13-1-chemical-equilibria), for forward and reverse rates;
+- [Section 13.2, Equilibrium Constants](https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants), for $K_c$, $K_p$ and $Q$;
+- [Section 13.4, Equilibrium Calculations](https://openstax.org/books/chemistry-2e/pages/13-4-equilibrium-calculations), for more ICE tables.
+
+The [resources page](../resources/index.qmd) lists the course's free materials.
+
+## Where this goes next
+
+The extra steam in this unit changed an equilibrium mixture to our advantage. Are there other ways to do it? [Unit 14](unit-14.qmd) disturbs a system at equilibrium by changing its volume and its temperature, and by adding a catalyst, and finds that one of these does not move the equilibrium at all. It then turns to the equilibria that matter most in living things: those of acids and bases in water.

@@ -1,0 +1,103 @@
+# Lab 1: Cart on an Inclined Track
+
+::: {.callout-note}
+This practice lab belongs to a synthetic demonstration course. An AI model wrote it. Its datasets were generated to behave like real motion-sensor readings; no real cart was measured. The lab is ungraded practice: nothing from it is handed in.
+:::
+
+## What this lab is for
+
+A low-friction cart is released near the top of a tilted track. A motion sensor behind it records where it is and how fast it is moving, twenty times a second. Your job is to find the cart's acceleration from those readings, then compare it with a prediction that uses nothing but the angle of the track.
+
+The lab goes with [Unit 2](../notes/unit-02.qmd), and it practices four skills from that unit:
+
+- reading a position-time plot and a velocity-time plot of the same motion;
+- finding an average velocity from two positions, and seeing which instant it describes;
+- reading an acceleration as the slope of a velocity-time plot, with its unit;
+- comparing a measured value with a predicted one, and saying what might explain the difference.
+
+Plan on about an hour, alone or with a partner.
+
+## Before you start: setup and tools
+
+You need a spreadsheet program that can open a CSV file, draw a scatter plot and add a straight trend line. Any common one will do. You do not need a track, a cart or a sensor.
+
+Two functions save time. In most spreadsheets `SLOPE(y-values, x-values)` and `INTERCEPT(y-values, x-values)` return the slope and the intercept of the best straight line. The vertical quantity goes first.
+
+You also need one prediction. Gravity pulls the cart straight down, but the cart can move only along the track. The part of the free-fall acceleration that points along a track tilted at angle $\theta$ is $g\sin\theta$. This is the component idea from [Unit 1](../notes/unit-01.qmd), with one axis laid along the track, and [Unit 6](../notes/unit-06.qmd) works it out in full. For now, notice that it behaves sensibly at both ends: a level track gives $\sin 0^\circ = 0$ and no acceleration, and a vertical track gives $\sin 90^\circ = 1$ and free fall.
+
+![A cart on a tilted track, with the part of gravity that points along it](../assets/figures/unit-02/lab-cart-track.svg){fig-alt="A motion sensor at the top of a tilted track faces a cart rolling down. An arrow g points straight down from the cart; a shorter arrow, g sin θ, points down along the track."}
+
+A spreadsheet's sine function expects radians. Convert first, for example with `9.80*SIN(RADIANS(5))`.
+
+## Files you need for this lab
+
+- [cart_incline_motion.csv](../downloads/unit-02/cart_incline_motion.csv) holds one run on a track tilted at 5.0°. Its columns are the time in seconds, the distance from the sensor in meters and the velocity along the track in meters per second. There are 33 readings, one every 0.05 s from 0 to 1.60 s.
+- [cart_incline_angles.csv](../downloads/unit-02/cart_incline_angles.csv) holds three more runs with the same cart, on the track tilted at 2.0°, 8.0° and 10.0°. The first column is the time, and each of the others is the velocity for one angle, every 0.1 s from 0 to 1.2 s.
+
+In both files the positive direction points down the track, away from the sensor. The clock starts a moment after the cart is let go, so the cart is already moving slowly in the first row.
+
+## Watch it once: a worked demonstration
+
+Here is the whole method on a tiny data set, for a track tilted at 3.0°. These five readings are not in your files.
+
+| Time (s) | 0.0 | 0.5 | 1.0 | 1.5 | 2.0 |
+|---|---|---|---|---|---|
+| Velocity (m/s) | 0.20 | 0.46 | 0.68 | 0.95 | 1.18 |
+
+**Plot first.** Time goes on the horizontal axis and velocity on the vertical one. The readings climb along a line that is nearly straight, which already says something: the velocity grows by about the same amount in every half second, so the acceleration is nearly constant.
+
+![A trend line through five velocity readings, with its slope triangle](../assets/figures/unit-02/lab-demo-slope.svg){fig-alt="Velocity against time for the 3.0° demonstration. Five readings lie near a straight line from 0.20 to 1.18 m/s. A triangle shows a rise of 0.98 m/s over 2.0 s, a slope of 0.49 m/s²."}
+
+**Find the slope.** The spreadsheet's trend line has a slope of 0.49 and an intercept of 0.20. The slope is a velocity divided by a time, so its unit is (m/s)/s, or m/s². The acceleration is 0.49 m/s². The intercept is the velocity when the clock started, 0.20 m/s.
+
+**Predict.** $g\sin 3.0^\circ = (9.80)(0.0523) = 0.513$ m/s².
+
+**Compare.** The measured value is lower by $0.513 - 0.49 = 0.02$ m/s², which is about 4 percent of the prediction. The two nearly agree, and the measured one is a little small. That is what you would expect if the wheels and the air hold the cart back slightly.
+
+Notice what was not done. Nobody picked two readings and drew a line through them. A trend line uses every reading, so one unlucky value cannot tilt the result very far.
+
+## Your task, step by step
+
+1. Open `cart_incline_motion.csv` and read it before you plot anything. How far does the cart travel during the recording? Is it farther from the sensor at the end than at the start?
+2. Plot position against time. Describe the shape in a sentence. Is the cart moving at a steady velocity, speeding up or slowing down, and which feature of the plot tells you?
+3. Find the average velocity between 0.40 s and 1.20 s from the two positions. Then look up the sensor's velocity reading at 0.80 s, the middle of that interval, and compare the two.
+4. Plot velocity against time, add a straight trend line, and write down its slope and intercept with units.
+
+### Checkpoint 1: is your first acceleration reasonable?
+
+Stop here and check three things.
+
+- The cart travels a little more than a meter, and the position plot bends upward.
+- The average velocity in step 3 and the reading at 0.80 s should agree to about 0.02 m/s. If your average is near 1.2 m/s, check that you subtracted the two positions rather than using only the last one.
+- The slope in step 4 should lie between 0.78 and 0.82 m/s², with an intercept near 0.1 m/s. If your slope is about 1.25, you may have the two columns the wrong way around.
+
+Now say in words what the slope means: each second, the cart's velocity grows by how much?
+
+5. Calculate $g\sin 5.0^\circ$. How far below it is your measured acceleration, as a percentage of the prediction?
+6. Open `cart_incline_angles.csv`. Plot all three velocity columns against time on one graph, and find the slope of each.
+7. Build a table with one row for each of the four angles, 2.0°, 5.0°, 8.0° and 10.0°. Give it columns for $\sin\theta$, the measured acceleration, the prediction $g\sin\theta$ and the difference between the last two.
+8. Plot measured acceleration against $\sin\theta$ for the four angles, and add a trend line. Write down the slope and the intercept.
+
+### Checkpoint 2: does the acceleration follow the sine of the angle?
+
+- Your four accelerations should rise from a little under 0.3 m/s² at 2.0° to a little over 1.6 m/s² at 10.0°, and the plot in step 8 should be very close to a straight line.
+- The slope of that line should come out between 9.5 and 9.9 m/s². Compare it with a number you know.
+- The intercept should be small and slightly negative. Do not round it to zero yet. It is telling you something.
+
+## What the numbers tell you
+
+Think through these questions before you read the paragraph after them.
+
+- If the measured acceleration were exactly $g\sin\theta$, what would the slope and the intercept of your last plot be?
+- In step 7, is the difference between measurement and prediction roughly the same at every angle, or does it grow with the angle? As a percentage of the prediction, where is it largest?
+- Suppose the angle scale on the 5.0° track were wrong by 0.3°. Could that by itself explain the difference you found in step 5?
+
+The straight line in step 8 has a slope close to $g$, so the main idea holds up well: the acceleration along the track is set by the component of gravity along the track. Now look at the difference column in your table. Every run loses between about 0.05 and 0.07 m/s², although $\sin\theta$ is five times as large at 10.0° as at 2.0°. The small negative intercept is the same loss, seen on the graph. That is how friction in the wheels behaves. A loss that hardly changes matters most when there is little to begin with, so the 2.0° run falls short of its prediction by about 16 percent and the 10.0° run by only about 4 percent.
+
+The third question is worth a careful look. An angle of 4.7° would predict 0.80 m/s², so for one run alone, a tilted scale and a little friction are hard to tell apart. You might hope that the other three angles would settle it. They do not. If the scale were off by a fixed 0.3°, the shortfall would be close to $g\sin 0.3^\circ = 0.05$ m/s² at every angle, which is also about what you found. The data cannot decide between the two explanations. You would need a different measurement, such as giving the cart a gentle push along a track you have leveled with a spirit level, and seeing how quickly it slows down.
+
+The data also leave something out. Nothing in these files says whether a heavier cart would accelerate at the same rate. What does the free-fall argument in [Unit 3](../notes/unit-03.qmd) lead you to expect, and what run would you add to test it?
+
+## What you will have at the end
+
+You will have four labeled plots, a table of measured and predicted accelerations for four angles, and two or three sentences of your own. They should say how well $g\sin\theta$ describes the cart, what the small difference might come from, and what you would measure next to find out. Keep them. When Unit 6 explains where $g\sin\theta$ comes from, you will already have the evidence for it.

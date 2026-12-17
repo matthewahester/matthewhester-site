@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 396" width="680" height="396" role="img" aria-labelledby="t d">
+<title id="t">Two foam cups and a thermometer measure heat</title>
+<desc id="d">Cutaway of two nested foam cups with a lid, a thermometer and a stirrer. Calcium chloride dissolves in the water. Heat leaves the dissolving salt and stays in the liquid, whose temperature rise is read on the thermometer.</desc>
+<rect x="0.5" y="0.5" width="679" height="395" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Two foam cups and a thermometer measure heat</text>
+<polygon points="96,96 296,96 272,350 120,350" fill="#f1ede3" stroke="#6b6862" stroke-width="1.6"/>
+<polygon points="110,104 282,104 260,338 132,338" fill="#fbfaf7" stroke="#6b6862" stroke-width="1.3"/>
+<polygon points="117,180 275,180 260,337 132,337" fill="#dce8f0"/>
+<line x1="117.0" y1="180.0" x2="275.0" y2="180.0" stroke="#7ba6c0" stroke-width="1.5"/>
+<rect x="84.0" y="82.0" width="224.0" height="14.0" rx="3" fill="#d9d5ca" stroke="#6b6862" stroke-width="1.4"/>
+<rect x="160.0" y="50.0" width="9.0" height="218.0" rx="4" fill="#fdfdfc" stroke="#6b6862" stroke-width="1.3"/>
+<rect x="162.5" y="150.0" width="4.0" height="116.0" rx="0" fill="#a3272f"/>
+<circle cx="164.5" cy="272.0" r="8.0" fill="#a3272f" stroke="#6b6862" stroke-width="1.2"/>
+<line x1="232.0" y1="52.0" x2="232.0" y2="296.0" stroke="#57544d" stroke-width="3"/>
+<ellipse cx="232.0" cy="300.0" rx="17.0" ry="5.0" fill="none" stroke="#57544d" stroke-width="3"/>
+<rect x="190.0" y="318.0" width="8.0" height="7.0" rx="1" fill="#fdfdfc" stroke="#6b6862" stroke-width="1"/>
+<rect x="200.0" y="326.0" width="8.0" height="7.0" rx="1" fill="#fdfdfc" stroke="#6b6862" stroke-width="1"/>
+<rect x="182.0" y="327.0" width="8.0" height="7.0" rx="1" fill="#fdfdfc" stroke="#6b6862" stroke-width="1"/>
+<rect x="208.0" y="317.0" width="8.0" height="7.0" rx="1" fill="#fdfdfc" stroke="#6b6862" stroke-width="1"/>
+<rect x="196.0" y="310.0" width="8.0" height="7.0" rx="1" fill="#fdfdfc" stroke="#6b6862" stroke-width="1"/>
+<line x1="190.0" y1="304.0" x2="181.6" y2="291.3" stroke="#9a4524" stroke-width="2.2"/>
+<polygon points="178.0,286.0 185.5,290.6 179.4,294.7" fill="#9a4524"/>
+<line x1="200.0" y1="300.0" x2="200.0" y2="284.4" stroke="#9a4524" stroke-width="2.2"/>
+<polygon points="200.0,278.0 203.7,286.0 196.3,286.0" fill="#9a4524"/>
+<line x1="211.0" y1="305.0" x2="218.7" y2="292.5" stroke="#9a4524" stroke-width="2.2"/>
+<polygon points="222.0,287.0 221.0,295.7 214.7,291.9" fill="#9a4524"/>
+<line x1="172.0" y1="62.0" x2="356.0" y2="61.0" stroke="#57544d" stroke-width="1.1"/>
+<text x="364.0" y="66.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" font-weight="bold">thermometer</text>
+<text x="364.0" y="84.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">reads the temperature of the liquid</text>
+<line x1="311.0" y1="89.0" x2="356.0" y2="113.0" stroke="#57544d" stroke-width="1.1"/>
+<text x="364.0" y="118.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" font-weight="bold">lid</text>
+<text x="364.0" y="136.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">keeps warm air in, but is not airtight</text>
+<line x1="293.0" y1="136.0" x2="356.0" y2="165.0" stroke="#57544d" stroke-width="1.1"/>
+<text x="364.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" font-weight="bold">two nested foam cups</text>
+<text x="364.0" y="188.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">slow the loss of heat to the room</text>
+<line x1="271.0" y1="214.0" x2="356.0" y2="217.0" stroke="#57544d" stroke-width="1.1"/>
+<text x="364.0" y="222.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" font-weight="bold">water and dissolved salt</text>
+<text x="364.0" y="240.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">take in almost all of the heat</text>
+<line x1="225.0" y1="318.0" x2="356.0" y2="297.0" stroke="#57544d" stroke-width="1.1"/>
+<text x="364.0" y="302.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" font-weight="bold">dissolving CaCl<tspan dy="3.19" font-size="11.3">2</tspan></text>
+<text x="364.0" y="320.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">gives off heat as its ions meet water</text>
+<text x="364.0" y="358.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19">Air presses on the liquid the whole time, so</text>
+<text x="364.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19">the pressure stays constant.</text>
+</svg>

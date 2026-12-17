@@ -1,0 +1,101 @@
+# Lab 2: Static and Kinetic Friction on Surfaces
+
+::: {.callout-note}
+This practice lab belongs to a synthetic demonstration course. An AI model wrote it. Its datasets were generated to behave like real force-sensor readings; no real blocks were pulled. The lab is ungraded practice: nothing from it is handed in.
+:::
+
+## What this lab is for
+
+A block sits on a level table with a force sensor hooked to its front. A motor pulls on the sensor a little harder every moment, until the block breaks loose and slides at a steady speed. The sensor records the pull ten times a second. From that record you will find both coefficients of friction for wood, rubber and aluminum, in two different ways, and decide which way you trust more.
+
+The lab goes with [Unit 6](../notes/unit-06.qmd). It practices these skills:
+
+- reading the largest static friction and the kinetic friction from one graph of force against time;
+- explaining why a pull force can be used as a measure of friction at all;
+- finding a coefficient as the slope of friction against normal force;
+- judging whether a difference between two results is larger than the scatter in the readings.
+
+Plan on about an hour, alone or with a partner.
+
+## Before you start: setup and tools
+
+You need a spreadsheet program that can open a CSV file, draw a scatter plot, add a straight trend line and take the average of a range of cells. The functions `MAX`, `AVERAGE`, `SLOPE` and `INTERCEPT` do most of the work.
+
+Be clear about one idea before you open the files. The sensor measures the *pull*. You want the *friction*. The two are equal only when the block's acceleration is zero, and that happens twice in each run: while the block is still at rest, and while it slides at a steady speed. In between, for a few tenths of a second as it breaks loose, the block is accelerating, and the pull and the friction are not the same.
+
+The table is level and the pull is horizontal, so the normal force equals the weight of the block and anything stacked on it.
+
+## Files you need for this lab
+
+- [friction_pull_trace.csv](../downloads/unit-06/friction_pull_trace.csv) holds one slow pull for each of three blocks. Its columns are the time in seconds and the pull in newtons on the wood, the rubber and the aluminum block, every 0.1 s from 0 to 6.0 s. Each block has a mass of 1.00 kg, so its normal force is 9.80 N.
+- [friction_normal_force.csv](../downloads/unit-06/friction_normal_force.csv) summarizes fifteen more pulls. Each row gives the block, the normal force, the peak force just before slipping and the average force while sliding. Every block was pulled five times, with extra masses on top to raise the normal force from 9.8 N to 29.4 N.
+
+All three blocks slide on the same wooden table top, so "wood" here means wood on wood, and "rubber" means rubber on wood.
+
+## Watch it once: a worked demonstration
+
+The demonstration uses a fourth block with a cardboard face and a mass of 0.500 kg. Its readings are not in your files. Its normal force is $(0.500)(9.80) = 4.90$ N.
+
+![The pull on the cardboard block, from rest to steady sliding](../assets/figures/unit-06/lab-demo-pull.svg){fig-alt="Pull against time for the cardboard block. It climbs steadily from 0.3 s to a peak of 1.86 N at 1.8 s, drops, and then stays level near 1.42 N while the block slides at a steady speed."}
+
+**Read the climb.** From 0.3 s to 1.8 s the pull grows and the block does not move. Static friction matches the pull at every moment, so nothing here is a coefficient. It is friction adjusting itself.
+
+**Read the peak.** The largest pull is 1.86 N. At that instant static friction has reached its limit, so $\mu_s = 1.86/4.90 = 0.38$.
+
+**Read the plateau.** After 2.3 s the block slides at a steady speed and the pull stays near one value. The average from there to the end is 1.42 N, so $\mu_k = 1.42/4.90 = 0.29$. The average leaves out the first moments after slipping, because the block was still settling to its steady speed.
+
+**Repeat with more load.** One peak is one reading, and it could be an unlucky one. So the block is pulled again with masses on top.
+
+| Normal force (N) | Peak force (N) | Sliding force (N) |
+|---|---|---|
+| 4.90 | 1.86 | 1.42 |
+| 9.80 | 3.68 | 2.80 |
+| 14.7 | 5.62 | 4.30 |
+
+![Peak and sliding friction against normal force, with two trend lines](../assets/figures/unit-06/lab-demo-slopes.svg){fig-alt="Friction against normal force for the cardboard block at 4.90, 9.80 and 14.7 N. Peak forces follow a line of slope 0.38; sliding forces follow a lower line of slope 0.29."}
+
+**Find the slopes.** If $f = \mu N$, a plot of friction against normal force is a straight line through zero whose slope is $\mu$. The trend lines have slopes of 0.38 and 0.29. Both intercepts are within 0.05 N of zero, which supports the rule. Here the single pull and the slopes agree. Your blocks will not all be so tidy.
+
+## Your task, step by step
+
+1. Open `friction_pull_trace.csv` and plot all three forces against time on one graph. Before you calculate anything, describe in a sentence what each block is doing at 1.0 s, at 3.0 s and at 5.0 s.
+2. For each block, find the largest pull with `MAX`, and the time at which it happens. Divide by the normal force to get $\mu_s$.
+3. For each block, choose a stretch of steady sliding that all three share, such as 4.5 s to the end. Average the pull over that stretch and divide by the normal force to get $\mu_k$.
+4. Put the six coefficients in a table with one row for each material.
+
+### Checkpoint 1: do the traces make sense?
+
+- All three curves climb together at first, and the aluminum block breaks loose earliest. Can you say why the curves overlap while the blocks are at rest, although the materials are different?
+- In every row of your table the static coefficient should be larger than the kinetic one.
+- Rubber should have a static coefficient a little above 0.8, and aluminum one a little above 0.3, with wood between them. If your values are ten times too large, check that you divided by the normal force in newtons and not by the mass.
+
+5. Open `friction_normal_force.csv`. For the wood block, plot peak force against normal force, and sliding force against normal force, on the same axes. Add a trend line to each, and write down both slopes and both intercepts.
+6. Do the same for rubber and for aluminum.
+7. Add two columns to your table for the coefficients found from slopes, and compare them with those from the single pulls. Where is the difference largest?
+8. Use your static coefficients to predict the angle at which each block would start to slide if the table were slowly tilted. The rule from Unit 6 is $\tan\theta = \mu_s$.
+
+### Checkpoint 2: are the slopes believable?
+
+- For wood, the two slopes should lie between 0.40 and 0.42 and between 0.29 and 0.31.
+- Every intercept should be within about 0.3 N of zero. Rubber's are the largest.
+- Your slipping angles should come out near 17°, 22° and 40°. Which block is which?
+
+## What the numbers tell you
+
+Work through these before you read on.
+
+- The normal force tripled, from 9.8 N to 29.4 N. What happened to the friction? What happened to the coefficient?
+- Suppose one block had an intercept of 2 N, far more than the scatter. What would that say about the rule $f = \mu N$, and what might cause it?
+- For rubber, the single pull gave $\mu_k$ near 0.66 and the slope gave about 0.68. Is that a real difference or only scatter? Before you decide, divide the sliding force by the normal force for each of the five rubber pulls, and see how much the result varies.
+
+Tripling the normal force tripled the friction, and the coefficient stayed where it was. That is what it means to call $\mu$ a property of the two surfaces rather than of the block. The straight lines that pass close to zero are the evidence.
+
+On the last question, the readings on the rubber plateau wander by about 0.15 N on either side of their average, but you averaged a whole stretch of them, and an average is much steadier than any one reading. The variation that matters is from pull to pull. Sliding force divided by normal force runs from 0.653 to 0.677 over the five rubber pulls, a spread of nearly 4 percent. The two values of $\mu_k$ differ by about 3 percent, so you cannot claim a difference. The slope is still the better estimate, because it uses five pulls instead of one, and because a fixed error in the sensor's zero would move the intercept and leave the slope alone.
+
+Now connect the result to something outside the lab. A wheelchair ramp is usually built at about 5°, where $\tan\theta$ is only 0.09. All three of your materials have static coefficients far above that, so a dry block of any of them would stay put. What would water, sand or ice do to that margin? The coefficients you measured describe clean, dry surfaces and nothing else.
+
+Finally, notice what the lab did not test. Unit 6 says that friction depends little on the area of contact. No file here changes the area. How would you change it while keeping the material and the normal force the same?
+
+## What you will have at the end
+
+You will have one graph of the three pulls, three graphs of friction against normal force, and one table that gives each coefficient in two ways. Add a short paragraph that names the estimate you trust more and says why, and one sentence on what your results do not show. Keep the table. The coefficient for wood on wood is close to the values used in the worked examples of Unit 6, so you can now say where a number like 0.30 comes from.

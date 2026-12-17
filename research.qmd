@@ -1,6 +1,6 @@
 ---
 title: "Research"
-description-meta: "Research by Matt Hester — Bayesian evidence synthesis that measures evidence and adjusts for bias, replication and reanalysis in education research, and human-governed AI systems for course production. Includes a public arXiv preprint and a section on governed courseware."
+description-meta: "Research by Matt Hester: Bayesian evidence synthesis that measures evidence and adjusts for bias, replication and reanalysis in education research, and governed courseware infrastructure."
 toc: false
 # The empty span in the "Governed courseware" heading below keeps
 # research.html#course-builder working. That was the section's address
@@ -15,8 +15,8 @@ and adjust for bias in how results get reported. The second is **replication
 and reanalysis in education research**: reproducing a published evidence
 base, reanalyzing it with those methods, and using the result to design
 replication studies. The third is **human-governed AI systems for course
-production**: tools that keep AI-assisted course building bounded,
-reproducible, and reviewable, with the instructor in control.
+production**: deterministic tools that keep AI-assisted course building
+bounded, reproducible, and reviewable, with the instructor in control.
 
 ## Bayesian evidence synthesis
 
@@ -51,28 +51,61 @@ literatures.
 ## []{#course-builder}Governed courseware {#governed-courseware}
 
 Governed courseware is course material produced with AI assistance under
-stated controls. I build it with a human-governed course-authoring harness
-that I develop, a repo-native analytic exoskeleton for building course
-materials. Rather than improvising from an open-ended prompt, a run extends
-a course as an explicit analytic object under a set of controls: the course
-context, source boundaries, pedagogy references, durable state, diagnostic
-gates, and human review.
+explicit deterministic controls. The core tool I build is
+**`governed-courseware-harness`** (`v1.0.0` release candidate), a
+standalone, model-agnostic Python governance harness structured as a
+controlled exoskeleton for curriculum work. The harness calls no LLM of
+its own. Content is drafted outside it by an instructor or through any
+coding assistant using its vendor-neutral `AGENTS.md` and
+`.agents/skills/` onboarding layer, and reaches the harness only through
+versioned command-line seams.
 
-It is **not** an autonomous "make me a course" generator. Instructor
-judgment and release authority remain central: the harness prepares and
-proposes work and records honest status, but a person verifies correctness,
-confirms source licenses, signs off on accessibility, and authorizes any
-release.
+Each run resolves a syllabus reading and course configuration against
+versioned contracts and presentation profiles, stops for one recorded
+human approval, refuses inputs that violate the approved plan or
+public/private boundaries, and stops at `ready_for_human_review`. Three
+workflows are active:
 
-The public [Course Library](courses.qmd) is the current demonstration layer
-for this work. The public course sites carry durable notes,
-labs, worked examples, and curated resources; roster-specific, graded,
-answer-key, and instructor-only materials stay in the LMS or in private
-workspaces, never on the public sites.
+- **Course Draft websites:** public, zero-cost Quarto course sites built
+  with strict separation from graded items, answer keys, rosters, and LMS
+  logistics.
+- **Assessment Programs (private):** key-free, tagged PDF 2.0 homework
+  sets, midterms, and exams with complete category accounting and
+  reproducible builds, kept strictly off public websites.
+- **Weekly Teaching Guide Programs (private):** section-neutral, calm
+  `0.2.0` weekly instructor PDFs written around learning objectives with
+  worked instructor examples and zero overlap with graded assessments,
+  kept strictly off public websites.
 
-The harness is still under active development. It has not been empirically
-validated, makes no claim about learning gains, and its working manuscript is
-a developing draft rather than a publication.
+It is **not** an autonomous course generator. The software never approves
+a plan, never writes to an LMS, and never publishes or deploys a site.
+Instructor judgment remains central for correctness, source licenses,
+pedagogical fit, accessibility sign-off, and manual release.
+
+The public [Course Library](courses.qmd) showcases three full-semester
+public sites built through this work:
+
+- **Live open-source statistics pedagogy:**
+  [Intro to Statistics](/intro-stats/) (`MATH 21003`, Spring 2027) is a
+  real, zero-cost UA Little Rock course initially built under harness
+  governance and refined directly across active classroom teaching.
+- **Full 15-week synthetic STEM reference builds:**
+  [Introductory Physics I: Mechanics](/intro-physics/) (`SYN-PHYS-1410`,
+  15 units plus 5 ungraded companion CSV practice labs, 67,148 words,
+  67 SVG figures, 11 datasets) and
+  [General Chemistry I](/general-chemistry/) (`SYN-CHEM-1402`, 15 units,
+  56,630 words, 75 SVG figures, 58 live-verified OpenStax *Chemistry
+  2e* section links under `CC BY-NC-SA 4.0`). Together, the dual 15-week
+  builds exercised all three workflows across 123,778 public words and
+  142 SVG figures alongside private-surface builds of 19 key-free
+  tagged assessment PDFs (116 pages) and 30 weekly teaching guide
+  PDFs (380 pages), with zero public/private leakage detected by the
+  harness checks.
+
+All claims here stay strictly within engineering and governance evidence.
+Passing deterministic checks supports human review; it does not establish
+classroom learning efficacy and does not constitute legal accessibility
+certification.
 
 ## Research interests
 
@@ -101,10 +134,11 @@ a developing draft rather than a publication.
   research pipelines.
 
 - **Human-governed AI and curriculum infrastructure.**
-  Context-governed systems for AI-assisted course production that keep
-  generation traceable, bounded, reproducible, and under instructor control.
+  Deterministic, model-agnostic governance harnesses that keep AI-assisted
+  course production traceable, bounded, reproducible, and under instructor
+  control.
 
-- **Statistics education and reproducible course systems.**
-  Introductory statistics, Bayesian intuition, durable public course
-  materials, and the responsible, transparent use of AI assistants in
-  mathematical and statistical learning.
+- **Statistics education and open-source course systems.**
+  Introductory statistics, causal and Bayesian intuition, zero-cost public
+  Quarto course materials, and the responsible, transparent use of AI
+  assistants in mathematical and statistical learning.

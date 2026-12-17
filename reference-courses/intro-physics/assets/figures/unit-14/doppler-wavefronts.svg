@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" role="img" aria-labelledby="t d">
+  <title id="t">A moving source crowds the waves ahead of it</title>
+  <desc id="d">Circular wavefronts sent out by a source that moves to the right. Each circle is centered on the place where the source was when it sent that wavefront. Ahead of the source the circles are close together, so the wavelength is shorter and the pitch higher. Behind it they are far apart, so the wavelength is longer and the pitch lower.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="409" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">A moving source crowds the waves ahead of it</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">Drawn for a source moving at four tenths the speed of sound, to make the change easy to see</text>
+  <circle cx="360" cy="236" r="30" fill="none" stroke="#1f6fc4" stroke-width="1.8"/>
+  <circle cx="360" cy="236" r="2.2" fill="#8a8780"/>
+  <circle cx="348" cy="236" r="60" fill="none" stroke="#1f6fc4" stroke-width="1.8"/>
+  <circle cx="348" cy="236" r="2.2" fill="#8a8780"/>
+  <circle cx="336" cy="236" r="90" fill="none" stroke="#1f6fc4" stroke-width="1.8"/>
+  <circle cx="336" cy="236" r="2.2" fill="#8a8780"/>
+  <circle cx="324" cy="236" r="120" fill="none" stroke="#1f6fc4" stroke-width="1.8"/>
+  <circle cx="324" cy="236" r="2.2" fill="#8a8780"/>
+  <circle cx="312" cy="236" r="150" fill="none" stroke="#1f6fc4" stroke-width="1.8"/>
+  <circle cx="312" cy="236" r="2.2" fill="#8a8780"/>
+  <line x1="378" y1="236" x2="417.2" y2="236" stroke="#c4571f" stroke-width="3"/>
+  <polygon points="426,236 415.87,240.3 415.87,231.7" fill="#c4571f"/>
+  <circle cx="372" cy="236" r="6.5" fill="#c4571f"/>
+  <text x="24" y="212" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">Behind</text>
+  <text x="24" y="232" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">waves far apart,</text>
+  <text x="24" y="249" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">longer wavelength,</text>
+  <text x="24" y="266" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">lower pitch</text>
+  <text x="484" y="212" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">Ahead</text>
+  <text x="484" y="232" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">waves close together,</text>
+  <text x="484" y="249" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">shorter wavelength,</text>
+  <text x="484" y="266" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">higher pitch</text>
+  <line x1="484" y1="354" x2="506" y2="354" stroke="#c4571f" stroke-width="3"/>
+  <text x="514" y="358" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">how the source moves</text>
+  <circle cx="495" cy="376" r="2.6" fill="#8a8780"/>
+  <text x="514" y="380" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">where it was before</text>
+</svg>

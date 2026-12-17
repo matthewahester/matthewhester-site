@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 462" width="680" height="462" role="img" aria-labelledby="t d">
+  <title id="t">What slopes and areas have meant</title>
+  <desc id="d">Six small graphs. Position against time: the slope is velocity. Velocity against time: the slope is acceleration and the area is displacement. Force against position for a spring: the slope is the spring constant and the area is work. Force against time: the area is impulse. Energy against time: the slope is power. Period squared against pendulum length: the slope is 4 pi squared over g.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="461" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">What slopes and areas have meant</text>
+  <polyline points="58,154 60.7,153.97 63.4,153.88 66.1,153.72 68.8,153.51 71.5,153.23 74.2,152.89 76.9,152.49 79.6,152.03 82.3,151.51 85,150.92 87.7,150.28 90.4,149.57 93.1,148.8 95.8,147.97 98.5,147.07 101.2,146.12 103.9,145.1 106.6,144.03 109.3,142.89 112,141.69 114.7,140.43 117.4,139.1 120.1,137.72 122.8,136.27 125.5,134.76 128.2,133.19 130.9,131.56 133.6,129.87 136.3,128.11 139,126.3 141.7,124.42 144.4,122.48 147.1,120.48 149.8,118.42 152.5,116.29 155.2,114.11 157.9,111.86 160.6,109.55 163.3,107.18 166,104.75 168.7,102.26 171.4,99.7 174.1,97.09 176.8,94.41 179.5,91.67 182.2,88.87 184.9,86.01 187.6,83.08 190.3,80.1 193,77.05" fill="none" stroke="#1f6fc4" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="107.5" y1="150.58" x2="193" y2="85.6" stroke="#c4571f" stroke-width="2.2"/>
+  <circle cx="148" cy="119.8" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="148" cy="119.8" r="4" fill="#c4571f"/>
+  <line x1="58" y1="162" x2="208" y2="162" stroke="#8a8780" stroke-width="1.6"/>
+  <line x1="58" y1="62" x2="58" y2="162" stroke="#8a8780" stroke-width="1.6"/>
+  <text x="133" y="180" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#55524c">time</text>
+  <text x="47" y="112" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#55524c" transform="rotate(-90 47 112)">position</text>
+  <text x="58" y="204" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">slope: velocity</text>
+  <text x="58" y="221" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">Units 2 and 3</text>
+  <polygon points="270,162 270,134 402,76 402,162" fill="#dce9f8" class="ok"/>
+  <line x1="270" y1="134" x2="402" y2="76" stroke="#1f6fc4" stroke-width="2.8"/>
+  <line x1="270" y1="162" x2="420" y2="162" stroke="#8a8780" stroke-width="1.6"/>
+  <line x1="270" y1="62" x2="270" y2="162" stroke="#8a8780" stroke-width="1.6"/>
+  <text x="345" y="180" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#55524c">time</text>
+  <text x="259" y="112" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#55524c" transform="rotate(-90 259 112)">velocity</text>
+  <text x="270" y="204" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">slope: acceleration</text>
+  <text x="270" y="221" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">area: displacement</text>
+  <text x="270" y="238" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">Units 2 and 3</text>
+  <polygon points="482,162 482,162 614,76 614,162" fill="#dce9f8" class="ok"/>
+  <line x1="482" y1="162" x2="614" y2="76" stroke="#1f6fc4" stroke-width="2.8"/>
+  <line x1="482" y1="162" x2="632" y2="162" stroke="#8a8780" stroke-width="1.6"/>
+  <line x1="482" y1="62" x2="482" y2="162" stroke="#8a8780" stroke-width="1.6"/>
+  <text x="557" y="180" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#55524c">stretch</text>
+  <text x="471" y="112" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#55524c" transform="rotate(-90 471 112)">force</text>
+  <text x="482" y="204" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">slope: spring constant</text>
+  <text x="482" y="221" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">area: work</text>
+  <text x="482" y="238" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">Units 8 and 9</text>
+  <polygon points="73,380 75.1,374.73 77.2,369.47 79.3,364.26 81.4,359.11 83.5,354.04 85.6,349.08 87.7,344.23 89.8,339.53 91.9,334.99 94,330.63 96.1,326.46 98.2,322.5 100.3,318.77 102.4,315.28 104.5,312.04 106.6,309.08 108.7,306.39 110.8,303.99 112.9,301.9 115,300.11 117.1,298.64 119.2,297.49 121.3,296.66 123.4,296.17 125.5,296 127.6,296.17 129.7,296.66 131.8,297.49 133.9,298.64 136,300.11 138.1,301.9 140.2,303.99 142.3,306.39 144.4,309.08 146.5,312.04 148.6,315.28 150.7,318.77 152.8,322.5 154.9,326.46 157,330.63 159.1,334.99 161.2,339.53 163.3,344.23 165.4,349.08 167.5,354.04 169.6,359.11 171.7,364.26 173.8,369.47 175.9,374.73 178,380 178,380 73,380" fill="#dce9f8" class="ok"/>
+  <polyline points="73,380 75.1,374.73 77.2,369.47 79.3,364.26 81.4,359.11 83.5,354.04 85.6,349.08 87.7,344.23 89.8,339.53 91.9,334.99 94,330.63 96.1,326.46 98.2,322.5 100.3,318.77 102.4,315.28 104.5,312.04 106.6,309.08 108.7,306.39 110.8,303.99 112.9,301.9 115,300.11 117.1,298.64 119.2,297.49 121.3,296.66 123.4,296.17 125.5,296 127.6,296.17 129.7,296.66 131.8,297.49 133.9,298.64 136,300.11 138.1,301.9 140.2,303.99 142.3,306.39 144.4,309.08 146.5,312.04 148.6,315.28 150.7,318.77 152.8,322.5 154.9,326.46 157,330.63 159.1,334.99 161.2,339.53 163.3,344.23 165.4,349.08 167.5,354.04 169.6,359.11 171.7,364.26 173.8,369.47 175.9,374.73 178,380" fill="none" stroke="#1f6fc4" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="58" y1="380" x2="208" y2="380" stroke="#8a8780" stroke-width="1.6"/>
+  <line x1="58" y1="280" x2="58" y2="380" stroke="#8a8780" stroke-width="1.6"/>
+  <text x="133" y="398" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#55524c">time</text>
+  <text x="47" y="330" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#55524c" transform="rotate(-90 47 330)">force</text>
+  <text x="58" y="422" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">area: impulse</text>
+  <text x="58" y="439" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">Unit 10</text>
+  <line x1="270" y1="380" x2="405" y2="292" stroke="#1f6fc4" stroke-width="2.8"/>
+  <line x1="270" y1="380" x2="420" y2="380" stroke="#8a8780" stroke-width="1.6"/>
+  <line x1="270" y1="280" x2="270" y2="380" stroke="#8a8780" stroke-width="1.6"/>
+  <text x="345" y="398" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#55524c">time</text>
+  <text x="259" y="330" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#55524c" transform="rotate(-90 259 330)">energy</text>
+  <text x="270" y="422" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">slope: power</text>
+  <text x="270" y="439" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">Unit 9</text>
+  <line x1="482" y1="380" x2="617" y2="300" stroke="#1f6fc4" stroke-width="2.8"/>
+  <circle cx="509" cy="365.5" r="5.2" fill="#fdfcfa" class="ok"/>
+  <circle cx="509" cy="365.5" r="3.6" fill="#1f6fc4"/>
+  <circle cx="536" cy="346" r="5.2" fill="#fdfcfa" class="ok"/>
+  <circle cx="536" cy="346" r="3.6" fill="#1f6fc4"/>
+  <circle cx="563" cy="333.5" r="5.2" fill="#fdfcfa" class="ok"/>
+  <circle cx="563" cy="333.5" r="3.6" fill="#1f6fc4"/>
+  <circle cx="590" cy="317.5" r="5.2" fill="#fdfcfa" class="ok"/>
+  <circle cx="590" cy="317.5" r="3.6" fill="#1f6fc4"/>
+  <line x1="482" y1="380" x2="632" y2="380" stroke="#8a8780" stroke-width="1.6"/>
+  <line x1="482" y1="280" x2="482" y2="380" stroke="#8a8780" stroke-width="1.6"/>
+  <text x="557" y="398" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#55524c">length</text>
+  <text x="471" y="330" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#55524c" transform="rotate(-90 471 330)">period squared</text>
+  <text x="482" y="422" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">slope: 4π²/<tspan font-style="italic">g</tspan></text>
+  <text x="482" y="439" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">Unit 13</text>
+</svg>

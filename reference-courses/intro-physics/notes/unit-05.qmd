@@ -1,0 +1,215 @@
+# Unit 5: Newton's Laws and Free-Body Diagrams
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as the free-fall acceleration are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+An elevator starts upward and for a moment you feel heavier. A bus brakes and everyone standing lurches forward, though nobody pushed them. A nurse raises an injured leg in a sling and chooses how high to hang the cords. Behind all three is one question: what makes a velocity change, and by how much?
+
+This unit answers four versions of it. What happens to an object when no net force acts on it? How does the size of the net force set the acceleration? If every push is met by an equal push back, how does anything ever move? And how can you be sure that you have found every force on an object, without inventing any?
+
+### Why the diagram comes before the equation
+
+Newton's laws fit in three sentences. Using them well is harder, and almost never because of the algebra. Wrong results in mechanics usually come from a force that was left out, a force that does not exist, or a force that acts on something else. The cure is a drawing called a free-body diagram, and in this unit the drawing matters more than the formula.
+
+The payoff is wide. The same few steps tell you the load on a knee, the tension in a tow cable, the reading of a scale in an elevator and the thrust a rocket needs. From here to the end of the course, most problems will begin with the diagram you learn to draw now.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- describe any force as an interaction between two named objects;
+- explain why an object moving at a steady velocity has no net force on it;
+- tell mass from weight, and calculate one from the other;
+- use net force equals mass times acceleration, one axis at a time;
+- name the partner of any force, and tell a third-law pair from two forces that happen to balance;
+- draw a free-body diagram from a description and turn it into equations;
+- predict what a scale reads when the floor beneath it accelerates.
+
+## Words we will use carefully
+
+- **Force.** A push or a pull that one object exerts on another, measured in newtons. It is a vector.
+- **Newton (N).** The unit of force. One newton gives a 1 kg object an acceleration of 1 m/s², so 1 N is 1 kg·m/s². A medium apple weighs about 1 N.
+- **Net force.** The vector sum of all the forces acting on one object.
+- **Inertia.** The tendency of an object to keep the velocity it has.
+- **Mass, $m$.** A measure of inertia, in kilograms. It does not depend on where the object is.
+- **Weight.** The force of gravity on an object. Near Earth's surface it is $mg$, downward, in newtons.
+- **Normal force, $N$.** The push of a surface on an object touching it, at a right angle to the surface. Here "normal" means perpendicular.
+- **Tension, $T$.** The pull that a rope, cable or string exerts along its own length.
+- **Third-law pair.** The two forces that two objects exert on each other in one interaction.
+- **Free-body diagram.** A drawing of one object, by itself, with an arrow for each force that acts on it.
+- **Equilibrium.** The condition in which the net force on an object is zero.
+
+## Force and inertia
+
+### A force is an interaction between two objects
+
+Every force involves two objects: one that pushes or pulls, and one that is pushed or pulled. You should be able to finish the sentence "the force *of* this *on* that" for any force you draw. The force of the floor on the suitcase. The force of Earth on the suitcase. If you cannot name the first object, the force is not real. That test alone removes most imaginary forces.
+
+In mechanics the interactions come in two kinds. **Contact forces** need touching: a normal force from a surface, friction along it, tension in a rope, the push of a hand or of the air. **Forces at a distance** do not, and the only one we need is gravity. So to find every force on an object, ask what touches it, and then add gravity.
+
+### When the net force is zero
+
+Slide a book across a table and it soon stops. From experiences like that people concluded for centuries that motion needs a push to keep it going. But slide the same book across ice and it goes much farther. Reduce the friction again and it goes farther still. The book was not running out of motion. Something was taking its motion away.
+
+Newton's first law states the lesson. **If the net force on an object is zero, its velocity does not change.** An object at rest stays at rest, and a moving object keeps moving in a straight line at a steady speed. Rest and steady motion are the same case, because both mean no acceleration.
+
+This explains the braking bus. While the bus slows down, the passengers' bodies keep their forward velocity until a strap or a seat pulls them back. No force threw them forward. The bus slowed, and they had not slowed yet. Seat belts exist to supply the missing backward force before the windshield does.
+
+Notice, too, that a net force of zero does not mean no forces. An airplane cruising at 240 m/s in a straight line has large forces on it: weight, lift, thrust and drag. They add to zero.
+
+### Mass is not weight
+
+Mass says how hard it is to change an object's velocity. Weight says how hard gravity pulls on it. They are different quantities with different units, and everyday speech mixes them up every time someone gives a weight in kilograms.
+
+A person of mass 65.0 kg has a weight of $mg = (65.0)(9.80) = 637$ N on Earth. On the Moon the mass is still 65.0 kg, but the weight is only $(65.0)(1.62) = 105$ N. Lifting the person would be easy there. Stopping the person after a running start would be exactly as hard as it is here, because stopping something is a matter of mass.
+
+## Net force and acceleration
+
+### The second law
+
+Pull a cart with a steady net force and it accelerates steadily. Double the net force and the acceleration doubles. Keep the force and double the mass, and the acceleration is halved. Newton's second law puts the two observations together:
+
+$$\vec{a} = \frac{\vec{F}_{\text{net}}}{m}, \qquad\text{or}\qquad \vec{F}_{\text{net}} = m\vec{a}.$$
+
+![Acceleration against net force for three carts of different mass](../assets/figures/unit-05/net-force-acceleration.svg){fig-alt="Three straight lines through zero, for carts of 0.50, 1.00 and 2.00 kg. At a net force of 4.0 N their accelerations are 8.0, 4.0 and 2.0 m/s², so doubling the mass halves the acceleration."}
+
+Each line in the figure is one cart. Along a line, acceleration is proportional to net force. Move down from one line to the next at the same force and you see the effect of mass.
+
+Three things about this law deserve attention.
+
+- It is about the **net** force. A 500 N push does not give you the acceleration if friction pushes back with 450 N.
+- It is a **vector** law. The acceleration always points the same way as the net force. It does not have to point the way the object is moving. A ball rising through the air has a net force downward and an acceleration downward while its velocity is upward.
+- It acts **axis by axis**. Split the forces into components, and then
+
+$$\sum F_x = ma_x, \qquad \sum F_y = ma_y.$$
+
+The symbol $\sum$ means "add up". Write the forces on the left and $ma$ on the right. The product $ma$ is not another force. It is what the forces add up to.
+
+You can now finish the argument about free fall from Unit 3. The only force on a falling object is its weight $mg$, so $mg = ma$ and $a = g$. The mass cancels, because the property that makes an object heavy is the same property that makes it hard to accelerate.
+
+### The third law: forces come in pairs
+
+Push on a wall and the wall pushes back on you. Newton's third law says that this is always so. **When object A exerts a force on object B, object B exerts a force on object A that is equal in size and opposite in direction.** The two forces are of the same kind, they exist for exactly as long as each other, and they act on different objects.
+
+![A book on a table, with its contact pair and its gravity pair](../assets/figures/unit-05/third-law-pairs.svg){fig-alt="A book, a table and Earth drawn apart. Contact pair: table pushes book up, book pushes table down, 8.0 N each. Gravity pair: Earth pulls book down, book pulls Earth up, 8.0 N each."}
+
+Look at the book in the figure. Two forces act on it: the table pushes up with 8.0 N and Earth pulls down with 8.0 N. They are equal and opposite, but they are *not* a third-law pair. They act on the same object, and they come from two different interactions. They are equal only because this book is in equilibrium. If the table were in an elevator starting upward, the table's push would be larger than the weight, and each of the two would still be exactly equal to its own partner.
+
+To find a partner, swap the two objects in the sentence. The partner of "the force of the table on the book" is "the force of the book on the table".
+
+This settles an old puzzle. If a horse pulls on a cart and the cart pulls back equally on the horse, how can they move? The two forces do not cancel, because they act on different things. To find the cart's motion, look only at the forces on the cart: the horse's pull forward, and friction backward. If the pull is larger, the cart speeds up. The horse gets its own forward force by pushing backward on the ground, which pushes the horse forward. You walk the same way.
+
+Equal forces do not mean equal effects. When you jump, you push Earth down as hard as it pushes you up. Earth's mass is about $10^{23}$ times yours, so its acceleration is about $10^{23}$ times smaller, and nobody notices.
+
+## Free-body diagrams
+
+### Five steps from a scene to a diagram
+
+1. **Choose one object** and imagine a boundary drawn around it. Everything outside the boundary may push or pull on it.
+2. **Draw a dot** for the object, by itself. Leave out the floor, the rope and the hand.
+3. **Go around the boundary.** For each thing that touches the object, draw the contact force it exerts. Then add the weight.
+4. **Name every arrow** and give its size if you know it. Start all the arrows at the dot, and make longer arrows stand for larger forces.
+5. **Draw the acceleration beside the diagram,** not on it, if you know its direction. It is not a force.
+
+![A suitcase pulled by a strap, and its free-body diagram](../assets/figures/unit-05/scene-to-fbd.svg){fig-alt="A suitcase pulled by a strap at 35°, beside a dot with four arrows to scale: weight 176 N down, normal force 142 N up, tension 60.0 N at 35° above horizontal, resistance 12.0 N to the left."}
+
+In the figure, the strap and the floor touch the suitcase. The strap gives one force, the tension. The floor gives two, because a surface can push straight out from itself (the normal force) and along itself (here the rolling resistance). Gravity makes four. There is no arrow labeled "motion" or "momentum", because neither is a push from another object.
+
+### From the diagram to equations
+
+Once the diagram is complete, the rest is bookkeeping.
+
+1. Choose axes. If you know the direction of the acceleration, put one axis along it.
+2. Split any slanted force into components.
+3. Write $\sum F_x = ma_x$ and $\sum F_y = ma_y$, with signs taken from your axes.
+4. Put in any acceleration you know to be zero. An object that stays on a level floor has $a_y = 0$.
+5. Solve, then check the signs, the units and the size.
+
+Do not assume that the normal force equals the weight. It is whatever size is needed to keep the object from sinking into the surface. Pull up on the object and the surface needs to push less. Press down on it, tilt the surface or accelerate the floor, and the normal force changes again. You find it from the equation for that axis, and the two worked examples show how.
+
+## Worked example 1: pulling a suitcase through an airport
+
+A wheeled suitcase of mass 18.0 kg is pulled by a strap with a force of 60.0 N, 35.0° above the horizontal. Rolling resistance is 12.0 N. Find the suitcase's acceleration and the normal force from the floor. How hard should you pull once it is moving at walking speed?
+
+**Step 1: draw the diagram.** It is the one in the figure: weight, normal force, tension and resistance.
+
+**Step 2: choose axes and find components.** Let $x$ point forward and $y$ upward. The weight is $(18.0)(9.80) = 176.4$ N. The tension has components
+
+$$T_x = 60.0\cos 35.0^\circ = 49.1\ \mathrm{N}, \qquad T_y = 60.0\sin 35.0^\circ = 34.4\ \mathrm{N}.$$
+
+**Step 3: apply the second law along x.**
+
+$$49.1 - 12.0 = (18.0)\,a_x, \qquad a_x = \frac{37.1\ \mathrm{N}}{18.0\ \mathrm{kg}} = 2.06\ \mathrm{m/s^2}.$$
+
+**Step 4: apply it along y.** The suitcase stays on the floor, so $a_y = 0$:
+
+$$N + 34.4 - 176.4 = 0, \qquad N = 142\ \mathrm{N}.$$
+
+**Step 5: keep a steady walking speed.** At 2.06 m/s² the suitcase reaches 1.4 m/s after only 0.68 s. To hold that speed the acceleration must be zero, so the forward part of the pull has to match the resistance: $T\cos 35.0^\circ = 12.0$ N, which gives $T = 14.6$ N.
+
+**Checking the result.** One newton divided by one kilogram is one m/s², so the units work. The normal force is less than the weight, as it should be, because the strap carries part of the load. Step 5 is the first law at work. You pull hard for less than a second to change the velocity, and then only enough to cancel the resistance. If there were no resistance, you would not need to pull forward at all.
+
+## Worked example 2: what a scale reads in an elevator
+
+A person of mass 65.0 kg stands on a scale in an elevator. What does the scale read when the elevator accelerates upward at 1.50 m/s², when it moves at a steady velocity, and when it accelerates downward at 1.50 m/s²?
+
+![The forces on a person in an elevator for three accelerations](../assets/figures/unit-05/elevator-scale.svg){fig-alt="Three elevators with a 65.0 kg person. The weight is 637 N in each. Accelerating up, the scale reads 735 N; at steady velocity 637 N; accelerating down 540 N. Arrow a shows each acceleration."}
+
+**Step 1: decide what a scale measures.** A scale reports how hard the person presses on it. By the third law that equals how hard the scale presses on the person, the normal force $N$.
+
+**Step 2: draw the diagram.** Only two forces act on the person: the weight, 637 N down, and the normal force, up.
+
+**Step 3: write the second law with up positive.**
+
+$$N - mg = ma, \qquad\text{so}\qquad N = m(g + a).$$
+
+**Step 4: put in each acceleration.**
+
+| Elevator | $a$ (m/s²) | $N = m(g+a)$ |
+|---|---|---|
+| accelerating upward | +1.50 | $(65.0)(11.30) = 735$ N |
+| steady velocity, up or down | 0 | $(65.0)(9.80) = 637$ N |
+| accelerating downward | −1.50 | $(65.0)(8.30) = 540$ N |
+
+**Checking the result.** The weight never changed. What changed was the push needed from the floor. To accelerate upward, the person needs an upward net force, so the floor must push with more than the weight.
+
+Now test your understanding with a trap. The elevator is moving *up* and is slowing down to stop at a floor. What does the scale read? The velocity is upward but the acceleration is downward, so the reading is below 637 N. Velocity has no place in the equation. Only the acceleration does. And if the cable broke and the elevator fell freely, $a = -9.80$ m/s² and $N = 0$: the scale would read nothing, although gravity would be pulling exactly as hard as before.
+
+### The same reasoning in a new setting: a leg held in a sling
+
+A patient's lower leg, with a mass of 4.50 kg, rests in a sling. Two cords rise from the sling, one on each side, each making 55° with the horizontal. How large is the tension in each cord?
+
+The object is the leg with its sling. Two cords touch it, and gravity pulls on it with $(4.50)(9.80) = 44.1$ N. It is at rest, so it is in equilibrium. Across, the two tensions balance because the arrangement is symmetrical. Up and down,
+
+$$2T\sin 55^\circ - 44.1 = 0, \qquad T = \frac{44.1}{2\sin 55^\circ} = 26.9\ \mathrm{N}.$$
+
+Now lower the two hooks so that the cords rise at only 20°. The same equation gives $T = 64.5$ N. Each cord now pulls harder than the whole weight of the leg. At 10° the tension would be 127 N. The leg has not become heavier. The cords have become worse at pointing up, so each must pull harder to supply the same upward total, and most of that pull is spent tugging against the other cord. A cord that is perfectly level has no upward part at all, so no tension, however large, could hold the leg with level cords. That is why every loaded clothesline sags.
+
+## A misreading to avoid
+
+Ask someone to draw the forces on a puck gliding across ice, and many will add a forward arrow labeled "the force of its motion". It seems to explain why the puck keeps going. Try the test: the force of *what* on the puck? The stick touched the puck a moment ago, but it is not touching it now. No object supplies that forward arrow, so it does not exist.
+
+The puck keeps going because nothing stops it. A force is needed to change a velocity, not to keep it. The feeling that motion needs a push comes from a world full of friction, where things we stop pushing do stop. But what stops them is another force, not the absence of one.
+
+The same imaginary arrow appears on balls in flight ("the force of the throw") and on cars going around bends ("the force pulling it outward"). In each case, name the object doing the pushing. If you cannot, erase the arrow. The throw is in the past. What it left behind is a velocity, and a velocity belongs beside the diagram, not on it.
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. Draw the diagram first, every time.
+
+1. A car of mass 1200 kg speeds up at 2.50 m/s² along a level road while air and rolling resistance push back with 400 N. How large is the forward force from the road on the tires? It should be a little more than 3000 N.
+2. Two boxes sit side by side, touching, on a smooth floor. Their masses are 10.0 kg and 5.0 kg. You push on the 10.0 kg box with 60.0 N, and the boxes slide together with no friction. Find their acceleration and the force that the larger box exerts on the smaller one. It should be well below 60 N. Would it be the same if you pushed on the smaller box instead?
+3. Name the third-law partner of each force: Earth's pull on you; a swimmer's backward push on the water; the push of a tire backward on the road. For each pair, say which of the two forces explains the motion you would see.
+4. A skydiver of mass 70.0 kg falls while the air pushes up with 450 N. Find the acceleration, with its direction. Then find the air's push when the skydiver falls at a steady terminal velocity. The second value needs no new calculation. Why not?
+5. A 3.00 kg lamp hangs from a cord in an elevator that is moving down and slowing at 2.00 m/s². Is the tension larger or smaller than the lamp's weight? Decide first, then calculate. It should differ from the weight by 6.0 N.
+
+## Where to read more
+
+These notes are the reading for this unit. The best practice is to collect free-body diagrams. Pick five ordinary scenes, such as a hanging lamp, a book being pushed or a person leaning on a wall, and draw one for each without calculating anything. Check every arrow with the sentence "the force of this on that". For components, return to [Unit 1](unit-01.qmd). For the free-fall argument this unit completes, see [Unit 3](unit-03.qmd).
+
+## Where this goes next
+
+The floor in this unit was smooth, or its friction was simply given to you. [Unit 6](unit-06.qmd) looks at friction itself, which turns out to have two kinds with different rules. It also tilts the floor, which makes tilted axes worth choosing, and ties two objects together, so that you need a diagram for each. Nothing in the method changes. There will just be more arrows, and it will matter more that each one is on the right object.

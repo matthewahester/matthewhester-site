@@ -1,0 +1,105 @@
+# Lab 3: Spring Stretch and Energy Conservation
+
+::: {.callout-note}
+This practice lab belongs to a synthetic demonstration course. An AI model wrote it. Its datasets were generated to behave like real measurements; no real spring or cart was measured. The lab is ungraded practice: nothing from it is handed in.
+:::
+
+## What this lab is for
+
+First you will find how stiff a spring is. Then the same spring is fastened to a cart on a level track, the cart is pulled aside and released, and a sensor records its position and velocity as it moves back and forth. With the spring constant in hand you can calculate the energy in the spring and the energy of the cart at every moment, watch them trade places, and find out how much energy the total loses on each trip.
+
+The lab goes with [Unit 9](../notes/unit-09.qmd). It practices these skills:
+
+- finding a spring constant from the slope of a force-stretch plot;
+- calculating kinetic and spring potential energy from position and velocity readings;
+- testing conservation of energy with data that contain a little friction;
+- using an energy loss to estimate the force that caused it.
+
+Plan on about an hour, alone or with a partner.
+
+## Before you start: setup and tools
+
+You need a spreadsheet program that can open a CSV file, draw scatter plots, add a straight trend line, and fill a formula down a column.
+
+You will use two formulas from Unit 9. The spring's energy is $U = \tfrac12 kx^2$, with $x$ measured from the place where the spring is relaxed. The cart's energy is $K = \tfrac12 mv^2$. Since both quantities are squared, the signs of $x$ and $v$ do not matter for the energies. They matter for the motion: positive $x$ means the spring is stretched, and positive $v$ means the cart is moving away from the wall.
+
+![One swing of the cart on its spring, at three moments](../assets/figures/unit-09/lab-spring-cart.svg){fig-alt="A cart on a spring at three moments. At the largest stretch it is at rest and all the energy is in the spring. At the center it moves fastest and all is kinetic. At the largest compression it is at rest again."}
+
+Keep SI units throughout. Stretches are in meters, not centimeters. A forgotten factor of 100 in $x$ becomes a factor of 10,000 in the energy.
+
+## Files you need for this lab
+
+- [spring_force_stretch.csv](../downloads/unit-09/spring_force_stretch.csv) holds ten measurements on one spring. The columns are the force in newtons, from 0.5 N to 5.0 N, and the stretch it caused in meters.
+- [spring_cart_oscillation.csv](../downloads/unit-09/spring_cart_oscillation.csv) holds 81 readings of a 0.500 kg cart attached to that spring. The columns are the time in seconds, the position in meters and the velocity in meters per second, every 0.05 s from 0 to 4.00 s. The cart is released from rest at 0.120 m.
+
+## Watch it once: a worked demonstration
+
+The demonstration uses a different spring and a 0.400 kg cart. None of these values are in your files.
+
+**Find the spring constant.** Forces of 0.60 N, 1.20 N and 1.80 N stretch the spring by 0.040 m, 0.080 m and 0.120 m. With force on the vertical axis and stretch on the horizontal one, the readings lie on a line with a slope of $1.80/0.120 = 15.0$ N/m. The slope has the units of newtons per meter because it is a force divided by a length, and that is how you can tell that the axes are the right way around.
+
+**Turn one row into energies.** At 0.2 s the cart was at $x = +0.033$ m, moving at $v = -0.574$ m/s.
+
+$$U = \tfrac12(15.0)(0.033)^2 = 0.0082\ \mathrm{J}, \qquad K = \tfrac12(0.400)(0.574)^2 = 0.0659\ \mathrm{J}.$$
+
+The total is 0.0741 J. The numbers are small, so it is convenient to write them in millijoules: 8.2 mJ, 65.9 mJ and 74.1 mJ.
+
+**Do the same for every row.** Here are five of the eleven.
+
+| Time (s) | Position (m) | Velocity (m/s) | Spring (mJ) | Kinetic (mJ) | Total (mJ) |
+|---|---|---|---|---|---|
+| 0.0 | +0.100 | 0.000 | 75.0 | 0.0 | 75.0 |
+| 0.2 | +0.033 | −0.574 | 8.2 | 65.9 | 74.1 |
+| 0.5 | −0.097 | −0.046 | 70.6 | 0.4 | 71.0 |
+| 0.7 | −0.040 | +0.542 | 12.0 | 58.8 | 70.8 |
+| 1.0 | +0.094 | +0.092 | 66.3 | 1.7 | 68.0 |
+
+**Plot all three.**
+
+![Spring energy, kinetic energy and their total for the demonstration cart](../assets/figures/unit-09/lab-demo-energy.svg){fig-alt="Energy against time over about one cycle. Spring energy starts at 75 mJ and falls as kinetic energy rises; they trade places twice. Their total falls slowly from 75 to 68 mJ."}
+
+**Read the plot.** The two energies trade places twice in each cycle, because the spring is full of energy at the largest stretch *and* at the largest compression. The total is almost level. It is not quite level: it falls from 75 to 68 mJ, about 9 percent, in one trip. Friction and air have taken that share.
+
+## Your task, step by step
+
+1. Open `spring_force_stretch.csv`. Plot force on the vertical axis against stretch on the horizontal axis, and add a straight trend line.
+2. Write down the slope with its unit. This is the spring constant. Is the intercept close enough to zero to support Hooke's law?
+3. Open `spring_cart_oscillation.csv` and plot position against time. Find the period by timing several cycles together: note when the cart first passes the center going in one direction and when it passes the center in that same direction three cycles later, and divide by three.
+
+### Checkpoint 1: is the spring constant ready to use?
+
+- The spring constant should lie between 19.5 and 20.5 N/m. If you have about 0.05, you plotted stretch against force and found its reciprocal.
+- The period should be within 0.02 s of 1.0 s.
+- The peaks on the position plot should shrink slowly, from 0.120 m at the start to about 0.10 m at the end. What does that suggest, before you calculate any energy?
+
+4. Add three columns to the cart's data: kinetic energy, spring energy, and their total. Use your own value of $k$.
+5. Plot all three energies against time for the first second.
+6. Plot the total alone for the full 4.00 s, with the vertical axis starting at zero.
+7. Average the total over each full second: the rows from 0 to 0.95 s, from 1.00 to 1.95 s, and so on. Divide each average by the one before it.
+
+### Checkpoint 2: is the energy account reasonable?
+
+- The total at the very start should be 0.144 J, all of it in the spring.
+- The first two averages should be close to 0.136 J and 0.122 J, and by the last second the average should be just under 0.10 J.
+- Each average should be about nine tenths of the one before it.
+- If your total swings up and down strongly twice in each cycle, check $k$ and the factor $\tfrac12$ in both formulas. The next section explains why that is such a good clue.
+
+8. Estimate the average friction force. Use the energy lost from the first second to the next, and the distance the cart covers in one cycle, which is about four times the largest stretch. Then compare that force with the cart's weight.
+
+## What the numbers tell you
+
+Think about these questions before you read on.
+
+- At what moments is the energy all kinetic? All in the spring? How does the plot of position tell you, without any calculation?
+- The total wanders up and down by a few thousandths of a joule from row to row. It also falls by about 0.05 J over the whole run. How can you tell that the second change is real and the first is not?
+- What happens to the total if you use $k = 22$ N/m instead of your own value? Try it.
+
+Friction removes about a tenth of the energy on each trip, so the total is not conserved for the cart and the spring alone. That does not break the law. The missing energy is in slightly warmer wheels, track and air. Step 8 shows how little force that takes. Losing about 0.014 J over a path of just under half a meter means an average force of about 0.03 N, less than one percent of the cart's weight of 4.9 N. A force that small would be hard to measure directly. The energy record shows it plainly.
+
+The last question is a useful trick. With $k$ too large, the spring's energy is overestimated and the cart's is not. The total is then too high whenever the spring is stretched or compressed and about right whenever the cart passes the center, so it swings twice in each cycle. A smooth, slowly falling total tells you that your $k$, your mass and your formulas agree with one another. It is a test of your measurement that does not need anyone to tell you the true value.
+
+Notice the pattern in the losses as well. The cart does not lose the same *amount* of energy each second. It loses about the same *fraction*. What would that predict for the total after ten seconds, and will the cart ever lose the last of its energy? Unit 13 returns to motions that die away like this.
+
+## What you will have at the end
+
+You will have a force-stretch plot with its slope, a plot of position against time with a period, a plot of two energies and their total, and a short table showing the total from second to second. Write three sentences to go with them: one that gives your spring constant and says how you know the spring follows Hooke's law, one that says what happened to the total energy and where the missing part went, and one that gives the friction force you estimated. Keep the cart's data. It returns in [Unit 13](../notes/unit-13.qmd), where you will be able to predict its period from $k$ and $m$.

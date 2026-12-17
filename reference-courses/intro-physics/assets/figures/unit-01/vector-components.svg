@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372" width="680" height="372" role="img" aria-labelledby="t d">
+  <title id="t">A vector and its two components</title>
+  <desc id="d">A displacement of 5.0 kilometers at 37 degrees above the east direction drawn on a grid, with its east component of 4.0 kilometers and its north component of 3.0 kilometers forming a right triangle.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="371" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">A vector and its two components</text>
+  <line x1="70" y1="62" x2="70" y2="312" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="130" y1="62" x2="130" y2="312" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="190" y1="62" x2="190" y2="312" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="250" y1="62" x2="250" y2="312" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="310" y1="62" x2="310" y2="312" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="370" y1="62" x2="370" y2="312" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="70" y1="312" x2="370" y2="312" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="70" y1="252" x2="370" y2="252" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="70" y1="192" x2="370" y2="192" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="70" y1="132" x2="370" y2="132" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="70" y1="72" x2="370" y2="72" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="70" y1="312" x2="370" y2="312" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="70" y1="62" x2="70" y2="312" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="70" y="329" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0</text>
+  <text x="130" y="329" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1</text>
+  <text x="190" y="329" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">2</text>
+  <text x="250" y="329" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">3</text>
+  <text x="310" y="329" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">4</text>
+  <text x="370" y="329" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">5</text>
+  <text x="62" y="316" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="62" y="256" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">1</text>
+  <text x="62" y="196" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">2</text>
+  <text x="62" y="136" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">3</text>
+  <text x="62" y="76" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">4</text>
+  <text x="220" y="350" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">east (km)</text>
+  <text x="34" y="187" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 34 187)">north (km)</text>
+  <line x1="70" y1="312" x2="299.6" y2="312" stroke="#1f6fc4" stroke-width="3.2"/>
+  <polygon points="310,312 298.03,317.08 298.03,306.92" fill="#1f6fc4"/>
+  <line x1="310" y1="312" x2="310" y2="142.4" stroke="#00876c" stroke-width="3.2"/>
+  <polygon points="310,132 315.08,143.97 304.92,143.97" fill="#00876c"/>
+  <line x1="70" y1="312" x2="301.04" y2="138.72" stroke="#1c1b19" stroke-width="3.2"/>
+  <polygon points="310,132 302.97,144.11 296.41,135.36" fill="#1c1b19"/>
+  <polyline points="122,312 121.94,309.43 121.75,306.86 121.43,304.31 120.98,301.77 120.42,299.26 119.72,296.78 118.91,294.34 117.98,291.94 116.92,289.59 115.76,287.3 114.48,285.06 113.09,282.9 111.6,280.8" fill="none" stroke="#55524c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="130" y="299" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke">θ</text>
+  <text x="175" y="208.8" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke"><tspan font-style="italic">A</tspan>, 5.0 km</text>
+  <text x="202" y="302" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke"><tspan font-style="italic">A</tspan><tspan dy="4.2" font-size="11.4">x</tspan></text>
+  <text x="320" y="222" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke"><tspan font-style="italic">A</tspan><tspan dy="4.2" font-size="11.4">y</tspan></text>
+  <text x="412" y="92" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">Split the vector</text>
+  <text x="412" y="116" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19"><tspan font-style="italic">A</tspan><tspan dy="3.64" font-size="9.88">x</tspan><tspan dy="-3.64"> = </tspan><tspan font-style="italic">A</tspan> cos θ = (5.0 km)(cos 37°)</text>
+  <text x="432" y="136" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">= 4.0 km east</text>
+  <text x="412" y="162" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19"><tspan font-style="italic">A</tspan><tspan dy="3.64" font-size="9.88">y</tspan><tspan dy="-3.64"> = </tspan><tspan font-style="italic">A</tspan> sin θ = (5.0 km)(sin 37°)</text>
+  <text x="432" y="182" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">= 3.0 km north</text>
+  <text x="412" y="222" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">Rebuild it</text>
+  <text x="412" y="246" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19"><tspan font-style="italic">A</tspan><tspan dy="-4.68" font-size="9.88">2</tspan><tspan dy="4.68"> = </tspan><tspan font-style="italic">A</tspan><tspan dy="3.64" font-size="9.88">x</tspan><tspan dy="-8.32" font-size="9.88">2</tspan><tspan dy="4.68"> + </tspan><tspan font-style="italic">A</tspan><tspan dy="3.64" font-size="9.88">y</tspan><tspan dy="-8.32" font-size="9.88">2</tspan><tspan dy="4.68"> = (4.0)</tspan><tspan dy="-4.68" font-size="9.88">2</tspan><tspan dy="4.68"> + (3.0)</tspan><tspan dy="-4.68" font-size="9.88">2</tspan></text>
+  <text x="432" y="266" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">so <tspan font-style="italic">A</tspan> = 5.0 km</text>
+  <text x="412" y="292" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">tan θ = <tspan font-style="italic">A</tspan><tspan dy="3.64" font-size="9.88">y</tspan><tspan dy="-3.64"> / </tspan><tspan font-style="italic">A</tspan><tspan dy="3.64" font-size="9.88">x</tspan><tspan dy="-3.64"> = 3.0 / 4.0</tspan></text>
+  <text x="432" y="312" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">so θ = 37°</text>
+</svg>

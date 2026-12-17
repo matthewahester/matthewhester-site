@@ -1,0 +1,93 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+  - index.qmd
+  - syllabus.qmd
+  - schedule.qmd
+  - resources/*.qmd
+  - notes/*.qmd
+  - '!_state/'
+  resources:
+  - assets/
+lang: en
+website:
+  title: General Chemistry I
+  site-url: https://matthewhester.com/general-chemistry/
+  navbar:
+    left:
+    - href: index.qmd
+      text: Home
+    - href: syllabus.qmd
+      text: Syllabus
+    - href: schedule.qmd
+      text: Schedule
+    background: dark
+    pinned: true
+  sidebar:
+    style: floating
+    contents:
+    - section: Notes
+      href: notes/index.qmd
+      contents:
+      - href: notes/index.qmd
+        text: Overview
+      - href: notes/unit-01.qmd
+        text: 1 — Matter, Measurement and Dimensional Analysis
+      - href: notes/unit-02.qmd
+        text: 2 — Atoms, Ions, Nomenclature and Molar Mass
+      - href: notes/unit-03.qmd
+        text: 3 — Stoichiometry, Limiting Reactants and Yield
+      - href: notes/unit-04.qmd
+        text: 4 — Aqueous Solutions and Reaction Classes
+      - href: notes/unit-05.qmd
+        text: 5 — Gas Laws and Gas Stoichiometry
+      - href: notes/unit-06.qmd
+        text: 6 — Gas Mixtures, Kinetic Molecular Theory and Real Gases
+      - href: notes/unit-07.qmd
+        text: 7 — Energy, Heat and Coffee-Cup Calorimetry
+      - href: notes/unit-08.qmd
+        text: 8 — Reaction Enthalpy and Hess's Law
+      - href: notes/unit-09.qmd
+        text: 9 — Quantum Model and Electronic Structure
+      - href: notes/unit-10.qmd
+        text: 10 — Periodic Trends and Chemical Bonding
+      - href: notes/unit-11.qmd
+        text: 11 — Molecular Geometry and Intermolecular Forces
+      - href: notes/unit-12.qmd
+        text: 12 — Chemical Kinetics and Catalysis
+      - href: notes/unit-13.qmd
+        text: 13 — Dynamic Chemical Equilibrium and ICE Tables
+      - href: notes/unit-14.qmd
+        text: 14 — Le Chatelier Perturbations and Acid-Base Equilibria
+      - href: notes/unit-15.qmd
+        text: 15 — Review and Cross-Unit Quantitative Synthesis
+    - section: Resources
+      href: resources/index.qmd
+      contents:
+      - href: resources/index.qmd
+        text: Overview
+    collapse-level: 2
+  page-footer:
+    left: © 2027 General Chemistry I
+    center: '[Course Library · matthewhester.com](https://matthewhester.com/courses.html)'
+    right: Draft course site · Built with [Quarto](https://quarto.org)
+format:
+  html:
+    toc: true
+    toc-location: right
+    toc-expand: 2
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    html-math-method: mathml
+    css: styles/course_family_sections.css
+    theme: cosmo
+    fontsize: 1.05em
+    mainfont: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif
+    monofont: JetBrains Mono, Consolas, Menlo, monospace
+execute:
+  enabled: false
+  freeze: false
+  warning: false
+  message: false

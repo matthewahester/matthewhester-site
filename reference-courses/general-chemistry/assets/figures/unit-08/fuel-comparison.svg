@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 404" width="680" height="404" role="img" aria-labelledby="t d">
+<title id="t">Which fuel is best depends on what you divide by</title>
+<desc id="d">Two bar charts. Per gram: hydrogen 141.8 kJ, methane 55.5, propane 50.3, carbon 32.8, ethanol 29.7, glucose 15.6. Per mole of CO2: methane 891 kJ, propane 740, ethanol 683, glucose 467, carbon 394; hydrogen makes none.</desc>
+<rect x="0.5" y="0.5" width="679" height="403" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Which fuel is best depends on what you divide by</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Heat released on complete combustion, with liquid water as a product</text>
+<line x1="122.0" y1="108.0" x2="122.0" y2="336.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="122.0" y1="336.0" x2="122.0" y2="341.0" stroke="#6b6862" stroke-width="1"/>
+<text x="122.0" y="355.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">0</text>
+<line x1="201.4" y1="108.0" x2="201.4" y2="336.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="201.4" y1="336.0" x2="201.4" y2="341.0" stroke="#6b6862" stroke-width="1"/>
+<text x="201.4" y="355.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">50</text>
+<line x1="280.8" y1="108.0" x2="280.8" y2="336.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="280.8" y1="336.0" x2="280.8" y2="341.0" stroke="#6b6862" stroke-width="1"/>
+<text x="280.8" y="355.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">100</text>
+<line x1="360.1" y1="108.0" x2="360.1" y2="336.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="360.1" y1="336.0" x2="360.1" y2="341.0" stroke="#6b6862" stroke-width="1"/>
+<text x="360.1" y="355.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">150</text>
+<line x1="420.0" y1="108.0" x2="420.0" y2="336.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="420.0" y1="336.0" x2="420.0" y2="341.0" stroke="#6b6862" stroke-width="1"/>
+<text x="420.0" y="355.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">0</text>
+<line x1="475.7" y1="108.0" x2="475.7" y2="336.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="475.7" y1="336.0" x2="475.7" y2="341.0" stroke="#6b6862" stroke-width="1"/>
+<text x="475.7" y="355.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">250</text>
+<line x1="531.4" y1="108.0" x2="531.4" y2="336.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="531.4" y1="336.0" x2="531.4" y2="341.0" stroke="#6b6862" stroke-width="1"/>
+<text x="531.4" y="355.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">500</text>
+<line x1="587.1" y1="108.0" x2="587.1" y2="336.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="587.1" y1="336.0" x2="587.1" y2="341.0" stroke="#6b6862" stroke-width="1"/>
+<text x="587.1" y="355.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">750</text>
+<line x1="642.9" y1="108.0" x2="642.9" y2="336.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="642.9" y1="336.0" x2="642.9" y2="341.0" stroke="#6b6862" stroke-width="1"/>
+<text x="642.9" y="355.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">1000</text>
+<text x="249.0" y="92.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">kJ per gram of fuel</text>
+<text x="537.0" y="92.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">kJ per mole of CO<tspan dy="3.19" font-size="11.3">2</tspan></text>
+<text x="112.0" y="132.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="end">hydrogen</text>
+<rect x="122.0" y="115.0" width="225.1" height="24.0" rx="0" fill="#cf8560" stroke="#9a4524" stroke-width="1.1"/>
+<text x="353.1" y="132.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">141.8</text>
+<text x="428.0" y="132.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#2a5d7b">no CO<tspan dy="2.97" font-size="11">2</tspan><tspan dy="-2.97"> formed</tspan></text>
+<text x="112.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="end">methane</text>
+<rect x="122.0" y="153.0" width="88.1" height="24.0" rx="0" fill="#cf8560" stroke="#9a4524" stroke-width="1.1"/>
+<text x="216.1" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">55.5</text>
+<rect x="420.0" y="153.0" width="198.5" height="24.0" rx="0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1.1"/>
+<text x="624.5" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">891</text>
+<text x="112.0" y="208.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="end">propane</text>
+<rect x="122.0" y="191.0" width="79.9" height="24.0" rx="0" fill="#cf8560" stroke="#9a4524" stroke-width="1.1"/>
+<text x="207.9" y="208.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">50.3</text>
+<rect x="420.0" y="191.0" width="164.9" height="24.0" rx="0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1.1"/>
+<text x="590.9" y="208.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">740</text>
+<text x="112.0" y="246.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="end">carbon (coal)</text>
+<rect x="122.0" y="229.0" width="52.1" height="24.0" rx="0" fill="#cf8560" stroke="#9a4524" stroke-width="1.1"/>
+<text x="180.1" y="246.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">32.8</text>
+<rect x="420.0" y="229.0" width="87.7" height="24.0" rx="0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1.1"/>
+<text x="513.7" y="246.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">394</text>
+<text x="112.0" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="end">ethanol</text>
+<rect x="122.0" y="267.0" width="47.1" height="24.0" rx="0" fill="#cf8560" stroke="#9a4524" stroke-width="1.1"/>
+<text x="175.1" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">29.7</text>
+<rect x="420.0" y="267.0" width="152.3" height="24.0" rx="0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1.1"/>
+<text x="578.3" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">683</text>
+<text x="112.0" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="end">glucose</text>
+<rect x="122.0" y="305.0" width="24.8" height="24.0" rx="0" fill="#cf8560" stroke="#9a4524" stroke-width="1.1"/>
+<text x="152.8" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">15.6</text>
+<rect x="420.0" y="305.0" width="104.1" height="24.0" rx="0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1.1"/>
+<text x="530.1" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">467</text>
+<line x1="122.0" y1="108.0" x2="122.0" y2="336.0" stroke="#6b6862" stroke-width="1.3"/>
+<line x1="420.0" y1="108.0" x2="420.0" y2="336.0" stroke="#6b6862" stroke-width="1.3"/>
+<text x="22.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Carbon stands in for coal. Values are calculated from standard enthalpies of formation.</text>
+</svg>

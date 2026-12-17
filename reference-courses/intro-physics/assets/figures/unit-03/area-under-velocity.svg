@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" role="img" aria-labelledby="t d">
+  <title id="t">Displacement is the area under a velocity-time graph</title>
+  <desc id="d">Velocity rises in a straight line from 4.0 to 10.0 meters per second in 3.0 seconds. The area under it is split into a rectangle of 12.0 meters and a triangle of 9.0 meters, a displacement of 21.0 meters.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="399" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Displacement is the area under a velocity-time graph</text>
+  <line x1="72" y1="56" x2="72" y2="344" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="172" y1="56" x2="172" y2="344" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="272" y1="56" x2="272" y2="344" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="372" y1="56" x2="372" y2="344" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="344" x2="432" y2="344" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="296" x2="432" y2="296" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="248" x2="432" y2="248" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="200" x2="432" y2="200" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="152" x2="432" y2="152" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="104" x2="432" y2="104" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="56" x2="432" y2="56" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="344" x2="432" y2="344" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="72" y1="56" x2="72" y2="344" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="72" y="361" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0</text>
+  <text x="172" y="361" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1</text>
+  <text x="272" y="361" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">2</text>
+  <text x="372" y="361" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">3</text>
+  <text x="64" y="348" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="64" y="300" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">2</text>
+  <text x="64" y="252" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">4</text>
+  <text x="64" y="204" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">6</text>
+  <text x="64" y="156" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">8</text>
+  <text x="64" y="108" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">10</text>
+  <text x="64" y="60" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">12</text>
+  <text x="252" y="382" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">time (s)</text>
+  <text x="32" y="200" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 32 200)">velocity (m/s)</text>
+  <polygon points="72,344 72,248 372,248 372,344" fill="#dce9f8"/>
+  <polygon points="72,248 372,104 372,248" fill="#f7e2d6"/>
+  <polyline points="72,248 372,104" fill="none" stroke="#1f6fc4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="72" y1="248" x2="372" y2="248" stroke="#8a8780" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="372" y1="344" x2="372" y2="104" stroke="#8a8780" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <circle cx="72" cy="248" r="6.1" fill="#fdfcfa" class="ok"/>
+  <circle cx="72" cy="248" r="4.5" fill="#1c1b19"/>
+  <circle cx="372" cy="104" r="6.1" fill="#fdfcfa" class="ok"/>
+  <circle cx="372" cy="104" r="4.5" fill="#1c1b19"/>
+  <text x="247" y="310.4" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#1c1b19"><tspan font-style="italic">v</tspan><tspan dy="3.92" font-size="10.64">0</tspan><tspan font-style="italic" dy="-3.92">t</tspan>: 12.0 m</text>
+  <text x="282" y="231.2" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#1c1b19">½<tspan font-style="italic">at</tspan><tspan dy="-5.04" font-size="10.64">2</tspan><tspan dy="5.04">: 9.0 m</tspan></text>
+  <text x="84" y="268" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19"><tspan font-style="italic">v</tspan><tspan dy="3.64" font-size="9.88">0</tspan><tspan dy="-3.64"> = 4.0 m/s</tspan></text>
+  <text x="358" y="96" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke"><tspan font-style="italic">v</tspan> = 10.0 m/s</text>
+  <text x="458" y="92" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">Reading the picture</text>
+  <text x="458" y="118" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">The slope is the acceleration:</text>
+  <text x="458" y="138" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">6.0 m/s over 3.0 s, or 2.0 m/s<tspan dy="-4.68" font-size="9.88">2</tspan><tspan dy="4.68">.</tspan></text>
+  <text x="458" y="176" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">The rectangle is the distance</text>
+  <text x="458" y="196" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">covered at the starting velocity.</text>
+  <text x="458" y="234" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">The triangle is the extra distance</text>
+  <text x="458" y="254" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">gained by speeding up.</text>
+  <text x="458" y="292" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">Together: <tspan font-style="italic">x</tspan> − <tspan font-style="italic">x</tspan><tspan dy="3.64" font-size="9.88">0</tspan><tspan dy="-3.64"> = </tspan><tspan font-style="italic">v</tspan><tspan dy="3.64" font-size="9.88">0</tspan><tspan font-style="italic" dy="-3.64">t</tspan> + ½<tspan font-style="italic">at</tspan><tspan dy="-4.68" font-size="9.88">2</tspan></text>
+  <text x="458" y="312" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">so the displacement is 21.0 m.</text>
+</svg>

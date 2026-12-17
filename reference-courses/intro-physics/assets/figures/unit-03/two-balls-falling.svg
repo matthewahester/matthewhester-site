@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" width="680" height="520" role="img" aria-labelledby="t d">
+  <title id="t">Two masses, one fall</title>
+  <desc id="d">Two balls of 0.50 and 5.0 kilograms released together, drawn every 0.20 seconds. Both have fallen 0.20, 0.78, 1.76 and 3.14 meters at the same times, with speeds of 1.96, 3.92, 5.88 and 7.84 meters per second. Weight divided by mass is 9.80 for both.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="519" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Two masses, one fall</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">Positions every 0.20 s after release, with air resistance ignored</text>
+  <line x1="150" y1="104" x2="150" y2="493.4" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="150" y1="104" x2="344" y2="104" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="146" y1="104" x2="154" y2="104" stroke="#55524c" stroke-width="1.4"/>
+  <text x="140" y="108" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#1c1b19">0 m</text>
+  <circle cx="214" cy="104" r="5.5" fill="#1f6fc4"/>
+  <circle cx="300" cy="104" r="10.5" fill="#00876c"/>
+  <text x="356" y="108" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1c1b19">0 s</text>
+  <text x="406" y="108" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1c1b19">at rest</text>
+  <line x1="150" y1="127.13" x2="344" y2="127.13" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="146" y1="127.13" x2="154" y2="127.13" stroke="#55524c" stroke-width="1.4"/>
+  <text x="140" y="131.13" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#1c1b19">0.20 m</text>
+  <circle cx="214" cy="127.13" r="5.5" fill="#1f6fc4"/>
+  <circle cx="300" cy="127.13" r="10.5" fill="#00876c"/>
+  <text x="356" y="131.13" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1c1b19">0.20 s</text>
+  <text x="406" y="131.13" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1c1b19">1.96 m/s</text>
+  <line x1="150" y1="196.51" x2="344" y2="196.51" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="146" y1="196.51" x2="154" y2="196.51" stroke="#55524c" stroke-width="1.4"/>
+  <text x="140" y="200.51" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#1c1b19">0.78 m</text>
+  <circle cx="214" cy="196.51" r="5.5" fill="#1f6fc4"/>
+  <circle cx="300" cy="196.51" r="10.5" fill="#00876c"/>
+  <text x="356" y="200.51" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1c1b19">0.40 s</text>
+  <text x="406" y="200.51" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1c1b19">3.92 m/s</text>
+  <line x1="150" y1="312.15" x2="344" y2="312.15" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="146" y1="312.15" x2="154" y2="312.15" stroke="#55524c" stroke-width="1.4"/>
+  <text x="140" y="316.15" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#1c1b19">1.76 m</text>
+  <circle cx="214" cy="312.15" r="5.5" fill="#1f6fc4"/>
+  <circle cx="300" cy="312.15" r="10.5" fill="#00876c"/>
+  <text x="356" y="316.15" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1c1b19">0.60 s</text>
+  <text x="406" y="316.15" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1c1b19">5.88 m/s</text>
+  <line x1="150" y1="474.05" x2="344" y2="474.05" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="146" y1="474.05" x2="154" y2="474.05" stroke="#55524c" stroke-width="1.4"/>
+  <text x="140" y="478.05" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#1c1b19">3.14 m</text>
+  <circle cx="214" cy="474.05" r="5.5" fill="#1f6fc4"/>
+  <circle cx="300" cy="474.05" r="10.5" fill="#00876c"/>
+  <text x="356" y="478.05" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1c1b19">0.80 s</text>
+  <text x="406" y="478.05" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1c1b19">7.84 m/s</text>
+  <text x="140" y="82" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">distance fallen</text>
+  <text x="356" y="82" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">time</text>
+  <text x="406" y="82" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">speed</text>
+  <text x="214" y="505.3" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">0.50 kg</text>
+  <text x="300" y="505.3" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">5.0 kg</text>
+  <text x="496" y="150" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">Why they tie</text>
+  <text x="496" y="176" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">The heavy ball is pulled</text>
+  <text x="496" y="195" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">ten times as hard, but it</text>
+  <text x="496" y="214" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">is also ten times as hard</text>
+  <text x="496" y="233" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">to speed up.</text>
+  <text x="496" y="272" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">4.9 N on 0.50 kg gives</text>
+  <text x="496" y="291" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">9.8 N for each kilogram.</text>
+  <text x="496" y="326" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">49 N on 5.0 kg gives</text>
+  <text x="496" y="345" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">9.8 N for each kilogram.</text>
+</svg>

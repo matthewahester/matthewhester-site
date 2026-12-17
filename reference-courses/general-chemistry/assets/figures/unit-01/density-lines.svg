@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 424" width="680" height="424" role="img" aria-labelledby="t d">
+<title id="t">Density is the slope of mass against volume</title>
+<desc id="d">Mass against volume, 0 to 50 mL: ethanol, water and glycerol points lie on straight lines from zero with slopes 0.789, 0.998 and 1.261 g/mL. An unlabeled sample at 25.0 mL and 31.5 g lies on the glycerol line.</desc>
+<rect x="0.5" y="0.5" width="679" height="423" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Density is the slope of mass against volume</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Invented readings at 20 °C for three liquids, and one unlabeled sample</text>
+<line x1="78.0" y1="74.0" x2="78.0" y2="356.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="78.0" y1="356.0" x2="78.0" y2="361.0" stroke="#6b6862" stroke-width="1"/>
+<text x="78.0" y="375.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">0</text>
+<line x1="162.2" y1="74.0" x2="162.2" y2="356.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="162.2" y1="356.0" x2="162.2" y2="361.0" stroke="#6b6862" stroke-width="1"/>
+<text x="162.2" y="375.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">10</text>
+<line x1="246.5" y1="74.0" x2="246.5" y2="356.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="246.5" y1="356.0" x2="246.5" y2="361.0" stroke="#6b6862" stroke-width="1"/>
+<text x="246.5" y="375.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">20</text>
+<line x1="330.7" y1="74.0" x2="330.7" y2="356.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="330.7" y1="356.0" x2="330.7" y2="361.0" stroke="#6b6862" stroke-width="1"/>
+<text x="330.7" y="375.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">30</text>
+<line x1="414.9" y1="74.0" x2="414.9" y2="356.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="414.9" y1="356.0" x2="414.9" y2="361.0" stroke="#6b6862" stroke-width="1"/>
+<text x="414.9" y="375.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">40</text>
+<line x1="499.2" y1="74.0" x2="499.2" y2="356.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="499.2" y1="356.0" x2="499.2" y2="361.0" stroke="#6b6862" stroke-width="1"/>
+<text x="499.2" y="375.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">50</text>
+<line x1="78.0" y1="356.0" x2="516.0" y2="356.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="73.0" y1="356.0" x2="78.0" y2="356.0" stroke="#6b6862" stroke-width="1"/>
+<text x="69.0" y="360.6" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0</text>
+<line x1="78.0" y1="313.3" x2="516.0" y2="313.3" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="73.0" y1="313.3" x2="78.0" y2="313.3" stroke="#6b6862" stroke-width="1"/>
+<text x="69.0" y="317.9" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">10</text>
+<line x1="78.0" y1="270.5" x2="516.0" y2="270.5" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="73.0" y1="270.5" x2="78.0" y2="270.5" stroke="#6b6862" stroke-width="1"/>
+<text x="69.0" y="275.1" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">20</text>
+<line x1="78.0" y1="227.8" x2="516.0" y2="227.8" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="73.0" y1="227.8" x2="78.0" y2="227.8" stroke="#6b6862" stroke-width="1"/>
+<text x="69.0" y="232.4" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">30</text>
+<line x1="78.0" y1="185.1" x2="516.0" y2="185.1" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="73.0" y1="185.1" x2="78.0" y2="185.1" stroke="#6b6862" stroke-width="1"/>
+<text x="69.0" y="189.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">40</text>
+<line x1="78.0" y1="142.4" x2="516.0" y2="142.4" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="73.0" y1="142.4" x2="78.0" y2="142.4" stroke="#6b6862" stroke-width="1"/>
+<text x="69.0" y="147.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">50</text>
+<line x1="78.0" y1="99.6" x2="516.0" y2="99.6" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="73.0" y1="99.6" x2="78.0" y2="99.6" stroke="#6b6862" stroke-width="1"/>
+<text x="69.0" y="104.2" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">60</text>
+<line x1="78.0" y1="356.0" x2="516.0" y2="356.0" stroke="#6b6862" stroke-width="1.3"/>
+<line x1="78.0" y1="74.0" x2="78.0" y2="356.0" stroke="#6b6862" stroke-width="1.3"/>
+<text x="297.0" y="396.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">Volume (mL)</text>
+<text x="45.5" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 45.5 215.0)">Mass (g)</text>
+<polyline points="78.0,356.0 499.2,86.6" fill="none" stroke="#9a4524" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="162.2" cy="300.8" r="4.2" fill="#9a4524"/>
+<circle cx="246.5" cy="249.5" r="4.2" fill="#9a4524"/>
+<circle cx="372.8" cy="166.1" r="4.2" fill="#9a4524"/>
+<circle cx="457.0" cy="114.4" r="4.2" fill="#9a4524"/>
+<text x="526.0" y="87.6" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#9a4524" font-weight="bold">glycerol</text>
+<text x="526.0" y="104.6" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#9a4524">slope 1.261 g/mL</text>
+<polyline points="78.0,356.0 499.2,142.8" fill="none" stroke="#2a5d7b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="162.2" cy="314.2" r="4.2" fill="#2a5d7b"/>
+<circle cx="246.5" cy="269.4" r="4.2" fill="#2a5d7b"/>
+<circle cx="372.8" cy="207.6" r="4.2" fill="#2a5d7b"/>
+<circle cx="457.0" cy="163.3" r="4.2" fill="#2a5d7b"/>
+<text x="526.0" y="143.8" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2a5d7b" font-weight="bold">water</text>
+<text x="526.0" y="160.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#2a5d7b">slope 0.998 g/mL</text>
+<polyline points="78.0,356.0 499.2,187.4" fill="none" stroke="#2f6d49" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="162.2" cy="321.4" r="4.2" fill="#2f6d49"/>
+<circle cx="246.5" cy="289.9" r="4.2" fill="#2f6d49"/>
+<circle cx="372.8" cy="237.2" r="4.2" fill="#2f6d49"/>
+<circle cx="457.0" cy="203.9" r="4.2" fill="#2f6d49"/>
+<text x="526.0" y="188.4" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2f6d49" font-weight="bold">ethanol</text>
+<text x="526.0" y="205.4" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#2f6d49">slope 0.789 g/mL</text>
+<circle cx="288.6" cy="221.4" r="7.0" fill="none" stroke="#1c1b19" stroke-width="2"/>
+<text x="192.6" y="187.4" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">unlabeled sample</text>
+<text x="192.6" y="204.4" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">31.5 g in 25.0 mL</text>
+<line x1="250.6" y1="206.4" x2="275.3" y2="214.6" stroke="#1c1b19" stroke-width="1.4"/>
+<polygon points="280.6,216.4 272.9,217.3 275.0,211.1" fill="#1c1b19"/>
+<text x="22.0" y="414.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">31.5 g ÷ 25.0 mL = 1.26 g/mL, so the sample matches glycerol.</text>
+</svg>

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 412" width="680" height="412" role="img" aria-labelledby="t d">
+<title id="t">From equal sharing to outright transfer</title>
+<desc id="d">Scale of electronegativity difference from 0 to 3.3. Cl–Cl 0, C–H 0.35, H–Cl 0.96, O–H 1.24, H–F 1.78, Na–Cl 2.23, K–F 3.16. Sketches show an even electron cloud, a lopsided cloud and two separate ions.</desc>
+<rect x="0.5" y="0.5" width="679" height="411" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">From equal sharing to outright transfer</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Bonds placed by the difference in electronegativity between their two atoms</text>
+<ellipse cx="126.0" cy="138.0" rx="66.0" ry="34.0" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.5"/>
+<text x="98.0" y="144.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" text-anchor="middle" font-weight="bold">Cl</text>
+<text x="154.0" y="144.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" text-anchor="middle" font-weight="bold">Cl</text>
+<text x="126.0" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">shared equally</text>
+<text x="126.0" y="216.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d" text-anchor="middle">nonpolar covalent</text>
+<circle cx="352.0" cy="138.0" r="40.0" fill="#eae3f1" stroke="#634683" stroke-width="1.5"/>
+<circle cx="300.0" cy="138.0" r="23.0" fill="#eae3f1" stroke="#634683" stroke-width="1.5"/>
+<circle cx="352.0" cy="138.0" r="39.0" fill="#eae3f1"/>
+<text x="298.0" y="144.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" text-anchor="middle" font-weight="bold">H</text>
+<text x="354.0" y="144.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" text-anchor="middle" font-weight="bold">Cl</text>
+<text x="298.0" y="108.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#634683" text-anchor="middle" font-weight="bold">δ+</text>
+<text x="400.0" y="112.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#634683" text-anchor="middle" font-weight="bold">δ−</text>
+<text x="336.0" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">shared unequally</text>
+<text x="336.0" y="216.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d" text-anchor="middle">polar covalent</text>
+<circle cx="514.0" cy="138.0" r="23.0" fill="#f6e4da" stroke="#9a4524" stroke-width="1.5"/>
+<circle cx="590.0" cy="138.0" r="40.0" fill="#f6e4da" stroke="#9a4524" stroke-width="1.5"/>
+<text x="514.0" y="144.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1c1b19" text-anchor="middle" font-weight="bold">Na<tspan dy="-5.40" font-size="11.7">+</tspan></text>
+<text x="590.0" y="144.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" text-anchor="middle" font-weight="bold">Cl<tspan dy="-6.12" font-size="13.3">−</tspan></text>
+<text x="556.0" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">transferred</text>
+<text x="556.0" y="216.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d" text-anchor="middle">ionic</text>
+<rect x="44.0" y="290.0" width="9.6" height="26.0" rx="0" fill="#cfe0ec"/>
+<rect x="53.0" y="290.0" width="9.6" height="26.0" rx="0" fill="#d0dfec"/>
+<rect x="62.1" y="290.0" width="9.6" height="26.0" rx="0" fill="#d1deeb"/>
+<rect x="71.1" y="290.0" width="9.6" height="26.0" rx="0" fill="#d1ddeb"/>
+<rect x="80.1" y="290.0" width="9.6" height="26.0" rx="0" fill="#d2dceb"/>
+<rect x="89.2" y="290.0" width="9.6" height="26.0" rx="0" fill="#d2dceb"/>
+<rect x="98.2" y="290.0" width="9.6" height="26.0" rx="0" fill="#d3dbeb"/>
+<rect x="107.2" y="290.0" width="9.6" height="26.0" rx="0" fill="#d4daea"/>
+<rect x="116.2" y="290.0" width="9.6" height="26.0" rx="0" fill="#d4d9ea"/>
+<rect x="125.3" y="290.0" width="9.6" height="26.0" rx="0" fill="#d5d9ea"/>
+<rect x="134.3" y="290.0" width="9.6" height="26.0" rx="0" fill="#d5d8ea"/>
+<rect x="143.3" y="290.0" width="9.6" height="26.0" rx="0" fill="#d6d7e9"/>
+<rect x="152.4" y="290.0" width="9.6" height="26.0" rx="0" fill="#d7d6e9"/>
+<rect x="161.4" y="290.0" width="9.6" height="26.0" rx="0" fill="#d7d6e9"/>
+<rect x="170.4" y="290.0" width="9.6" height="26.0" rx="0" fill="#d8d5e9"/>
+<rect x="179.5" y="290.0" width="9.6" height="26.0" rx="0" fill="#d8d4e9"/>
+<rect x="188.5" y="290.0" width="9.6" height="26.0" rx="0" fill="#d9d3e8"/>
+<rect x="197.5" y="290.0" width="9.6" height="26.0" rx="0" fill="#dad2e8"/>
+<rect x="206.5" y="290.0" width="9.6" height="26.0" rx="0" fill="#dad2e7"/>
+<rect x="215.6" y="290.0" width="9.6" height="26.0" rx="0" fill="#dbd2e6"/>
+<rect x="224.6" y="290.0" width="9.6" height="26.0" rx="0" fill="#dcd2e5"/>
+<rect x="233.6" y="290.0" width="9.6" height="26.0" rx="0" fill="#dcd2e4"/>
+<rect x="242.7" y="290.0" width="9.6" height="26.0" rx="0" fill="#ddd2e3"/>
+<rect x="251.7" y="290.0" width="9.6" height="26.0" rx="0" fill="#ded1e2"/>
+<rect x="260.7" y="290.0" width="9.6" height="26.0" rx="0" fill="#ded1e1"/>
+<rect x="269.8" y="290.0" width="9.6" height="26.0" rx="0" fill="#dfd1e0"/>
+<rect x="278.8" y="290.0" width="9.6" height="26.0" rx="0" fill="#e0d1df"/>
+<rect x="287.8" y="290.0" width="9.6" height="26.0" rx="0" fill="#e0d1dd"/>
+<rect x="296.8" y="290.0" width="9.6" height="26.0" rx="0" fill="#e1d1dc"/>
+<rect x="305.9" y="290.0" width="9.6" height="26.0" rx="0" fill="#e2d1db"/>
+<rect x="314.9" y="290.0" width="9.6" height="26.0" rx="0" fill="#e2d1da"/>
+<rect x="323.9" y="290.0" width="9.6" height="26.0" rx="0" fill="#e3d0d9"/>
+<rect x="333.0" y="290.0" width="9.6" height="26.0" rx="0" fill="#e4d0d8"/>
+<rect x="342.0" y="290.0" width="9.6" height="26.0" rx="0" fill="#e4d0d7"/>
+<rect x="351.0" y="290.0" width="9.6" height="26.0" rx="0" fill="#e5d0d6"/>
+<rect x="360.1" y="290.0" width="9.6" height="26.0" rx="0" fill="#e6d0d5"/>
+<rect x="369.1" y="290.0" width="9.6" height="26.0" rx="0" fill="#e6d0d3"/>
+<rect x="378.1" y="290.0" width="9.6" height="26.0" rx="0" fill="#e6cfd1"/>
+<rect x="387.2" y="290.0" width="9.6" height="26.0" rx="0" fill="#e6ced0"/>
+<rect x="396.2" y="290.0" width="9.6" height="26.0" rx="0" fill="#e6cdce"/>
+<rect x="405.2" y="290.0" width="9.6" height="26.0" rx="0" fill="#e6cccc"/>
+<rect x="414.2" y="290.0" width="9.6" height="26.0" rx="0" fill="#e7cbca"/>
+<rect x="423.3" y="290.0" width="9.6" height="26.0" rx="0" fill="#e7cbc9"/>
+<rect x="432.3" y="290.0" width="9.6" height="26.0" rx="0" fill="#e7cac7"/>
+<rect x="441.3" y="290.0" width="9.6" height="26.0" rx="0" fill="#e7c9c5"/>
+<rect x="450.4" y="290.0" width="9.6" height="26.0" rx="0" fill="#e7c8c4"/>
+<rect x="459.4" y="290.0" width="9.6" height="26.0" rx="0" fill="#e7c7c2"/>
+<rect x="468.4" y="290.0" width="9.6" height="26.0" rx="0" fill="#e7c6c0"/>
+<rect x="477.5" y="290.0" width="9.6" height="26.0" rx="0" fill="#e7c6be"/>
+<rect x="486.5" y="290.0" width="9.6" height="26.0" rx="0" fill="#e7c5bd"/>
+<rect x="495.5" y="290.0" width="9.6" height="26.0" rx="0" fill="#e7c4bb"/>
+<rect x="504.5" y="290.0" width="9.6" height="26.0" rx="0" fill="#e8c3b9"/>
+<rect x="513.6" y="290.0" width="9.6" height="26.0" rx="0" fill="#e8c2b7"/>
+<rect x="522.6" y="290.0" width="9.6" height="26.0" rx="0" fill="#e8c1b6"/>
+<rect x="531.6" y="290.0" width="9.6" height="26.0" rx="0" fill="#e8c1b4"/>
+<rect x="540.7" y="290.0" width="9.6" height="26.0" rx="0" fill="#e8c0b2"/>
+<rect x="549.7" y="290.0" width="9.6" height="26.0" rx="0" fill="#e8bfb0"/>
+<rect x="558.7" y="290.0" width="9.6" height="26.0" rx="0" fill="#e8beaf"/>
+<rect x="567.8" y="290.0" width="9.6" height="26.0" rx="0" fill="#e8bdad"/>
+<rect x="576.8" y="290.0" width="9.6" height="26.0" rx="0" fill="#e8bcab"/>
+<rect x="585.8" y="290.0" width="9.6" height="26.0" rx="0" fill="#e8bcaa"/>
+<rect x="594.8" y="290.0" width="9.6" height="26.0" rx="0" fill="#e9bba8"/>
+<rect x="603.9" y="290.0" width="9.6" height="26.0" rx="0" fill="#e9baa6"/>
+<rect x="612.9" y="290.0" width="9.6" height="26.0" rx="0" fill="#e9b9a4"/>
+<rect x="621.9" y="290.0" width="9.6" height="26.0" rx="0" fill="#e9b8a3"/>
+<rect x="631.0" y="290.0" width="9.6" height="26.0" rx="0" fill="#e9b7a1"/>
+<rect x="44.0" y="290.0" width="596.0" height="26.0" rx="0" fill="none" stroke="#6b6862" stroke-width="1.2"/>
+<line x1="44.0" y1="284.0" x2="44.0" y2="316.0" stroke="#1c1b19" stroke-width="1.8"/>
+<text x="44.0" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">Cl–Cl</text>
+<text x="44.0" y="280.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">0</text>
+<line x1="107.2" y1="284.0" x2="107.2" y2="316.0" stroke="#1c1b19" stroke-width="1.8"/>
+<text x="107.2" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">C–H</text>
+<text x="107.2" y="280.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">0.35</text>
+<line x1="217.4" y1="284.0" x2="217.4" y2="316.0" stroke="#1c1b19" stroke-width="1.8"/>
+<text x="217.4" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">H–Cl</text>
+<text x="217.4" y="280.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">0.96</text>
+<line x1="268.0" y1="284.0" x2="268.0" y2="316.0" stroke="#1c1b19" stroke-width="1.8"/>
+<text x="268.0" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">O–H</text>
+<text x="268.0" y="280.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">1.24</text>
+<line x1="365.5" y1="284.0" x2="365.5" y2="316.0" stroke="#1c1b19" stroke-width="1.8"/>
+<text x="365.5" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">H–F</text>
+<text x="365.5" y="280.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">1.78</text>
+<line x1="446.8" y1="284.0" x2="446.8" y2="316.0" stroke="#1c1b19" stroke-width="1.8"/>
+<text x="446.8" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">Na–Cl</text>
+<text x="446.8" y="280.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">2.23</text>
+<line x1="614.7" y1="284.0" x2="614.7" y2="316.0" stroke="#1c1b19" stroke-width="1.8"/>
+<text x="614.7" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">K–F</text>
+<text x="614.7" y="280.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">3.16</text>
+<line x1="44.0" y1="316.0" x2="44.0" y2="322.0" stroke="#6b6862" stroke-width="1.2"/>
+<text x="44.0" y="337.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">0</text>
+<line x1="224.6" y1="316.0" x2="224.6" y2="322.0" stroke="#6b6862" stroke-width="1.2"/>
+<text x="224.6" y="337.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">1</text>
+<line x1="405.2" y1="316.0" x2="405.2" y2="322.0" stroke="#6b6862" stroke-width="1.2"/>
+<text x="405.2" y="337.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">2</text>
+<line x1="585.8" y1="316.0" x2="585.8" y2="322.0" stroke="#6b6862" stroke-width="1.2"/>
+<text x="585.8" y="337.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">3</text>
+<text x="342.0" y="356.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">Difference in electronegativity</text>
+<text x="22.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">There are no sharp boundaries. Values near 0.4 and 1.8 are often used as rough guides, and H–F, at 1.78, is</text>
+<text x="22.0" y="401.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">still a molecule with a polar covalent bond.</text>
+</svg>

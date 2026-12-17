@@ -1,0 +1,106 @@
+# Lab 4: Rolling Disk and Hoop on a Ramp
+
+::: {.callout-note}
+This practice lab belongs to a synthetic demonstration course. An AI model wrote it. Its datasets were generated to behave like real motion-sensor readings; nothing was rolled down a real ramp. The lab is ungraded practice: nothing from it is handed in.
+:::
+
+## What this lab is for
+
+A solid disk, a hoop and a low-friction sliding block are released, one at a time, on the same ramp. A sensor records how fast each one is moving. They do not keep pace with one another, and the reason is not their mass and not their size. You will measure the three accelerations, explain their order, and then use the data to read off a number that describes how each rolling object's mass is arranged.
+
+The lab goes with [Unit 12](../notes/unit-12.qmd). It practices these skills:
+
+- comparing accelerations as slopes of velocity-time plots;
+- testing whether an object rolls without slipping, using $v = R\omega$;
+- finding the shape number $c$ in $I = cMR^2$ from an acceleration;
+- finding how a rolling object shares its kinetic energy between moving along and turning.
+
+Plan on about an hour, alone or with a partner.
+
+## Before you start: setup and tools
+
+You need a spreadsheet program that can open a CSV file, draw a scatter plot and add straight trend lines.
+
+![A hoop, a disk and a block on a ramp tilted at 10 degrees](../assets/figures/unit-12/lab-ramp-objects.svg){fig-alt="A ramp at 10.0° with three objects. The hoop has all its mass at the rim, 0.0500 m from the axis. The disk has its mass spread evenly out to the same radius. The block slides with almost no friction."}
+
+You will use one prediction from Unit 12. An object with rotational inertia $I = cMR^2$ that rolls without slipping down a ramp at angle $\theta$ has the acceleration
+
+$$a = \frac{g\sin\theta}{1 + c}.$$
+
+For a solid disk $c = \tfrac12$, and for a hoop $c = 1$. An object that slides without friction and does not turn behaves as if $c = 0$. Turn the formula around and you can find $c$ from a measured acceleration:
+
+$$c = \frac{g\sin\theta}{a} - 1.$$
+
+The ramp is tilted at 10.0°, so $g\sin\theta = (9.80)\sin 10.0^\circ = 1.70$ m/s². Keep 1.702 for calculations.
+
+## Files you need for this lab
+
+- [ramp_race_motion.csv](../downloads/unit-12/ramp_race_motion.csv) holds the race. The columns are the time in seconds and the velocity down the ramp, in meters per second, for the disk, the hoop and the block, every 0.1 s from 0 to 1.5 s. Each was released from rest at time zero.
+- [rolling_rotation.csv](../downloads/unit-12/rolling_rotation.csv) holds two more runs, made with a rotation sensor as well. For the disk and then for the hoop it gives the angular velocity in radians per second and the velocity of the center in meters per second, at the same times.
+
+The disk and the hoop both have a radius of 0.0500 m. Nobody wrote down their masses. Decide, before you go on, whether that is a problem.
+
+## Watch it once: a worked demonstration
+
+The demonstration uses a solid ball with a radius of 0.0200 m on the same ramp. Its readings are not in your files.
+
+| Time (s) | 0.0 | 0.3 | 0.6 | 0.9 | 1.2 |
+|---|---|---|---|---|---|
+| Velocity (m/s) | 0.00 | 0.37 | 0.72 | 1.10 | 1.46 |
+
+![Velocity of the rolling ball compared with sliding without friction](../assets/figures/unit-12/lab-demo-velocity.svg){fig-alt="Velocity against time for a solid ball on the 10.0° ramp: five readings on a line of slope 1.22 m/s². A steeper dashed line of slope 1.70 m/s² shows sliding without friction."}
+
+**Find the acceleration.** The trend line has a slope of 1.217 m/s² and an intercept of zero, which fits a release from rest.
+
+**Compare it with sliding.** An object that slid without friction would have 1.702 m/s². The ball manages $1.217/1.702 = 0.715$ of that.
+
+**Find the shape number.**
+
+$$c = \frac{1.702}{1.217} - 1 = 0.40.$$
+
+Unit 11 gives $\tfrac25 = 0.40$ for a solid sphere. The motion down the ramp has told us how the ball's mass is arranged, although nobody weighed it or cut it open.
+
+**Check that it really rolled.** At 0.9 s the rotation sensor read 55 rad/s. If the ball rolls without slipping, its center should move at $R\omega = (0.0200)(55) = 1.10$ m/s, which is what the motion sensor shows. If the ball had been slipping, the two would disagree, and the formula for $c$ could not be used.
+
+## Your task, step by step
+
+1. Open `ramp_race_motion.csv` and plot all three velocities against time on one graph. In what order would the three reach the bottom? How do you know, when the graph shows velocity and not position?
+2. Add a straight trend line to each set, and write down the three slopes with their unit.
+3. Divide each slope by $g\sin 10.0^\circ$ to get a fraction. Which fraction is closest to 1, and what kept it from being exactly 1?
+
+### Checkpoint 1: are the three accelerations in the right order?
+
+- The block should be fastest and the hoop slowest.
+- The slopes should lie between 1.60 and 1.70 m/s² for the block, between 1.10 and 1.16 for the disk, and between 0.81 and 0.86 for the hoop.
+- The disk's fraction should be close to two thirds and the hoop's close to one half. If your fractions are the other way around, check which column is which.
+
+4. Use $c = g\sin\theta/a - 1$ to find the shape number of the disk and of the hoop. Compare them with $\tfrac12$ and 1.
+5. Open `rolling_rotation.csv`. For the disk, plot the velocity of the center on the vertical axis against the angular velocity on the horizontal axis, and add a trend line. Do the same for the hoop.
+6. If an object rolls without slipping, $v = R\omega$, so the slope of this plot should be its radius. Compare both slopes with 0.0500 m.
+7. Use the last row, at 1.5 s, to find the two shares of kinetic energy for each kilogram of the object: $\tfrac12 v^2$ for moving along and $\tfrac12 cR^2\omega^2$ for turning. Take $c = \tfrac12$ for the disk and $c = 1$ for the hoop. What fraction of the total is in turning?
+
+### Checkpoint 2: did they roll, and how did they share the energy?
+
+- Your shape numbers should be within about 0.05 of $\tfrac12$ and of 1.
+- Both slopes in step 6 should round to 0.050 m. The unit works out as meters, because (m/s) divided by (rad/s) leaves meters.
+- The turning share should be about one third for the disk and one half for the hoop.
+
+8. Predict the result for a fourth object, a thin hollow ball with $c = \tfrac23$. What would its acceleration be on this ramp, and where would it finish among the other three?
+
+## What the numbers tell you
+
+Consider these questions before you read on.
+
+- The disk and the hoop have the same radius and roll down the same ramp. What is different about them, and how does that difference slow the hoop?
+- The block's acceleration is about 3 percent below $g\sin\theta$. The disk's is within half a percent of two thirds of $g\sin\theta$. Why might the block, which hardly rubs at all, lose more to friction than a disk that could not roll without friction?
+- Could you use the block's measured acceleration in place of $g\sin\theta$ in step 4? Try it. What values of $c$ do you get, and which comparison is fairer?
+
+Each object has the same energy to spend for each kilogram as it descends. The block spends it all on moving along. The disk has to turn as well, and a third of its energy goes there. The hoop's mass is all at the rim, where it moves fastest, so half of its energy goes into turning. Less energy left for moving along means less speed at every moment, and so a smaller acceleration.
+
+The second question is about two kinds of friction. The block slides, so kinetic friction acts on it and takes energy, even on a slippery strip. The disk rolls without slipping, so the friction on it is static. That friction turns the disk but takes no energy, because the part touching the ramp is at rest at each instant. This is why the fairer comparison uses $g\sin\theta$. With the block's value you would get about 0.46 and 0.97, which blames the disk and the hoop for a loss that only the block suffered.
+
+Now return to the missing masses. They never came up, because $M$ cancels from both sides of the energy account. The data cannot prove that on their own, since only one disk and one hoop were used. What extra run would you make to test it?
+
+## What you will have at the end
+
+You will have one graph of the race with three trend lines, two graphs that test $v = R\omega$, and a table with the acceleration, the fraction of $g\sin\theta$, the shape number and the turning share for the disk and the hoop. Add two or three sentences that explain the order of finish to someone who thinks that the heaviest object must win. If you can do that without using the words "rotational inertia" until the last sentence, you have understood it.

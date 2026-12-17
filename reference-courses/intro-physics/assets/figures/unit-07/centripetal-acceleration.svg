@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Constant speed, changing velocity</title>
+  <desc id="d">Left, an object moving around a circle at constant speed, with velocity arrows of equal length along the circle at two places. Right, the same two arrows drawn from one place; the arrow joining their tips, the change in velocity, points toward the center of the circle.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="419" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Constant speed, changing velocity</text>
+  <circle cx="190" cy="238" r="118" fill="#fdfcfa" stroke="#8a8780" stroke-width="1.8"/>
+  <circle cx="190" cy="238" r="4" fill="#1c1b19"/>
+  <text x="190" y="262" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">center</text>
+  <line x1="190" y1="238" x2="145.8" y2="128.59" stroke="#8a8780" stroke-width="1.3" stroke-dasharray="4 4"/>
+  <line x1="190" y1="238" x2="234.2" y2="128.59" stroke="#8a8780" stroke-width="1.3" stroke-dasharray="4 4"/>
+  <line x1="145.8" y1="128.59" x2="240.74" y2="90.23" stroke="#1f6fc4" stroke-width="3"/>
+  <polygon points="249.64,86.64 241.16,95.12 237.64,86.43" fill="#1f6fc4"/>
+  <line x1="234.2" y1="128.59" x2="329.15" y2="166.95" stroke="#c4571f" stroke-width="3"/>
+  <polygon points="338.05,170.55 326.05,170.76 329.56,162.06" fill="#c4571f"/>
+  <circle cx="145.8" cy="128.59" r="7" fill="#1c1b19"/>
+  <circle cx="234.2" cy="128.59" r="7" fill="#1c1b19"/>
+  <text x="133.8" y="116.59" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" fill="#1c1b19" font-weight="bold">1</text>
+  <text x="240.2" y="114.59" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" fill="#1c1b19" font-weight="bold">2</text>
+  <text x="257.64" y="84.64" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" fill="#1c1b19"><tspan font-style="italic">v</tspan><tspan dy="4.2" font-size="11.4">1</tspan></text>
+  <text x="346.05" y="178.55" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" fill="#1c1b19"><tspan font-style="italic">v</tspan><tspan dy="4.2" font-size="11.4">2</tspan></text>
+  <text x="40" y="396" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">The speed is the same at 1 and 2. The direction is not.</text>
+  <line x1="388" y1="66" x2="388" y2="376" stroke="#e6e3dc" stroke-width="1.4" class="g"/>
+  <text x="410" y="84" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">The two velocities drawn together</text>
+  <line x1="424" y1="214" x2="576.06" y2="152.56" stroke="#1f6fc4" stroke-width="3"/>
+  <polygon points="584.96,148.97 576.47,157.45 572.96,148.76" fill="#1f6fc4"/>
+  <line x1="424" y1="214" x2="576.06" y2="275.44" stroke="#c4571f" stroke-width="3"/>
+  <polygon points="584.96,279.03 572.96,279.24 576.47,270.55" fill="#c4571f"/>
+  <line x1="584.96" y1="148.97" x2="584.96" y2="269.43" stroke="#1c1b19" stroke-width="3.4"/>
+  <polygon points="584.96,279.03 580.27,267.99 589.65,267.99" fill="#1c1b19"/>
+  <text x="498" y="168" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" fill="#1c1b19"><tspan font-style="italic">v</tspan><tspan dy="4.2" font-size="11.4">1</tspan></text>
+  <text x="498" y="272" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" fill="#1c1b19"><tspan font-style="italic">v</tspan><tspan dy="4.2" font-size="11.4">2</tspan></text>
+  <text x="594.96" y="210" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">change in</text>
+  <text x="594.96" y="227" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">velocity</text>
+  <text x="410" y="318" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">It points toward the center of</text>
+  <text x="410" y="336" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">the circle, so the acceleration</text>
+  <text x="410" y="354" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">does too.</text>
+</svg>

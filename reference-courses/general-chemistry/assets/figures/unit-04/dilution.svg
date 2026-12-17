@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" role="img" aria-labelledby="t d">
+<title id="t">Adding water spreads the same moles through more volume</title>
+<desc id="d">Two beakers with the same 15 solute particles. Left, 10.0 mL of a 1.50 M solution, particles crowded. Right, after water is added to 50.0 mL, 0.300 M, particles spread out. Both hold 0.0150 mol of solute.</desc>
+<rect x="0.5" y="0.5" width="679" height="349" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Adding water spreads the same moles through more volume</text>
+<rect x="60.0" y="222.0" width="180.0" height="34.0" fill="#a9c8db"/>
+<line x1="60.0" y1="222.0" x2="240.0" y2="222.0" stroke="#7ba6c0" stroke-width="1.4"/>
+<polyline points="54.0,63.0 60.0,69.0 60.0,256.0 240.0,256.0 240.0,69.0 246.0,63.0" fill="none" stroke="#6b6862" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.0" cy="231.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="83.2" cy="246.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="94.4" cy="231.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="105.6" cy="246.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="116.8" cy="231.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="128.0" cy="246.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="139.2" cy="231.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="150.4" cy="246.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="161.6" cy="231.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="172.8" cy="246.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="184.0" cy="231.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="195.2" cy="246.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="206.4" cy="231.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="217.6" cy="246.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="228.8" cy="231.0" r="5.0" fill="#2a5d7b"/>
+<rect x="430.0" y="86.0" width="180.0" height="170.0" fill="#e3edf3"/>
+<line x1="430.0" y1="86.0" x2="610.0" y2="86.0" stroke="#7ba6c0" stroke-width="1.4"/>
+<polyline points="424.0,63.0 430.0,69.0 430.0,256.0 610.0,256.0 610.0,69.0 616.0,63.0" fill="none" stroke="#6b6862" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="449.8" cy="100.5" r="5.0" fill="#2a5d7b"/>
+<circle cx="485.3" cy="101.7" r="5.0" fill="#2a5d7b"/>
+<circle cx="513.1" cy="107.6" r="5.0" fill="#2a5d7b"/>
+<circle cx="559.7" cy="117.2" r="5.0" fill="#2a5d7b"/>
+<circle cx="590.2" cy="103.3" r="5.0" fill="#2a5d7b"/>
+<circle cx="454.6" cy="158.6" r="5.0" fill="#2a5d7b"/>
+<circle cx="481.8" cy="154.5" r="5.0" fill="#2a5d7b"/>
+<circle cx="515.4" cy="174.3" r="5.0" fill="#2a5d7b"/>
+<circle cx="558.3" cy="171.4" r="5.0" fill="#2a5d7b"/>
+<circle cx="590.8" cy="156.6" r="5.0" fill="#2a5d7b"/>
+<circle cx="451.0" cy="221.0" r="5.0" fill="#2a5d7b"/>
+<circle cx="490.7" cy="226.5" r="5.0" fill="#2a5d7b"/>
+<circle cx="526.1" cy="208.1" r="5.0" fill="#2a5d7b"/>
+<circle cx="554.7" cy="222.1" r="5.0" fill="#2a5d7b"/>
+<circle cx="586.1" cy="210.3" r="5.0" fill="#2a5d7b"/>
+<text x="150.0" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">10.0 mL of 1.50 M</text>
+<text x="520.0" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">50.0 mL of 0.300 M</text>
+<text x="150.0" y="306.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">0.0100 L × 1.50 mol/L = 0.0150 mol</text>
+<text x="520.0" y="306.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">0.0500 L × 0.300 mol/L = 0.0150 mol</text>
+<line x1="270.0" y1="170.0" x2="391.2" y2="170.0" stroke="#1c1b19" stroke-width="2.2"/>
+<polygon points="400.0,170.0 389.0,175.1 389.0,164.9" fill="#1c1b19"/>
+<text x="335.0" y="138.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">add water until</text>
+<text x="335.0" y="156.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">the volume is 50.0 mL</text>
+<text x="335.0" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">Five times the volume, one fifth of the concentration, the same 0.0150 mol.</text>
+</svg>

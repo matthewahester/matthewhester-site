@@ -1,6 +1,6 @@
 ---
 title: "Course Library"
-description-meta: "The complete public course-material library of Matt Hester at UA Little Rock — undergraduate course sites and the graduate statistics curriculum in one catalog, each record labeled with its level, curriculum grouping, and public-material status."
+description-meta: "Public course-material library of Matt Hester at UA Little Rock: one live open-source introductory statistics course and two full 15-week synthetic STEM reference courses built with governed-courseware-harness."
 toc: false
 # The empty span in the "How these materials are built" heading below keeps
 # courses.html#course-builder working. That was the section's address until
@@ -15,9 +15,9 @@ listing:
   - id: course-library
     contents: courses.yml
     template: _listings/course-record.ejs
-    # Sections and sequence are the template's job: it groups by level and
-    # kind and orders by the registry's curated `order` field. No sort-ui —
-    # course order is curated, not delegated to the visitor.
+    # Sections and sequence are the template's job: it groups live teaching
+    # sites separately from synthetic reference sites and orders by the
+    # registry's curated `order` field. No sort-ui: order is curated.
     categories: false
     fields: [title, code, level, status, group, summary]
     filter-ui: [title, code, level, status, group, summary]
@@ -26,10 +26,10 @@ listing:
 
 ::: {.course-library-intro}
 
-Every public course-material site I maintain, together with the courses whose
-materials are still being built. Undergraduate and graduate records sit in one
-catalog rather than in separate destinations, ordered by curriculum rather than
-alphabetically.
+Three full-semester public Quarto course sites: one live open-source
+statistics course taught at UA Little Rock and two synthetic STEM
+reference courses built with `governed-courseware-harness`. Graded work,
+answer keys, and section logistics stay off these public sites.
 
 ::: {.course-facets}
 ::: {.course-facets-row}
@@ -37,13 +37,8 @@ alphabetically.
 :::
 
 ::: {.course-facets-row}
-**Level:** [Undergraduate](courses.qmd#category=Undergraduate) ·
-[Graduate](courses.qmd#category=Graduate)
-:::
-
-::: {.course-facets-row}
 **Status:** [Current offering](courses.qmd#category=Current%20offering) ·
-[In development](courses.qmd#category=In%20development)
+[Synthetic reference](courses.qmd#category=Synthetic%20reference)
 :::
 :::
 
@@ -59,20 +54,21 @@ alphabetically.
 
 Status describes the **public materials**, not whether a course exists.
 
-- **Current offering** — tied to a presently scheduled section.
-- **Maintained public reference** — a durable, public resource collection that
-  is not currently representing a scheduled section. Dates, weights, and final
-  policies are not set here.
-- **In development** — materials are still being assembled, so dates,
+- **Current offering:** tied to a presently scheduled university section,
+  actively refined through classroom teaching.
+- **Synthetic reference:** a complete synthetic demonstration site built
+  with `governed-courseware-harness` to test multi-discipline structure,
+  visuals, and source-license governance. No real university, offering,
+  instructor, or enrolled students stand behind it.
+- **Maintained public reference:** a durable, public resource collection
+  from a real course that is not currently representing a scheduled
+  section.
+- **In development:** materials are still being assembled, so dates,
   policies, assessments, and readings remain provisional.
-- **No public materials yet** — the course is real and established, but
-  nothing public exists for it.
-- **Curriculum direction** — a planning-stage area of the curriculum. Not a
-  scheduled course, not an adopted requirement, and not an in-development
-  course site.
 
-Anything operational for a live section — meetings, dates, assessments,
-grades, and announcements — belongs in the LMS, not here.
+Anything operational for a live section (meetings, due dates, graded
+assessments, rosters, grades, and announcements) belongs in the LMS, not
+here.
 
 </details>
 
@@ -80,16 +76,25 @@ grades, and announcements — belongs in the LMS, not here.
 
 ## []{#course-builder}How these materials are built {#governed-courseware .course-builder-note}
 
-The sites above are the current public demonstration layer for **governed
-courseware**: course materials produced with a developing, human-governed
-course-authoring harness I build and use. A run of the harness does not
-improvise a course from a prompt; it extends a course as an explicit
-analytic object under stated controls — course context, source
-boundaries, pedagogy references, durable state, diagnostic gates, and human
-review. It is not autonomous course design: instructor judgment and release
-authority stay central, and graded, answer-key, and roster-specific material
-stays in the LMS, not on these public sites. See the
+The three sites above form the current public showcase for **governed
+courseware**, built with `governed-courseware-harness` (`v1.0.0` release
+candidate). The harness is a standalone, model-agnostic deterministic
+Python governance tool that calls no LLM. External drafting, whether done
+directly by an instructor or through any coding assistant using its
+vendor-neutral `AGENTS.md` and `.agents/skills/` onboarding layer, passes
+through versioned contracts, source-boundary checks, and one recorded
+human approval per plan before stopping at `ready_for_human_review`.
+
+Only the public **Course Draft** website layer appears here. The harness
+also supports two private instructor-side workflows that never touch this
+public website: key-free tagged PDF 2.0 **Assessment Programs** and
+section-neutral calm `0.2.0` **Weekly Teaching Guide Programs**. In live
+teaching, as in *Intro to Statistics*, the harness acts as an open-source
+authoring floor that the instructor reviews, revises, and publishes
+manually. Passing harness checks provides engineering and governance
+evidence for instructor review, not proof of classroom efficacy or legal
+accessibility certification. See the
 [research page](research.qmd#governed-courseware) for more.
 
-See the [Teaching overview](teaching.qmd) for current courses, the teaching
-approach, and the Math Assistance Center.
+See the [Teaching overview](teaching.qmd) for current teaching, the
+teaching approach, and the Math Assistance Center.

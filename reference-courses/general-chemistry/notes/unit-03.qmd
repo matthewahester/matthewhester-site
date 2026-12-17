@@ -1,0 +1,232 @@
+# Unit 3: Stoichiometry, Limiting Reactants and Yield
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The batches, samples and readings in them are invented for teaching. Atomic masses and other constants are ordinary reference values, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+Pour some vinegar into a bottle, drop in a spoonful of baking soda, stretch a balloon over the neck, and the balloon swells with carbon dioxide. Start again with the same amount of vinegar and two spoonfuls, and it swells about twice as much. Three do better still. Then the gains stop. With a fifth spoonful, or a sixth, the extra powder just settles at the bottom of the bottle.
+
+Why does adding more of an ingredient stop helping, and could you have said in advance exactly where that would happen? You could. All it takes is a balanced equation and the moles of [Unit 2](unit-02.qmd). The same calculation tells an engineer how much metal a furnace can deliver, tells a chemist how well a reaction went, and tells anyone who wants to know how much carbon dioxide comes out of a gallon of gasoline.
+
+### Why a chemical recipe is written in moles
+
+A kitchen recipe can be written in grams, because nobody needs to know how many grains of flour go with each grain of sugar. Reactions are stricter. One hydrogen carbonate ion from the baking soda reacts with one molecule of acetic acid from the vinegar, and the two have different masses. So 7.00 g of baking soda uses up 5.00 g of acetic acid, and nothing about those two numbers explains itself. Turn both into moles and each becomes 0.0833 mol. The simple one-to-one rule was there all along, hidden by the grams.
+
+That is the theme of the unit. Grams are what you can measure, moles are what react, and the work lies in moving between them without losing your place.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- balance an equation by counting atoms, and explain why only the coefficients may change;
+- read the coefficients as a ratio of moles and use it as a conversion factor;
+- find the mass of one substance that reacts with, or forms from, a given mass of another;
+- decide which reactant limits a reaction, and find how much of the other is left over;
+- calculate a theoretical yield and a percent yield, and suggest why a real yield falls short;
+- find an empirical formula from an analysis, and the molecular formula once the molar mass is known.
+
+## Words we will use carefully
+
+- **Reactant and product.** A substance used up by a reaction, and one formed by it.
+- **Coefficient.** The number in front of a formula in an equation. It multiplies the whole formula.
+- **Mole ratio.** The ratio of two coefficients in a balanced equation, used as a conversion factor.
+- **Stoichiometry.** Calculating amounts of reactants and products from a balanced equation.
+- **Limiting reactant.** The reactant that is used up first and so decides how much product can form. Any other reactant is *in excess*.
+- **Theoretical yield.** The amount of product that would form if the limiting reactant reacted completely and nothing were lost.
+- **Actual yield.** The amount of product really collected.
+- **Percent yield.** The actual yield as a percentage of the theoretical yield.
+- **Empirical formula.** The simplest whole-number ratio of atoms in a compound.
+- **Molecular formula.** The actual number of each kind of atom in one molecule.
+
+## Equations that keep every atom
+
+### Balancing by counting
+
+A reaction rearranges atoms. It does not create or destroy them, so a correct equation has the same number of each kind of atom on both sides.
+
+![Burning methane, before and after balancing, with an atom count for each version](../assets/figures/unit-03/balancing-methane.svg){fig-alt="Two versions of methane burning. With one of each molecule the count is carbon 1 and 1, hydrogen 4 and 2, oxygen 2 and 3. With two oxygen and two water molecules the count is carbon 1 and 1, hydrogen 4 and 4, oxygen 4 and 4."}
+
+Start with the formulas of everything that takes part, one of each, and count. For methane burning in oxygen, carbon already balances, but four hydrogen atoms go in and only two come out. Doubling the water fixes the hydrogen and raises the oxygen on the right to four. Doubling the oxygen on the left then matches it:
+
+$$\mathrm{CH_4}(g) + 2\,\mathrm{O_2}(g) \longrightarrow \mathrm{CO_2}(g) + 2\,\mathrm{H_2O}(g).$$
+
+The letters in parentheses give each substance's state: *s* for solid, *l* for liquid, *g* for gas and *aq* for dissolved in water.
+
+Two habits make balancing quicker. Begin with elements that appear in only one formula on each side, and leave any pure element, such as O~2~, until last, because changing its coefficient disturbs nothing else. And never touch a subscript. Writing H~2~O~2~ in place of H~2~O would repair an oxygen count, but the equation would then describe methane burning to hydrogen peroxide, which it does not do. Coefficients say how many molecules there are. Subscripts say what the molecules are.
+
+Sometimes the count comes out with a fraction. Ethane, C~2~H~6~, needs 7/2 of an O~2~. Double everything and the fraction is gone:
+
+$$2\,\mathrm{C_2H_6}(g) + 7\,\mathrm{O_2}(g) \longrightarrow 4\,\mathrm{CO_2}(g) + 6\,\mathrm{H_2O}(g).$$
+
+### Reading coefficients as moles
+
+The methane equation says that one molecule of methane reacts with two molecules of oxygen. It is just as true for a dozen and two dozen, or for 6.022 × 10^23^ and twice that many. So the coefficients are also a ratio of moles, and each pair of them gives a conversion factor:
+
+$$\frac{2\ \mathrm{mol\ O_2}}{1\ \mathrm{mol\ CH_4}}, \qquad \frac{1\ \mathrm{mol\ CO_2}}{2\ \mathrm{mol\ O_2}}, \qquad \frac{2\ \mathrm{mol\ H_2O}}{1\ \mathrm{mol\ CH_4}}.$$
+
+They are not a ratio of grams. One gram of methane does not react with two grams of oxygen. It needs four, as the next section will let you check.
+
+## From grams of one substance to grams of another
+
+### Through moles and back again
+
+The calcium carbonate tablet in Unit 2 contained 1.250 g of CaCO~3~. In the stomach it meets hydrochloric acid:
+
+$$\mathrm{CaCO_3}(s) + 2\,\mathrm{HCl}(aq) \longrightarrow \mathrm{CaCl_2}(aq) + \mathrm{H_2O}(l) + \mathrm{CO_2}(g).$$
+
+How much HCl can the tablet neutralize? A balance reads grams and the equation speaks in moles, so the route goes into moles, across the equation, and back out:
+
+$$1.250\ \mathrm{g\ CaCO_3} \times \frac{1\ \mathrm{mol\ CaCO_3}}{100.086\ \mathrm{g\ CaCO_3}} \times \frac{2\ \mathrm{mol\ HCl}}{1\ \mathrm{mol\ CaCO_3}} \times \frac{36.458\ \mathrm{g\ HCl}}{1\ \mathrm{mol\ HCl}} = 0.9107\ \mathrm{g\ HCl}.$$
+
+Look at what each fraction does. The first and the last are molar masses, taken from the periodic table. Only the middle one knows anything about this particular reaction. Most mistakes happen there: the ratio is left out, or turned upside down, or copied from an equation that was never balanced. Writing the formula beside every unit, as above, guards against all three, because "mol CaCO~3~" will cancel only "mol CaCO~3~".
+
+You can check the claim about methane the same way. One gram is 0.0623 mol, which needs 0.1247 mol of O~2~, and that has a mass of 3.99 g.
+
+### When one reactant runs out
+
+The tablet calculation took for granted that there was plenty of acid. In general one reactant is used up while some of another remains.
+
+![Nitrogen and hydrogen molecules before and after they react as far as they can](../assets/figures/unit-03/limiting-particles.svg){fig-alt="Left box: 4 nitrogen and 9 hydrogen molecules. Right box, after reaction by N2 plus 3 H2 gives 2 NH3: 6 ammonia molecules and 1 nitrogen molecule left over, with no hydrogen. Hydrogen is the limiting reactant."}
+
+Count the molecules in the left-hand box: four N~2~ and nine H~2~. Each nitrogen needs three hydrogens, so four nitrogens would need twelve, and there are only nine. Nine hydrogens can serve three nitrogens, which makes six molecules of ammonia and leaves one nitrogen with nothing to react with. Hydrogen is the limiting reactant, even though there were more than twice as many hydrogen molecules as nitrogen molecules. What matters is the supply of each reactant compared with how much the equation demands.
+
+The balloon in the opening question shows the same thing on a graph.
+
+![Mass of carbon dioxide made from a fixed amount of vinegar as baking soda is added](../assets/figures/unit-03/soda-and-vinegar.svg){fig-alt="Carbon dioxide made against baking soda added. The readings rise along a straight line to 3.67 g of gas at 7.00 g of baking soda, then stay level up to 14 g. Left of 7.00 g baking soda runs out first; right of it vinegar does."}
+
+The vinegar holds 0.0833 mol of acetic acid, and the reaction is one to one:
+
+$$\mathrm{NaHCO_3}(s) + \mathrm{CH_3COOH}(aq) \longrightarrow \mathrm{NaCH_3COO}(aq) + \mathrm{H_2O}(l) + \mathrm{CO_2}(g).$$
+
+On the rising part of the graph there is acid to spare, so each added gram of baking soda makes its full share of gas. The gains end when the baking soda also reaches 0.0833 mol, and that can be predicted before anyone picks up a spoon:
+
+$$0.0833\ \mathrm{mol} \times \frac{84.006\ \mathrm{g}}{1\ \mathrm{mol}} = 7.00\ \mathrm{g\ NaHCO_3}.$$
+
+Beyond the bend the acid is the limiting reactant, and the extra powder has nothing to react with.
+
+### Theoretical and percent yield
+
+To find the limiting reactant in a calculation, choose one product and work out how much of it each reactant could make on its own, assuming plenty of everything else. The reactant that gives the smaller amount is the limiting one, and the smaller amount is the theoretical yield. One calculation settles both questions.
+
+Real reactions usually deliver less. Some of the reactant may go into a side reaction, the reaction may stop before it is complete, and a little product always stays behind on filters and glassware. The comparison is the percent yield:
+
+$$\text{percent yield} = \frac{\text{actual yield}}{\text{theoretical yield}} \times 100\%.$$
+
+If you ever get more than 100%, matter has not been created. The usual explanation is that the product is still wet, or is not pure.
+
+Whether a yield is good depends on what comes after it. A yield of 90% sounds excellent for one reaction. But many medicines are made in a long series of reactions, each one starting from the product of the one before. Ten steps at 90% each give $0.90^{10} = 0.35$, so only about a third of the material that could have reached the end does so. This is why chemists who design such a route will work for months to remove a single step.
+
+## Finding a formula from an analysis
+
+### What a formula says about mass
+
+A formula fixes the share of the mass that belongs to each element, called its *percent by mass*. Farmers use this when they compare nitrogen fertilizers. Urea, CO(NH~2~)~2~, has a molar mass of 60.056 g/mol, and 28.014 g of that is nitrogen:
+
+$$\frac{28.014\ \mathrm{g\ N}}{60.056\ \mathrm{g\ urea}} \times 100\% = 46.65\%\ \mathrm{N}.$$
+
+Ammonium sulfate, (NH~4~)~2~SO~4~, also has two nitrogen atoms in its formula, but its molar mass is 132.13 g/mol, so it is only 21.20% nitrogen. A field that needs 100 kg of nitrogen needs 214 kg of urea, or 472 kg of ammonium sulfate. The two bags look alike. The formulas show that one truckload does the work of two.
+
+### Empirical and molecular formulas
+
+The same reasoning can be run in reverse. So far the formulas have been given. A chemist who isolates a new compound has to work them out. Laboratory analysis gives the mass of each element in a sample, and the mole turns the masses into a ratio of atoms.
+
+The procedure has four steps. Divide each mass by the element's molar mass to get moles. Divide all of those by the smallest. If the results are not all whole numbers, multiply them by a small integer that makes them whole. Use the whole numbers as subscripts. The formula you get is the *empirical* formula, the simplest ratio.
+
+It may not be the whole story. Acetylene, C~2~H~2~, and benzene, C~6~H~6~, both have the empirical formula CH, and they are very different substances. A measurement of molar mass decides between such cases, because the molar mass of the compound must be a whole-number multiple of the mass of the empirical formula.
+
+## Worked example: titanium for a hip implant
+
+Titanium is light, strong and well tolerated by the body, which is why it is used for hip implants as well as aircraft. The metal is made by heating titanium(IV) chloride with magnesium:
+
+$$\mathrm{TiCl_4}(g) + 2\,\mathrm{Mg}(l) \longrightarrow \mathrm{Ti}(s) + 2\,\mathrm{MgCl_2}(l).$$
+
+In a trial batch, 500.0 g of TiCl~4~ is heated with 150.0 g of magnesium, and 118.5 g of titanium is collected. Which reactant limited the batch, and what was the percent yield?
+
+**Step 1: find how much titanium each reactant could make.** Start with the chloride, whose molar mass is 189.667 g/mol:
+
+$$500.0\ \mathrm{g\ TiCl_4} \times \frac{1\ \mathrm{mol\ TiCl_4}}{189.667\ \mathrm{g}} \times \frac{1\ \mathrm{mol\ Ti}}{1\ \mathrm{mol\ TiCl_4}} \times \frac{47.867\ \mathrm{g}}{1\ \mathrm{mol\ Ti}} = 126.2\ \mathrm{g\ Ti}.$$
+
+Then the magnesium:
+
+$$150.0\ \mathrm{g\ Mg} \times \frac{1\ \mathrm{mol\ Mg}}{24.305\ \mathrm{g}} \times \frac{1\ \mathrm{mol\ Ti}}{2\ \mathrm{mol\ Mg}} \times \frac{47.867\ \mathrm{g}}{1\ \mathrm{mol\ Ti}} = 147.7\ \mathrm{g\ Ti}.$$
+
+**Step 2: take the smaller.** The chloride can make only 126.2 g, so TiCl~4~ is the limiting reactant and 126.2 g is the theoretical yield. The larger figure is out of reach, because it would take more chloride than there is.
+
+**Step 3: compare with what was collected.**
+
+$$\frac{118.5\ \mathrm{g}}{126.2\ \mathrm{g}} \times 100\% = 93.9\%.$$
+
+![Titanium predicted from each reactant in turn, and the amount collected](../assets/figures/unit-03/titanium-yield.svg){fig-alt="Three horizontal bars of titanium mass. If all the titanium chloride reacted, 126.2 g. If all the magnesium reacted, 147.7 g. Collected, 118.5 g, which is 93.9 percent of the smaller prediction."}
+
+**Step 4: find what is left over.** The chloride amounts to 2.636 mol, which uses 2 × 2.636 = 5.272 mol of magnesium. The batch started with 6.172 mol, so 0.900 mol remains, or 21.9 g.
+
+**Checking the result.** Mass is conserved, so a complete reaction should account for all 650.0 g that went in: 126.2 g of titanium, 502.0 g of MgCl~2~ and 21.9 g of unused magnesium, which add up to 650.1 g. The last 0.1 g is rounding. The leftover magnesium is no accident, either. Producers add extra magnesium on purpose, so that the more troublesome reactant, the chloride, is used up as completely as possible.
+
+## Worked example: the formula of vitamin C
+
+A 0.2500 g sample of vitamin C, which contains only carbon, hydrogen and oxygen, is burned completely in oxygen. It produces 0.3748 g of CO~2~ and 0.1023 g of H~2~O. Another experiment finds a molar mass of about 176 g/mol. What is the molecular formula?
+
+**Step 1: trace the carbon and the hydrogen.** All the carbon in the CO~2~ came from the sample, and so did all the hydrogen in the water:
+
+$$0.3748\ \mathrm{g\ CO_2} \times \frac{12.011\ \mathrm{g\ C}}{44.009\ \mathrm{g\ CO_2}} = 0.1023\ \mathrm{g\ C},$$
+
+$$0.1023\ \mathrm{g\ H_2O} \times \frac{2.016\ \mathrm{g\ H}}{18.015\ \mathrm{g\ H_2O}} = 0.01145\ \mathrm{g\ H}.$$
+
+**Step 2: find the oxygen by difference.** The oxygen in the products came partly from the sample and partly from the oxygen gas, so it cannot be traced the same way. But the rest of the sample must be oxygen:
+
+$$0.2500\ \mathrm{g} - 0.1023\ \mathrm{g} - 0.01145\ \mathrm{g} = 0.1363\ \mathrm{g\ O}.$$
+
+**Step 3: convert to moles and find the ratio.** The figure below carries the numbers through. Dividing by the smallest amount gives 1.000 to 1.334 to 1.000. That middle value is not a careless 1. It is four thirds, and multiplying everything by 3 turns the ratio into 3 to 4 to 3.
+
+![Four steps from the mass of each element to the formula of vitamin C](../assets/figures/unit-03/vitamin-c-formula.svg){fig-alt="Table for carbon, hydrogen and oxygen. Masses 0.1023, 0.01145 and 0.1363 g; moles 0.008516, 0.01136 and 0.008517; divided by the smallest 1.000, 1.334 and 1.000; times three, 3, 4 and 3. Empirical formula C3H4O3, molecular formula C6H8O6."}
+
+**Step 4: use the molar mass.** The empirical formula C~3~H~4~O~3~ has a mass of 88.06 g/mol. The measured molar mass is 176 g/mol, and 176/88.06 is 2.00, so each molecule contains two of these units. The molecular formula is C~6~H~8~O~6~.
+
+**Checking the result.** Run it backward. A compound C~6~H~8~O~6~ is 6(12.011)/176.12, or 40.9%, carbon by mass, and 0.1023 g out of 0.2500 g is 40.9% as well. It is tempting to round 1.334 down to 1 and report CHO. Ask first whether the measurement could be that far off. These masses are good to about one part in a thousand, so a ratio of 1.334 is certainly not 1.
+
+### The same reasoning in a new setting: carbon dioxide from a gallon of gasoline
+
+Gasoline is a mixture, but octane, C~8~H~18~, is a fair stand-in for it. One gallon has a mass of about 2.84 kg. How much carbon dioxide does it make when it burns?
+
+$$2\,\mathrm{C_8H_{18}}(l) + 25\,\mathrm{O_2}(g) \longrightarrow 16\,\mathrm{CO_2}(g) + 18\,\mathrm{H_2O}(g)$$
+
+The route is the one the tablet followed: grams, moles, across the equation, grams.
+
+$$2840\ \mathrm{g\ C_8H_{18}} \times \frac{1\ \mathrm{mol}}{114.23\ \mathrm{g}} \times \frac{16\ \mathrm{mol\ CO_2}}{2\ \mathrm{mol\ C_8H_{18}}} \times \frac{44.009\ \mathrm{g}}{1\ \mathrm{mol}} = 8750\ \mathrm{g\ CO_2}.$$
+
+A gallon of fuel weighing under 3 kg makes nearly 9 kg of carbon dioxide. That sounds impossible until you ask where the atoms come from. All of the carbon came from the tank, but the oxygen came from the air, and each carbon atom of mass 12 picks up two oxygen atoms of mass 16. The equation kept track of material that never passed through the pump.
+
+## A misreading to avoid
+
+It seems obvious that the smaller pile should run out first. In the titanium batch, the chloride outweighed the magnesium by more than three to one, and the chloride ran out first.
+
+Hydrogen and oxygen make the case even more plainly. Mix 10 g of hydrogen with 40 g of oxygen. The oxygen is the bigger pile by far. But 10 g of H~2~ is about 5 mol, while 40 g of O~2~ is only 1.25 mol, and 1.25 mol of oxygen can use just 2.5 mol of hydrogen. Half the hydrogen is left over when the oxygen is gone.
+
+Mass misleads because it is not a count. Comparing moles is better and still not enough, because the equation may call for more of one reactant than the other. The magnesium in the titanium batch had to be compared with *twice* the moles of chloride. The safe procedure never compares the piles directly. Work out how much product each one could make, and compare those.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. Start each one with a balanced equation.
+
+1. Balance: iron and oxygen forming Fe~2~O~3~; aluminum and CuSO~4~ forming Al~2~(SO~4~)~3~ and copper; ammonia and oxygen forming NO and water. In the last one, each side should finish with ten oxygen atoms.
+2. A camp stove burns 100. g of propane, C~3~H~8~, completely. What mass of oxygen does it use? The oxygen should weigh between three and four times as much as the propane.
+3. Aluminum reacts with chlorine to form AlCl~3~. Starting with 10.0 g of aluminum and 30.0 g of chlorine, find the limiting reactant, the theoretical yield, and the mass of the other reactant left over. As a check, the product and the leftover should add up to 40.0 g.
+4. The air in a spacecraft cabin can be cleaned with lithium hydroxide: 2 LiOH + CO~2~ → Li~2~CO~3~ + H~2~O. One person breathes out about 1.00 kg of carbon dioxide a day. What mass of lithium hydroxide is needed per person per day? It should come to a little over a kilogram.
+5. Succinic acid, which forms in the cells of nearly every living thing, is 40.68% carbon, 5.12% hydrogen and 54.19% oxygen by mass, and its molar mass is 118.1 g/mol. Find its empirical and molecular formulas. One of your ratios will be close to 1.5, so think about what to multiply by.
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 4.1, Writing and Balancing Chemical Equations](https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations);
+- [Section 4.3, Reaction Stoichiometry](https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry), for mole ratios and mass-to-mass calculations;
+- [Section 4.4, Reaction Yields](https://openstax.org/books/chemistry-2e/pages/4-4-reaction-yields), for limiting reactants and percent yield;
+- [Section 3.2, Determining Empirical and Molecular Formulas](https://openstax.org/books/chemistry-2e/pages/3-2-determining-empirical-and-molecular-formulas), and [Section 4.5, Quantitative Chemical Analysis](https://openstax.org/books/chemistry-2e/pages/4-5-quantitative-chemical-analysis), for formulas from analysis and combustion.
+
+The [resources page](../resources/index.qmd) lists the course's free materials.
+
+## Where this goes next
+
+The vinegar in the balloon experiment was described as "holding 0.0833 mol of acetic acid," and you were asked to take that on trust. Most reactions in living things, in rivers and in laboratories take place in water, where you cannot weigh out the dissolved substance directly. [Unit 4](unit-04.qmd) supplies what is missing: a way to state how much is dissolved in each liter, a way to see which ions are really there, and three families of reaction that account for most of what happens when two solutions meet.

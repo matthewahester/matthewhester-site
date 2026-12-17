@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" role="img" aria-labelledby="t d">
+  <title id="t">One slow pull, read in three parts</title>
+  <desc id="d">Force against time for the cardboard demonstration block. The force climbs steadily to a peak of 1.86 newtons at 1.8 seconds, drops, and then stays near 1.42 newtons while the block slides at steady speed.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="399" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">One slow pull, read in three parts</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">Demonstration readings: a 0.500 kg block with a cardboard face</text>
+  <line x1="72" y1="76" x2="72" y2="342" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="144" y1="76" x2="144" y2="342" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="216" y1="76" x2="216" y2="342" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="288" y1="76" x2="288" y2="342" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="360" y1="76" x2="360" y2="342" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="432" y1="76" x2="432" y2="342" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="504" y1="76" x2="504" y2="342" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="576" y1="76" x2="576" y2="342" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="648" y1="76" x2="648" y2="342" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="342" x2="648" y2="342" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="288.8" x2="648" y2="288.8" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="235.6" x2="648" y2="235.6" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="182.4" x2="648" y2="182.4" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="129.2" x2="648" y2="129.2" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="76" x2="648" y2="76" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="342" x2="648" y2="342" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="72" y1="76" x2="72" y2="342" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="72" y="359" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.0</text>
+  <text x="144" y="359" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.5</text>
+  <text x="216" y="359" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1.0</text>
+  <text x="288" y="359" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1.5</text>
+  <text x="360" y="359" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">2.0</text>
+  <text x="432" y="359" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">2.5</text>
+  <text x="504" y="359" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">3.0</text>
+  <text x="576" y="359" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">3.5</text>
+  <text x="648" y="359" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">4.0</text>
+  <text x="64" y="346" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0.0</text>
+  <text x="64" y="292.8" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0.5</text>
+  <text x="64" y="239.6" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">1.0</text>
+  <text x="64" y="186.4" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">1.5</text>
+  <text x="64" y="133.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">2.0</text>
+  <text x="64" y="80" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">2.5</text>
+  <text x="360" y="380" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">time (s)</text>
+  <text x="28" y="209" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 28 209)">pull (N)</text>
+  <polyline points="72,340.94 86.4,340.94 100.8,340.94 115.2,340.94 129.6,328.88 144,317.88 158.4,299.44 172.8,288.45 187.2,277.45 201.6,261.14 216,246.95 230.4,238.08 244.8,221.77 259.2,206.52 273.6,197.65 288,186.66 302.4,168.21 316.8,157.22 331.2,144.1 345.6,170.7 360,169.63 374.4,193.04 388.8,189.85 403.2,187.72 417.6,191.98 432,194.1 446.4,188.78 460.8,190.91 475.2,193.04 489.6,189.85 504,188.78 518.4,193.04 532.8,189.85 547.2,187.72 561.6,191.98 576,194.1 590.4,188.78 604.8,190.91 619.2,193.04 633.6,189.85 648,188.78" fill="none" stroke="#1f6fc4" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="72" cy="340.94" r="2.6" fill="#1f6fc4"/>
+  <circle cx="86.4" cy="340.94" r="2.6" fill="#1f6fc4"/>
+  <circle cx="100.8" cy="340.94" r="2.6" fill="#1f6fc4"/>
+  <circle cx="115.2" cy="340.94" r="2.6" fill="#1f6fc4"/>
+  <circle cx="129.6" cy="328.88" r="2.6" fill="#1f6fc4"/>
+  <circle cx="144" cy="317.88" r="2.6" fill="#1f6fc4"/>
+  <circle cx="158.4" cy="299.44" r="2.6" fill="#1f6fc4"/>
+  <circle cx="172.8" cy="288.45" r="2.6" fill="#1f6fc4"/>
+  <circle cx="187.2" cy="277.45" r="2.6" fill="#1f6fc4"/>
+  <circle cx="201.6" cy="261.14" r="2.6" fill="#1f6fc4"/>
+  <circle cx="216" cy="246.95" r="2.6" fill="#1f6fc4"/>
+  <circle cx="230.4" cy="238.08" r="2.6" fill="#1f6fc4"/>
+  <circle cx="244.8" cy="221.77" r="2.6" fill="#1f6fc4"/>
+  <circle cx="259.2" cy="206.52" r="2.6" fill="#1f6fc4"/>
+  <circle cx="273.6" cy="197.65" r="2.6" fill="#1f6fc4"/>
+  <circle cx="288" cy="186.66" r="2.6" fill="#1f6fc4"/>
+  <circle cx="302.4" cy="168.21" r="2.6" fill="#1f6fc4"/>
+  <circle cx="316.8" cy="157.22" r="2.6" fill="#1f6fc4"/>
+  <circle cx="331.2" cy="144.1" r="2.6" fill="#1f6fc4"/>
+  <circle cx="345.6" cy="170.7" r="2.6" fill="#1f6fc4"/>
+  <circle cx="360" cy="169.63" r="2.6" fill="#1f6fc4"/>
+  <circle cx="374.4" cy="193.04" r="2.6" fill="#1f6fc4"/>
+  <circle cx="388.8" cy="189.85" r="2.6" fill="#1f6fc4"/>
+  <circle cx="403.2" cy="187.72" r="2.6" fill="#1f6fc4"/>
+  <circle cx="417.6" cy="191.98" r="2.6" fill="#1f6fc4"/>
+  <circle cx="432" cy="194.1" r="2.6" fill="#1f6fc4"/>
+  <circle cx="446.4" cy="188.78" r="2.6" fill="#1f6fc4"/>
+  <circle cx="460.8" cy="190.91" r="2.6" fill="#1f6fc4"/>
+  <circle cx="475.2" cy="193.04" r="2.6" fill="#1f6fc4"/>
+  <circle cx="489.6" cy="189.85" r="2.6" fill="#1f6fc4"/>
+  <circle cx="504" cy="188.78" r="2.6" fill="#1f6fc4"/>
+  <circle cx="518.4" cy="193.04" r="2.6" fill="#1f6fc4"/>
+  <circle cx="532.8" cy="189.85" r="2.6" fill="#1f6fc4"/>
+  <circle cx="547.2" cy="187.72" r="2.6" fill="#1f6fc4"/>
+  <circle cx="561.6" cy="191.98" r="2.6" fill="#1f6fc4"/>
+  <circle cx="576" cy="194.1" r="2.6" fill="#1f6fc4"/>
+  <circle cx="590.4" cy="188.78" r="2.6" fill="#1f6fc4"/>
+  <circle cx="604.8" cy="190.91" r="2.6" fill="#1f6fc4"/>
+  <circle cx="619.2" cy="193.04" r="2.6" fill="#1f6fc4"/>
+  <circle cx="633.6" cy="189.85" r="2.6" fill="#1f6fc4"/>
+  <circle cx="648" cy="188.78" r="2.6" fill="#1f6fc4"/>
+  <circle cx="331.2" cy="144.1" r="7.1" fill="#fdfcfa" class="ok"/>
+  <circle cx="331.2" cy="144.1" r="5.5" fill="#c4571f"/>
+  <line x1="403.2" y1="190.91" x2="648" y2="190.91" stroke="#00876c" stroke-width="5" class="ok"/>
+  <polyline points="403.2,187.72 417.6,191.98 432,194.1 446.4,188.78 460.8,190.91 475.2,193.04 489.6,189.85 504,188.78 518.4,193.04 532.8,189.85 547.2,187.72 561.6,191.98 576,194.1 590.4,188.78 604.8,190.91 619.2,193.04 633.6,189.85 648,188.78" fill="none" stroke="#1f6fc4" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="213.12" y="197.3" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">block at rest:</text>
+  <text x="213.12" y="214.3" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">friction matches the pull</text>
+  <text x="331.2" y="112.1" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">peak, 1.86 N:</text>
+  <text x="331.2" y="129.1" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">about to slip</text>
+  <text x="518.4" y="218.91" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">sliding at steady speed: mean 1.42 N</text>
+</svg>

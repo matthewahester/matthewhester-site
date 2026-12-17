@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="t d">
+<title id="t">Only charged particles carry a current through water</title>
+<desc id="d">Three beakers at 0.100 mol per liter. Sodium chloride is all ions and conducts 10.7 mS/cm. Acetic acid is mostly molecules with a few ions and conducts 0.52 mS/cm. Sucrose is all molecules and conducts almost nothing.</desc>
+<rect x="0.5" y="0.5" width="679" height="419" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Only charged particles carry a current through water</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Three solutions, each 0.100 mol of substance per liter, at 25 °C</text>
+<rect x="34.0" y="100.0" width="176.0" height="128.0" fill="#dce8f0"/>
+<line x1="34.0" y1="100.0" x2="210.0" y2="100.0" stroke="#7ba6c0" stroke-width="1.4"/>
+<polyline points="28.0,77.0 34.0,83.0 34.0,228.0 210.0,228.0 210.0,83.0 216.0,77.0" fill="none" stroke="#6b6862" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122.0" y="254.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1c1b19" text-anchor="middle" font-weight="bold">Sodium chloride</text>
+<text x="122.0" y="273.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d" text-anchor="middle">strong electrolyte</text>
+<circle cx="60.0" cy="130.0" r="15.5" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="60.0" y="134.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Na<tspan dy="-4.68" font-size="11">+</tspan></text>
+<circle cx="100.0" cy="124.0" r="15.5" fill="#dfeee5" stroke="#2f6d49" stroke-width="1.4"/>
+<text x="100.0" y="128.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Cl<tspan dy="-4.68" font-size="11">−</tspan></text>
+<circle cx="142.0" cy="132.0" r="15.5" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="142.0" y="136.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Na<tspan dy="-4.68" font-size="11">+</tspan></text>
+<circle cx="184.0" cy="124.0" r="15.5" fill="#dfeee5" stroke="#2f6d49" stroke-width="1.4"/>
+<text x="184.0" y="128.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Cl<tspan dy="-4.68" font-size="11">−</tspan></text>
+<circle cx="58.0" cy="168.0" r="15.5" fill="#dfeee5" stroke="#2f6d49" stroke-width="1.4"/>
+<text x="58.0" y="172.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Cl<tspan dy="-4.68" font-size="11">−</tspan></text>
+<circle cx="98.0" cy="164.0" r="15.5" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="98.0" y="168.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Na<tspan dy="-4.68" font-size="11">+</tspan></text>
+<circle cx="140.0" cy="170.0" r="15.5" fill="#dfeee5" stroke="#2f6d49" stroke-width="1.4"/>
+<text x="140.0" y="174.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Cl<tspan dy="-4.68" font-size="11">−</tspan></text>
+<circle cx="182.0" cy="164.0" r="15.5" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="182.0" y="168.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Na<tspan dy="-4.68" font-size="11">+</tspan></text>
+<circle cx="62.0" cy="206.0" r="15.5" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="62.0" y="210.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Na<tspan dy="-4.68" font-size="11">+</tspan></text>
+<circle cx="102.0" cy="204.0" r="15.5" fill="#dfeee5" stroke="#2f6d49" stroke-width="1.4"/>
+<text x="102.0" y="208.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Cl<tspan dy="-4.68" font-size="11">−</tspan></text>
+<circle cx="144.0" cy="208.0" r="15.5" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="144.0" y="212.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Na<tspan dy="-4.68" font-size="11">+</tspan></text>
+<circle cx="184.0" cy="204.0" r="15.5" fill="#dfeee5" stroke="#2f6d49" stroke-width="1.4"/>
+<text x="184.0" y="208.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Cl<tspan dy="-4.68" font-size="11">−</tspan></text>
+<rect x="34.0" y="304.0" width="176.0" height="20.0" rx="0" fill="#f3f1ec"/>
+<rect x="34.0" y="304.0" width="176.0" height="20.0" rx="0" fill="#cf8560" stroke="#9a4524" stroke-width="1"/>
+<text x="122.0" y="345.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#9a4524" text-anchor="middle" font-weight="bold">10.7 mS/cm</text>
+<rect x="252.0" y="100.0" width="176.0" height="128.0" fill="#dce8f0"/>
+<line x1="252.0" y1="100.0" x2="428.0" y2="100.0" stroke="#7ba6c0" stroke-width="1.4"/>
+<polyline points="246.0,77.0 252.0,83.0 252.0,228.0 428.0,228.0 428.0,83.0 434.0,77.0" fill="none" stroke="#6b6862" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="340.0" y="254.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1c1b19" text-anchor="middle" font-weight="bold">Acetic acid</text>
+<text x="340.0" y="273.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d" text-anchor="middle">weak electrolyte</text>
+<rect x="263.0" y="120.0" width="30.0" height="20.0" rx="9" fill="#f3f1ec" stroke="#6b6862" stroke-width="1.2"/>
+<text x="278.0" y="134.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">HAc</text>
+<rect x="303.0" y="114.0" width="30.0" height="20.0" rx="9" fill="#f3f1ec" stroke="#6b6862" stroke-width="1.2"/>
+<text x="318.0" y="128.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">HAc</text>
+<rect x="345.0" y="122.0" width="30.0" height="20.0" rx="9" fill="#f3f1ec" stroke="#6b6862" stroke-width="1.2"/>
+<text x="360.0" y="136.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">HAc</text>
+<rect x="387.0" y="114.0" width="30.0" height="20.0" rx="9" fill="#f3f1ec" stroke="#6b6862" stroke-width="1.2"/>
+<text x="402.0" y="128.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">HAc</text>
+<rect x="261.0" y="158.0" width="30.0" height="20.0" rx="9" fill="#f3f1ec" stroke="#6b6862" stroke-width="1.2"/>
+<text x="276.0" y="172.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">HAc</text>
+<circle cx="316.0" cy="164.0" r="13.0" fill="#f6e4da" stroke="#9a4524" stroke-width="1.4"/>
+<text x="316.0" y="168.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">H<tspan dy="-4.68" font-size="11">+</tspan></text>
+<rect x="343.0" y="160.0" width="30.0" height="20.0" rx="9" fill="#f3f1ec" stroke="#6b6862" stroke-width="1.2"/>
+<text x="358.0" y="174.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">HAc</text>
+<rect x="385.0" y="154.0" width="30.0" height="20.0" rx="9" fill="#f3f1ec" stroke="#6b6862" stroke-width="1.2"/>
+<text x="400.0" y="168.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">HAc</text>
+<rect x="265.0" y="196.0" width="30.0" height="20.0" rx="9" fill="#f3f1ec" stroke="#6b6862" stroke-width="1.2"/>
+<text x="280.0" y="210.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">HAc</text>
+<rect x="305.0" y="194.0" width="30.0" height="20.0" rx="9" fill="#f3f1ec" stroke="#6b6862" stroke-width="1.2"/>
+<text x="320.0" y="208.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">HAc</text>
+<circle cx="362.0" cy="208.0" r="15.5" fill="#dfeee5" stroke="#2f6d49" stroke-width="1.4"/>
+<text x="362.0" y="212.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Ac<tspan dy="-4.68" font-size="11">−</tspan></text>
+<rect x="387.0" y="194.0" width="30.0" height="20.0" rx="9" fill="#f3f1ec" stroke="#6b6862" stroke-width="1.2"/>
+<text x="402.0" y="208.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">HAc</text>
+<rect x="252.0" y="304.0" width="176.0" height="20.0" rx="0" fill="#f3f1ec"/>
+<rect x="252.0" y="304.0" width="8.6" height="20.0" rx="0" fill="#cf8560" stroke="#9a4524" stroke-width="1"/>
+<text x="340.0" y="345.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#9a4524" text-anchor="middle" font-weight="bold">0.52 mS/cm</text>
+<rect x="470.0" y="100.0" width="176.0" height="128.0" fill="#dce8f0"/>
+<line x1="470.0" y1="100.0" x2="646.0" y2="100.0" stroke="#7ba6c0" stroke-width="1.4"/>
+<polyline points="464.0,77.0 470.0,83.0 470.0,228.0 646.0,228.0 646.0,83.0 652.0,77.0" fill="none" stroke="#6b6862" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="558.0" y="254.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1c1b19" text-anchor="middle" font-weight="bold">Sucrose</text>
+<text x="558.0" y="273.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d" text-anchor="middle">nonelectrolyte</text>
+<rect x="482.0" y="121.0" width="28.0" height="18.0" rx="8" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.2"/>
+<rect x="522.0" y="115.0" width="28.0" height="18.0" rx="8" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.2"/>
+<rect x="564.0" y="123.0" width="28.0" height="18.0" rx="8" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.2"/>
+<rect x="606.0" y="115.0" width="28.0" height="18.0" rx="8" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.2"/>
+<rect x="480.0" y="159.0" width="28.0" height="18.0" rx="8" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.2"/>
+<rect x="520.0" y="155.0" width="28.0" height="18.0" rx="8" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.2"/>
+<rect x="562.0" y="161.0" width="28.0" height="18.0" rx="8" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.2"/>
+<rect x="604.0" y="155.0" width="28.0" height="18.0" rx="8" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.2"/>
+<rect x="484.0" y="197.0" width="28.0" height="18.0" rx="8" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.2"/>
+<rect x="524.0" y="195.0" width="28.0" height="18.0" rx="8" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.2"/>
+<rect x="566.0" y="199.0" width="28.0" height="18.0" rx="8" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.2"/>
+<rect x="606.0" y="195.0" width="28.0" height="18.0" rx="8" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.2"/>
+<rect x="470.0" y="304.0" width="176.0" height="20.0" rx="0" fill="#f3f1ec"/>
+<text x="558.0" y="345.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#9a4524" text-anchor="middle" font-weight="bold">almost zero</text>
+<text x="34.0" y="297.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Conductivity</text>
+<text x="22.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">HAc stands for acetic acid, CH<tspan dy="2.86" font-size="11">3</tspan><tspan dy="-2.86">COOH, and Ac</tspan><tspan dy="-4.68" font-size="11">−</tspan><tspan dy="4.68"> for the acetate ion. At this concentration only about</tspan></text>
+<text x="22.0" y="403.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">1 molecule in 75 is ionized. The pictures show kinds of particle, not true proportions.</text>
+</svg>

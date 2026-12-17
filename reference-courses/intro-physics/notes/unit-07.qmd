@@ -1,0 +1,238 @@
+# Unit 7: Uniform Circular Motion, Banked Curves and Gravitation
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as Earth's mass and radius are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+Wet clothes press against the wall of a spinning washer. A freeway ramp leans into its curve. A blood sample spins for ten minutes and comes out in layers. The space station circles Earth every hour and a half with its engines off. Each of these objects moves at a steady speed, and yet each is accelerating. Toward what, and what is pushing?
+
+This unit answers four questions. Why does turning at a steady speed count as accelerating, and how large is that acceleration? What force supplies it in each case? Why are roads banked, and at what angle? And how does the gravity that drops an apple also hold the Moon in its orbit?
+
+### Why circles come right after straight lines
+
+Units 5 and 6 used net force mostly to change how *fast* something moves. A force can also change which *way* it moves, and that is where the laws of motion begin to reach beyond the workshop: to joints that swing, wheels that spin, and planets. No new law is needed. You will use the same free-body diagrams and the same second law, with one new fact about acceleration.
+
+The second half of the unit is a turning point in the history of science. Newton realized that the fall of an apple and the path of the Moon are the same event at two distances. One short equation joined the sky to the ground, and you can check it yourself with numbers from this page.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- explain why an object moving around a circle at constant speed is accelerating, and give the direction;
+- calculate a centripetal acceleration from speed and radius, or from period and radius;
+- identify which real force, or which part of one, points toward the center;
+- find the largest safe speed on a flat turn, and the angle at which a banked turn needs no friction;
+- use Newton's law of universal gravitation to find forces and accelerations near and far from a planet;
+- find the speed and the period of a satellite in a circular orbit;
+- explain why astronauts float although gravity is still pulling on them.
+
+## Words we will use carefully
+
+- **Uniform circular motion.** Motion around a circle at constant speed.
+- **Period, $T$.** The time for one full trip around. It has the same symbol as tension, so check which one a formula means.
+- **Centripetal acceleration, $a_c$.** The acceleration toward the center of an object moving in a circle. "Centripetal" means "center-seeking".
+- **Net inward force.** The sum of the forces toward the center, equal to $mv^2/r$. It is not an extra force. It is what the real forces add up to.
+- **Banked curve.** A curve whose surface is tilted toward the inside of the turn.
+- **Universal gravitation.** The attraction between any two masses, proportional to each mass and inversely proportional to the square of the distance between their centers.
+- **Gravitational constant, $G$.** The number $6.674 \times 10^{-11}$ N·m²/kg², the same everywhere. Do not confuse it with $g$, which is an acceleration and changes from place to place.
+- **Orbit.** The path of an object that moves around another under gravity alone.
+
+## Circular motion and its acceleration
+
+### Turning is accelerating
+
+Acceleration is the rate at which velocity changes, and velocity has a direction. If the direction changes, there is an acceleration, even when a speedometer would show a steady reading.
+
+![Velocities at two places on a circle, and the change between them](../assets/figures/unit-07/centripetal-acceleration.svg){fig-alt="Left: equal velocity arrows v1 and v2 along a circle at places 1 and 2. Right: the two arrows drawn from one place. The change in velocity, from the tip of v1 to the tip of v2, points toward the center."}
+
+In the figure an object passes place 1 and then place 2 at the same speed. Draw its two velocities from the same starting place and compare them. The arrow you must add to the first to get the second is the change in velocity, and it points toward the center of the circle. Take two places closer and closer together and the result becomes exact: at every instant, the acceleration of uniform circular motion points straight at the center.
+
+That direction makes sense when you think about what the object would do otherwise. With no net force it would go off along a straight line, the tangent to the circle. To follow the circle it has to keep being turned away from that line, and inward is the way to turn it.
+
+### How large is it?
+
+The size comes from similar triangles. In a short time $\Delta t$ the object moves a distance $v\,\Delta t$ around a circle of radius $r$. The triangle made by the two radius lines and the path has sides in the ratio $v\,\Delta t / r$. The triangle of velocities has the same angle, with sides in the ratio $\Delta v / v$. Setting the ratios equal and dividing by $\Delta t$ gives
+
+$$a_c = \frac{\Delta v}{\Delta t} = \frac{v^2}{r}.$$
+
+Check the units: (m²/s²)/m is m/s². Then read the formula. Twice the speed around the same circle needs four times the acceleration, because the object moves twice as far along the curve and has twice the velocity to turn. A tighter circle at the same speed needs more acceleration too.
+
+If you know the time for one trip rather than the speed, use the fact that the object covers a circumference in one period, so $v = 2\pi r/T$. Then
+
+$$a_c = \frac{4\pi^2 r}{T^2}.$$
+
+The two forms seem to disagree about the radius. In the first, a larger radius means less acceleration, and in the second it means more. Both are right, because they hold different things fixed. At the same *speed*, a wide circle is gentler. At the same *period*, such as two seats on one carousel, the outer seat moves faster and accelerates more.
+
+### What supplies the inward force
+
+By the second law, an object of mass $m$ moving in a circle must have a net force toward the center of size
+
+$$F_{\text{net, inward}} = \frac{mv^2}{r}.$$
+
+This is the place where extra arrows creep into diagrams. There is no separate "centripetal force" to be added to the weight, the normal force and the rest. The right side of the equation is $ma$. The left side must be filled by forces that have names and sources.
+
+| Object moving in a circle | What points toward the center |
+|---|---|
+| ball on a string | tension |
+| car on a flat curve | static friction from the road |
+| clothes in a spinning washer | normal force from the drum |
+| the Moon | Earth's gravity |
+
+Nor is there an outward force. When a car turns left, you seem to be thrown to the right against the door. Seen from the sidewalk, you were moving straight ahead and the car turned left underneath you. The door then pushes you to the left, toward the center, and you turn too. The only real sideways force on you points inward. In the washer, water leaves the clothes for the same reason. The drum's wall pushes the cloth inward, but at the holes nothing pushes the water, so it carries on in a straight line and out.
+
+## Turning on flat and banked roads
+
+### A flat turn depends on friction
+
+A car on a level curve has three forces on it: its weight, the normal force and static friction. The weight and the normal force balance, and neither points sideways. Friction has to do all the turning:
+
+$$f_s = \frac{mv^2}{r}.$$
+
+It is static friction, because the part of a rolling tire that touches the road is not slipping sideways. The most it can be is $\mu_s mg$, so there is a largest speed:
+
+$$\frac{mv^2}{r} \le \mu_s mg, \qquad\text{so}\qquad v_{\max} = \sqrt{\mu_s g r}.$$
+
+The mass cancels. A truck and a bicycle with the same tires on the same road have the same limit. The square root matters as well. If rain halves $\mu_s$, the limit falls by a factor of $\sqrt2$, to about 71 percent, and not to half.
+
+### A banked turn uses the road itself
+
+Tilt the road and the normal force tilts with it, because a normal force always points straight out of the surface. Part of it now points toward the center of the turn.
+
+![A car turning on a flat road and on a banked road](../assets/figures/unit-07/flat-and-banked.svg){fig-alt="A 1200 kg car from behind, turning left at 15.0 m/s on an 80.0 m circle. On a flat road friction of 3375 N points to the center. On a 16° bank the sideways part of the normal force is 3375 N, with no friction."}
+
+At one particular speed the tilted normal force does the whole job and no friction is needed. Find it with the second law, using axes that are level and upright. This is a place *not* to tilt them, because the acceleration is horizontal, toward the center of the circle:
+
+$$\text{upward: } N\cos\theta = mg, \qquad \text{toward the center: } N\sin\theta = \frac{mv^2}{r}.$$
+
+Divide the second equation by the first. The normal force and the mass both cancel:
+
+$$\tan\theta = \frac{v^2}{rg}.$$
+
+A faster road or a tighter curve needs a steeper bank. A car that goes faster than the design speed needs some friction pointing down the slope, and a slower one needs some pointing up it. A road sign at a curve tells you, in effect, what speed the engineers had in mind.
+
+Compare this with the block on a ramp in Unit 6. There the block accelerated along the slope and $N = mg\cos\theta$. Here the car accelerates horizontally, and $N = mg/\cos\theta$, which is *more* than its weight. The surface is tilted in both cases. What differs is the direction of the acceleration, and that is what should decide your axes.
+
+## Universal gravitation
+
+### One law for apples and moons
+
+Newton proposed that every two masses attract each other with a force
+
+$$F = \frac{G m_1 m_2}{r^2},$$
+
+where $r$ is the distance between their centers. The force is tiny unless at least one of the masses is enormous. Two 70 kg people standing 1 m apart attract each other with about $3 \times 10^{-7}$ N, less than the weight of a grain of sand. With Earth as one of the masses, the force is your weight.
+
+Set this force equal to $mg$ for an object at Earth's surface and the object's mass cancels:
+
+$$g = \frac{GM}{R^2} = \frac{(6.674\times10^{-11})(5.972\times10^{24})}{(6.371\times10^{6})^2} = 9.82\ \mathrm{m/s^2}.$$
+
+That is very close to the 9.80 m/s² we have been using. Most of the small difference comes from Earth's spin and its slightly flattened shape.
+
+![Acceleration due to gravity against distance from Earth's center](../assets/figures/unit-07/gravity-inverse-square.svg){fig-alt="Gravity against distance from Earth's center: 9.8 m/s² at the surface, 8.67 at the space station 408 km up, 2.45 at two Earth radii, 1.09 at three, and 0.22 at geostationary distance."}
+
+The distance in the formula is measured from Earth's *center*, not from the ground. Going up 408 km sounds like a long way, but it changes the distance from the center by only 6 percent, and gravity there is still 8.67 m/s², nearly 90 percent of its value here. To reduce it to a quarter you must double the distance from the center, which means climbing 6371 km.
+
+The Moon gives a test. It is about 60.3 Earth radii away, so Earth's gravity there should be $9.82/(60.3)^2 = 0.00270$ m/s². The Moon travels around a circle of radius $3.84\times10^8$ m in 27.3 days, so its centripetal acceleration is $4\pi^2 r/T^2 = 0.00272$ m/s². One number comes from falling apples and the other from watching the sky, and they agree to about one percent.
+
+### Orbits: falling without landing
+
+Throw a ball sideways and it falls to the ground some distance away. Throw it faster and it lands farther off. Since Earth is round, the ground curves away beneath the ball. Throw it fast enough and the ground falls away as quickly as the ball does.
+
+![Paths of an object launched sideways at four speeds above Earth](../assets/figures/unit-07/orbit-as-falling.svg){fig-alt="Four paths launched sideways a quarter of Earth's radius up. At 4.2, 5.7 and 6.4 km/s they meet the ground 31°, 56° and 94° around. At 7.1 km/s the path is a circle that never meets the ground."}
+
+That is an orbit. A satellite is a projectile that keeps missing the ground. No engine pushes it along, and none is needed. Gravity is the only force, it points toward the center, and it is exactly the inward force that the circle requires:
+
+$$\frac{GMm}{r^2} = \frac{mv^2}{r}, \qquad\text{so}\qquad v = \sqrt{\frac{GM}{r}}.$$
+
+The satellite's mass cancels, as masses have canceled all through this story. The speed depends only on the radius, and it is *lower* for a larger orbit. A higher satellite also has farther to go, so its period is longer on both counts.
+
+| Satellite | Height above the ground | Speed | Period |
+|---|---|---|---|
+| space station | 408 km | 7.67 km/s | 92.6 min |
+| navigation satellite | 20,200 km | 3.87 km/s | 12.0 h |
+| geostationary satellite | 35,800 km | 3.07 km/s | 23.9 h |
+| the Moon | 378,000 km | 1.02 km/s | 27.4 days |
+
+For the Moon the formula gives 27.4 days, slightly more than the 27.3 days we observe, because it leaves out the Moon's own mass.
+
+A geostationary satellite goes around in the time Earth takes to turn once, so it stays above one place on the equator. That is why a satellite dish can be bolted in position.
+
+## Worked example 1: how fast can a car take the curve?
+
+A freeway ramp follows a circle of radius 80.0 m. What is the largest speed at which a car can take it if the road is flat and $\mu_s = 0.60$? At what angle should the ramp be banked so that a car at 15.0 m/s needs no friction at all?
+
+**Step 1: the flat road.** Friction supplies the whole inward force, and at the largest speed it is at its limit:
+
+$$v_{\max} = \sqrt{\mu_s g r} = \sqrt{(0.60)(9.80)(80.0)} = 21.7\ \mathrm{m/s}.$$
+
+That is about 78 km/h.
+
+**Step 2: the acceleration at 15.0 m/s.**
+
+$$a_c = \frac{(15.0)^2}{80.0} = 2.81\ \mathrm{m/s^2}.$$
+
+For a 1200 kg car the inward force must be $mv^2/r = (1200)(15.0)^2/80.0 = 3375$ N.
+
+**Step 3: the bank angle.**
+
+$$\tan\theta = \frac{v^2}{rg} = \frac{(15.0)^2}{(80.0)(9.80)} = 0.287, \qquad \theta = 16.0^\circ.$$
+
+**Checking the result.** On the bank, $N = mg/\cos 16.0^\circ = 12{,}230$ N, and its sideways part is $(12{,}230)\sin 16.0^\circ = 3370$ N, which agrees with step 2 within rounding. Look at what the bank achieves. On the flat road a car at 15.0 m/s already uses nearly half of the available friction, since $2.81/9.80 = 0.29$ against a limit of 0.60. On ice, with $\mu_s = 0.10$, the flat curve would be safe only up to 8.9 m/s. The banked curve still turns a car at 15.0 m/s, because it is not relying on friction.
+
+## Worked example 2: how fast does the space station move?
+
+The station orbits 408 km above Earth's surface. Find its speed, its period and the acceleration of everything on board.
+
+**Step 1: find the radius of the orbit.** Measure from the center: $r = 6.371\times10^6 + 0.408\times10^6 = 6.779\times10^6$ m.
+
+**Step 2: find the speed.** With $GM = 3.986\times10^{14}$ m³/s²,
+
+$$v = \sqrt{\frac{GM}{r}} = \sqrt{\frac{3.986\times10^{14}}{6.779\times10^{6}}} = 7.67\times10^3\ \mathrm{m/s}.$$
+
+**Step 3: find the period.**
+
+$$T = \frac{2\pi r}{v} = \frac{2\pi(6.779\times10^6)}{7.67\times10^3} = 5.55\times10^3\ \mathrm{s} = 92.6\ \mathrm{min}.$$
+
+**Step 4: find the acceleration,** keeping one extra digit in the speed.
+
+$$a = \frac{v^2}{r} = \frac{(7.668\times10^3)^2}{6.779\times10^6} = 8.67\ \mathrm{m/s^2}.$$
+
+**Checking the result.** Gravity at that distance is $GM/r^2 = 8.67$ m/s², the same number. It has to be, since gravity is the only force. The crew see about 16 sunrises a day, because $24 \times 60/92.6 = 15.6$. The commonest slip in this kind of problem is to use the height of 408 km as $r$. That would give 31 km/s, which is faster than the speed needed to leave Earth altogether, and the size of the number is your warning.
+
+### The same reasoning in a new setting: a laboratory centrifuge
+
+A small centrifuge spins a sample tube so that the sample moves in a circle of radius 8.0 cm, 12,000 times a minute. How large is the acceleration?
+
+One turn takes $T = 60\ \mathrm{s}/12{,}000 = 0.00500$ s, so
+
+$$v = \frac{2\pi(0.080)}{0.00500} = 101\ \mathrm{m/s}, \qquad a_c = \frac{(100.5)^2}{0.080} = 1.26\times10^5\ \mathrm{m/s^2}.$$
+
+That is about 12,900 times $g$. What does it accomplish? To go around with the tube, each particle needs a large inward force, and the surrounding liquid has to supply it. For the dense particles, such as blood cells, the liquid cannot push hard enough. They follow straighter paths than the liquid does and so drift toward the outer end of the tube, while the less dense liquid is left nearer the center. Settling that would take hours under ordinary gravity takes minutes here. A car on a ramp and a tube in a centrifuge obey the same equation, and only the sizes are different.
+
+## A misreading to avoid
+
+Astronauts float around inside the space station, so it seems obvious that there is no gravity up there. But you calculated it: 8.67 m/s², nearly 90 percent of the value at your chair. If there were no gravity, the station would not go around Earth at all. It would leave along a straight line.
+
+The crew float for the same reason that the person in the falling elevator of Unit 5 had a scale reading of zero. The station and everyone in it are falling together, with the same acceleration. The floor of the station does not have to push up on them, because it is falling too. What we feel as weight is the push of the floor or the chair, not gravity itself. With no push there is no sensation of weight, although the force of gravity is nearly as large as ever.
+
+A better phrase than "zero gravity" is "free fall". You can have a moment of it at home. Step off a low wall with a backpack on. Until you land, the straps stop pressing on your shoulders.
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. Before you calculate, name the force that points toward the center.
+
+1. A child sits 3.00 m from the center of a carousel that turns once every 8.0 s. Find the child's speed and acceleration. The acceleration should be roughly a fifth of $g$. What supplies the inward force?
+2. A washing machine's drum has a radius of 0.25 m and spins 1200 times a minute. How many times $g$ is the acceleration at the wall? It should be about 400. Explain in your own words why the water leaves and the clothes stay.
+3. A car drives over the top of a round hill whose radius is 50.0 m. Draw the free-body diagram at the top. At what speed would the normal force drop to zero? It should be a little over 20 m/s. What would happen at a higher speed?
+4. A planet has twice Earth's mass and twice Earth's radius. Without finding any actual masses, work out the acceleration due to gravity at its surface as a fraction of $g$. Then say what a 65.0 kg person would weigh there.
+5. A satellite is moved from an orbit of radius $r$ to one of radius $4r$. By what factor does its speed change? By what factor does its period change? One of them should be a factor of eight.
+
+## Where to read more
+
+These notes are the reading for this unit. If the diagrams for turning cars are unclear, return to the five steps in [Unit 5](unit-05.qmd), and to the discussion of tilted axes in [Unit 6](unit-06.qmd), then explain to yourself why this unit did *not* tilt the axes on a banked road. The idea that a satellite is a projectile builds on the dropped and launched pair in [Unit 4](unit-04.qmd).
+
+## Where this goes next
+
+You can now predict motion from forces along lines, down slopes and around circles. Often, though, a question does not need the whole path. How fast is the cart at the bottom of the hill? How far does the car slide? [Unit 8](unit-08.qmd) introduces a second method, based on work and kinetic energy, that connects the start of a motion to its end and skips the middle. One of its first results will look back to this unit: when an object moves in a circle, a force that points toward the center changes its direction but never its speed.

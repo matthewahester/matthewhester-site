@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 424" width="680" height="424" role="img" aria-labelledby="t d">
+<title id="t">An ICE table, drawn as bars</title>
+<desc id="d">Bars for four gases at the start and at equilibrium. CO and H2O go from 0.060 M to 0.020 M, each losing 0.040. CO2 and H2 go from 0 to 0.040 M, each gaining 0.040. One change, x = 0.040, fixes all four.</desc>
+<rect x="0.5" y="0.5" width="679" height="423" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">An ICE table, drawn as bars</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">CO + H<tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86">O ⇌ CO</tspan><tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86"> + H</tspan><tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86">, starting from 0.060 M each of CO and H</tspan><tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86">O, with </tspan><tspan font-style="italic">K</tspan> = 4.0</text>
+<line x1="84.0" y1="318.0" x2="650.0" y2="318.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="318.0" x2="84.0" y2="318.0" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="322.6" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0</text>
+<line x1="84.0" y1="249.2" x2="650.0" y2="249.2" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="249.2" x2="84.0" y2="249.2" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="253.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0.020</text>
+<line x1="84.0" y1="180.4" x2="650.0" y2="180.4" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="180.4" x2="84.0" y2="180.4" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="185.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0.040</text>
+<line x1="84.0" y1="111.5" x2="650.0" y2="111.5" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="111.5" x2="84.0" y2="111.5" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="116.1" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0.060</text>
+<line x1="84.0" y1="318.0" x2="650.0" y2="318.0" stroke="#6b6862" stroke-width="1.3"/>
+<line x1="84.0" y1="84.0" x2="84.0" y2="318.0" stroke="#6b6862" stroke-width="1.3"/>
+<text x="33.5" y="201.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 33.5 201.0)">Concentration (M)</text>
+<rect x="101.0" y="111.5" width="44.0" height="206.5" rx="0" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.3"/>
+<rect x="168.9" y="249.2" width="44.0" height="68.8" rx="0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1.3"/>
+<line x1="190.9" y1="114.5" x2="190.9" y2="236.2" stroke="#9a4524" stroke-width="2.6"/>
+<polygon points="190.9,244.2 186.3,234.2 195.5,234.2" fill="#9a4524"/>
+<text x="190.9" y="102.9" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#9a4524" text-anchor="middle" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−<tspan font-style="italic">x</tspan></text>
+<text x="154.8" y="341.0" font-family="Arial, Helvetica, sans-serif" font-size="15.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">CO</text>
+<rect x="242.5" y="111.5" width="44.0" height="206.5" rx="0" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.3"/>
+<rect x="310.4" y="249.2" width="44.0" height="68.8" rx="0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1.3"/>
+<line x1="332.4" y1="114.5" x2="332.4" y2="236.2" stroke="#9a4524" stroke-width="2.6"/>
+<polygon points="332.4,244.2 327.8,234.2 337.0,234.2" fill="#9a4524"/>
+<text x="332.4" y="102.9" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#9a4524" text-anchor="middle" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">−<tspan font-style="italic">x</tspan></text>
+<text x="296.2" y="341.0" font-family="Arial, Helvetica, sans-serif" font-size="15.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">H<tspan dy="3.41" font-size="12.1">2</tspan><tspan dy="-3.41">O</tspan></text>
+<line x1="384.0" y1="317.0" x2="428.0" y2="317.0" stroke="#7d5a0e" stroke-width="2.4"/>
+<rect x="451.9" y="180.4" width="44.0" height="137.6" rx="0" fill="#d9b25a" stroke="#7d5a0e" stroke-width="1.3"/>
+<text x="473.9" y="170.4" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#9a4524" text-anchor="middle" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">+<tspan font-style="italic">x</tspan></text>
+<text x="437.8" y="341.0" font-family="Arial, Helvetica, sans-serif" font-size="15.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">CO<tspan dy="3.41" font-size="12.1">2</tspan></text>
+<line x1="525.5" y1="317.0" x2="569.5" y2="317.0" stroke="#7d5a0e" stroke-width="2.4"/>
+<rect x="593.4" y="180.4" width="44.0" height="137.6" rx="0" fill="#d9b25a" stroke="#7d5a0e" stroke-width="1.3"/>
+<text x="615.4" y="170.4" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#9a4524" text-anchor="middle" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">+<tspan font-style="italic">x</tspan></text>
+<text x="579.2" y="341.0" font-family="Arial, Helvetica, sans-serif" font-size="15.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">H<tspan dy="3.41" font-size="12.1">2</tspan></text>
+<text x="22.0" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold">Initial</text>
+<text x="154.8" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">0.060</text>
+<text x="296.2" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">0.060</text>
+<text x="437.8" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">0</text>
+<text x="579.2" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">0</text>
+<text x="22.0" y="383.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold">Change (<tspan font-style="italic">x</tspan>)</text>
+<text x="154.8" y="383.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#9a4524" text-anchor="middle">−0.040</text>
+<text x="296.2" y="383.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#9a4524" text-anchor="middle">−0.040</text>
+<text x="437.8" y="383.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#9a4524" text-anchor="middle">+0.040</text>
+<text x="579.2" y="383.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#9a4524" text-anchor="middle">+0.040</text>
+<text x="22.0" y="402.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold">Equilibrium</text>
+<text x="154.8" y="402.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">0.020</text>
+<text x="296.2" y="402.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">0.020</text>
+<text x="437.8" y="402.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">0.040</text>
+<text x="579.2" y="402.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">0.040</text>
+</svg>

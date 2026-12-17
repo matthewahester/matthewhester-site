@@ -1,0 +1,238 @@
+# Unit 2: Atoms, Ions, Nomenclature and Molar Mass
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The products and samples in them are invented for teaching. Atomic masses, isotope abundances and other constants are ordinary reference values, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+A bottle of chewable tablets prints two numbers, one above the other. *Calcium carbonate, 1250 mg. Calcium, 500 mg.* Both describe the same tablet and neither is a misprint. The first is the mass of a compound. The second is the mass of the calcium inside it.
+
+How does anyone get from one number to the other? You would need to know what "calcium carbonate" stands for, atom by atom, and how much each kind of atom weighs. You cannot see any of that by looking at a tablet, however closely. This unit supplies the missing pieces. It starts inside the atom, uses the periodic table to predict which ions form, turns names into formulas and back, and ends with the idea that lets a balance count atoms. By then the label will be something you can check for yourself.
+
+### Why chemists count by weighing
+
+Reactions happen particle by particle. One carbonate ion reacts with two hydrogen ions, and it makes no difference to either how many grams are in the beaker. So a chemist needs to know *how many* particles there are. Nobody can count them one at a time. A single drop of water holds more than 10^21^ molecules.
+
+A bank faces a small version of the same problem with coins and solves it by weighing the bag. If every coin of one kind has the same known mass, the mass of the bag gives the count. Atoms can be handled the same way, with a twist: each element's atoms have their own characteristic mass, so each element has its own exchange rate between mass and number. Those rates are printed on every periodic table, and this unit is about learning to read and use them.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- state the number of protons, neutrons and electrons in any atom or simple ion;
+- explain why most atomic masses on the periodic table are not close to whole numbers, and calculate an average atomic mass from isotope data;
+- use an element's place in the table to say whether it is a metal and to predict the charge of its common ion;
+- write the formula of an ionic compound from its ions, and name ionic compounds, binary molecular compounds and common acids;
+- explain what a mole is and use the Avogadro constant to count particles;
+- find the molar mass of a compound and use it to convert between mass, amount and number of particles.
+
+## Words we will use carefully
+
+- **Atomic number, $Z$.** The number of protons in the nucleus. It decides which element the atom is.
+- **Mass number, $A$.** The number of protons plus neutrons in one particular atom, always a whole number.
+- **Isotopes.** Atoms of one element that have different numbers of neutrons.
+- **Ion.** An atom or group of atoms with a net charge. A *cation* is positive and an *anion* is negative.
+- **Atomic mass unit, u.** One twelfth of the mass of a carbon-12 atom, about 1.661 × 10^−24^ g.
+- **Average atomic mass.** The mean mass of an element's atoms in a natural sample, weighted by how common each isotope is.
+- **Mole, mol.** An amount of substance containing 6.022 × 10^23^ particles.
+- **Molar mass.** The mass of one mole of a substance, in grams per mole.
+- **Formula unit.** The smallest whole-number set of ions that matches an ionic compound's formula.
+
+## What atoms are made of
+
+### Three particles and a tiny nucleus
+
+Three kinds of particle are enough for nearly all of chemistry:
+
+| Particle | Charge | Mass (u) | Where it is |
+|---|---|---|---|
+| proton | 1+ | 1.0073 | nucleus |
+| neutron | 0 | 1.0087 | nucleus |
+| electron | 1− | 0.00055 | around the nucleus |
+
+Protons and neutrons carry almost all of the mass, and electrons take up almost all of the space. If a magnesium atom were the size of a football stadium, its nucleus would be about the size of a peppercorn at midfield. The stands would hold twelve electrons, and the peppercorn would weigh thousands of times more than all of them together.
+
+The number of protons gives an element its identity. An atom with 12 protons is magnesium whatever else is true of it. Change the number of protons and you have changed the element, which no chemical reaction can do. The other two counts can vary. Change the number of neutrons and you have another isotope of the same element. Change the number of electrons and you have an ion.
+
+A symbol can carry all of this. In ${}^{25}_{12}\mathrm{Mg}$, the lower number is $Z = 12$ and the upper one is $A = 25$, so this atom has $25 - 12 = 13$ neutrons. A neutral atom also has 12 electrons. Since the symbol Mg already implies 12 protons, the lower number is often left out, and the same atom is written magnesium-25.
+
+### Isotopes and the average atomic mass
+
+Look up magnesium on a periodic table and you find 24.305. No atom has 0.305 of a neutron, so where does the number come from?
+
+![Mass spectrum of natural magnesium, with the average atomic mass marked](../assets/figures/unit-02/magnesium-isotopes.svg){fig-alt="Bar chart of natural magnesium by mass: magnesium-24 at 23.985 u, 78.99 percent of atoms; magnesium-25 at 24.986 u, 10.00 percent; magnesium-26 at 25.983 u, 11.01 percent. A dashed line marks the average, 24.305 u, where there is no bar."}
+
+A mass spectrometer sorts a sample's atoms by mass and counts each kind. For magnesium it finds three masses, and nearly four atoms in five belong to the lightest. The value on the periodic table is a *weighted* average: each isotope's mass is multiplied by the fraction of atoms that have it, and the products are added. The plain mean of the three masses is about 24.98 u, but the weighted average sits far to the left of that, because magnesium-24 is so much more common than the others. The first worked example does the arithmetic.
+
+The averages printed in the table come from samples found on Earth, where the isotopes of most elements are mixed in nearly constant proportions. That steadiness is what makes one printed value useful for a tablet, a rock or a leaf.
+
+### Ions: what changes and what does not
+
+Atoms of metals tend to lose electrons and atoms of many nonmetals tend to gain them. The nucleus takes no part.
+
+![Protons and electrons counted in two atoms and in the ions they form](../assets/figures/unit-02/ion-counts.svg){fig-alt="Bars counting protons and electrons. Sodium atom 11 and 11, charge 0. Sodium ion 11 and 10, charge 1+. Chlorine atom 17 and 17, charge 0. Chloride ion 17 and 18, charge 1−. Only the electron bars change length."}
+
+The figure counts the charged particles in two atoms and in the ions they form. Going from sodium to the sodium ion, the proton bar does not change and the electron bar shortens by one, which leaves one unbalanced positive charge. Going from chlorine to chloride, the electron bar grows by one. In every case
+
+$$\text{charge} = (\text{number of protons}) - (\text{number of electrons}).$$
+
+The sign often feels backward at first: *losing* electrons makes an ion positive. It helps to remember that an electron is negative, so giving one away is like canceling a debt.
+
+An ion can also be a group of atoms that stay bonded together and carry a charge as a unit, such as the nitrate ion in the stream of [Unit 1](unit-01.qmd). These *polyatomic ions* come up constantly, and seven are worth knowing by heart now:
+
+| Ion | Name | Ion | Name |
+|---|---|---|---|
+| NH~4~^+^ | ammonium | CO~3~^2−^ | carbonate |
+| OH^−^ | hydroxide | SO~4~^2−^ | sulfate |
+| NO~3~^−^ | nitrate | PO~4~^3−^ | phosphate |
+| HCO~3~^−^ | hydrogen carbonate | | |
+
+## How the periodic table is organized
+
+### Rows, columns and three kinds of element
+
+The table lists the elements in order of atomic number and starts a new row each time the chemical properties begin to repeat. A row is a *period*, and a column is a *group*. Elements in one group tend to behave alike, which is the point of the arrangement.
+
+![The periodic table sorted into metals, metalloids and nonmetals, with common ion charges](../assets/figures/unit-02/periodic-table-map.svg){fig-alt="Periodic table with symbols, shaded as metal, metalloid or nonmetal. Common ion charges head the main columns: 1+ for group 1, 2+ for group 2, 3+ for group 13, 3− for 15, 2− for 16, 1− for 17, none for 18. Groups 3 to 12 vary."}
+
+Most elements are metals, to the left and center: shiny, good conductors, inclined to lose electrons. The nonmetals sit at the upper right, along with hydrogen, which is placed over group 1 but is not a metal. A few metalloids lie along the border and have properties in between. Silicon, the base of most computer chips, is one of them.
+
+### Reading the usual ion from the column
+
+For the main groups, the charge of the common ion can be read from the column. Group 1 metals form 1+ ions, group 2 metals form 2+ ions, and aluminum forms 3+. Counting back from the other edge of the table, the halogens in group 17 form 1− ions, oxygen and sulfur form 2−, and nitrogen forms 3−. Noble gases rarely form ions at all. The reason for the pattern lies in how the electrons are arranged, which is the subject of [Unit 9](unit-09.qmd). For now it is enough to use it.
+
+The middle of the table is less predictable. Iron forms both Fe^2+^ and Fe^3+^, and copper forms both Cu^+^ and Cu^2+^. A name that just said "iron chloride" would be ambiguous, so the naming system has to say which ion is meant.
+
+## Writing formulas and names
+
+### Formulas from ions: the charges must balance
+
+An ionic compound is neutral overall, so its formula is the smallest set of ions whose charges add up to zero. Calcium is Ca^2+^ and chloride is Cl^−^, so it takes two chlorides to balance one calcium: CaCl~2~. Aluminum is Al^3+^ and sulfate is SO~4~^2−^. Two aluminums bring 6+ and three sulfates bring 6−, giving Al~2~(SO~4~)~3~. The parentheses show that the 3 applies to the whole sulfate ion.
+
+Calcium carbonate, the compound in the tablet, is the simplest kind: one Ca^2+^ balances one CO~3~^2−^, so the formula is CaCO~3~.
+
+### Choosing a naming system
+
+![A map for choosing the naming system from a formula](../assets/figures/unit-02/naming-map.svg){fig-alt="Naming map. A formula starting with a metal or ammonium is ionic: plain names if the metal has one ion, a Roman numeral if it has several. Otherwise it is molecular: an acid name if it starts with H in water, counting prefixes if not."}
+
+Two questions sort out almost every name in this course. If a formula begins with a metal, or with ammonium, the compound is ionic. Name the cation and then the anion. A one-element anion ends in *-ide*, as in chloride, oxide and nitride, and a polyatomic ion keeps its own name. There are no counting words, because the charges already fix the numbers: Na~2~SO~4~ is sodium sulfate, not "disodium sulfate."
+
+If the metal can form more than one ion, put its charge in Roman numerals. To find the charge, work back from the anion. In FeCl~3~, three chlorides bring 3−, so the iron must be Fe^3+^ and the compound is iron(III) chloride. In Cu~2~O, the one oxide brings 2−, shared between two copper ions, so this is copper(I) oxide.
+
+If a formula begins with a nonmetal, the compound is usually molecular, and here the numbers must be stated, since two nonmetals can combine in several ratios. The prefixes are *mono-*, *di-*, *tri-*, *tetra-*, *penta-* and *hexa-*. N~2~O~4~ is dinitrogen tetroxide. *Mono-* is dropped from the first element and kept on the second, so CO is carbon monoxide, and that one small prefix separates it from carbon dioxide.
+
+Finally, some compounds of hydrogen are acids when dissolved in water. Those without oxygen take *hydro-* and *-ic*, as in hydrochloric acid, HCl(*aq*). Those built from a polyatomic ion that ends in *-ate* change the ending to *-ic*: nitrate gives nitric acid, HNO~3~, and sulfate gives sulfuric acid, H~2~SO~4~. A few everyday names, such as water and ammonia, follow no system and are simply remembered.
+
+## Counting particles by weighing
+
+### The mole and the Avogadro constant
+
+Atomic masses are convenient in atomic mass units and hopeless in grams. The mole closes the gap. It is defined as a fixed number of particles, 6.022 × 10^23^ to four figures, chosen so that the numbers on the periodic table can be used twice: one atom of magnesium has an average mass of 24.305 u, and one mole of magnesium has a mass of 24.305 g. The number of particles per mole is the *Avogadro constant*:
+
+$$N_\mathrm{A} = 6.022 \times 10^{23}\ \mathrm{mol^{-1}}.$$
+
+It is a conversion factor like any other, between an amount in moles and a number of particles. It is also a very large one. A machine counting a billion atoms every second would need about 19 million years to count one mole.
+
+### Molar mass, the link to the balance
+
+The molar mass of a compound is the sum of the molar masses of its atoms, each taken as many times as it appears. For calcium carbonate:
+
+$$40.078 + 12.011 + 3(15.999) = 100.086\ \mathrm{g/mol}.$$
+
+Parentheses multiply everything inside them. Aluminum hydroxide, Al(OH)~3~, contains three oxygens and three hydrogens, and its molar mass is 78.003 g/mol.
+
+![Moles and particles in 10.0 g of four substances](../assets/figures/unit-02/ten-gram-samples.svg){fig-alt="Bar chart of amounts in 10.0 g samples: helium 2.50 mol, water 0.555 mol, sodium chloride 0.171 mol, sucrose 0.0292 mol. Particle counts run from 1.50 times 10 to the 24 for helium to 1.76 times 10 to the 22 for sucrose."}
+
+All four samples in the figure would read 10.0 g on a balance. Yet the helium holds more than 80 times as many particles as the sucrose, because each sucrose molecule is so much heavier than a helium atom. A balance reading on its own says nothing about the number of particles. Divide it by the molar mass and it does.
+
+That gives the pattern for every problem of this kind. Moles sit in the middle, with grams on one side and particles on the other:
+
+$$\text{mass} \ \xrightarrow{\ \div\ \text{molar mass}\ }\ \text{moles} \ \xrightarrow{\ \times\ N_\mathrm{A}\ }\ \text{number of particles}.$$
+
+## Worked example: the average atomic mass of magnesium
+
+A sample of magnesium contains three isotopes: 78.99% of its atoms have a mass of 23.985 u, 10.00% have 24.986 u, and 11.01% have 25.983 u. What is the average atomic mass?
+
+**Step 1: turn the percentages into fractions.** They are 0.7899, 0.1000 and 0.1101. They add up to 1.0000, so no isotope has been missed.
+
+**Step 2: multiply each mass by its fraction and add.**
+
+$$(0.7899)(23.985\ \mathrm{u}) + (0.1000)(24.986\ \mathrm{u}) + (0.1101)(25.983\ \mathrm{u})$$
+
+$$= 18.946\ \mathrm{u} + 2.499\ \mathrm{u} + 2.861\ \mathrm{u} = 24.306\ \mathrm{u}.$$
+
+Adding the unrounded products gives 24.305 u, a small reminder of why rounding waits until the end.
+
+**Checking the result.** The average has to fall between the lightest and the heaviest isotope, and it should lie close to the most common one. It does both. It also matches the periodic table, which is how the value in the table was obtained in the first place.
+
+## Worked example: what is in a 1250 mg calcium carbonate tablet?
+
+The label claims 1250 mg of calcium carbonate and 500 mg of calcium. Is it consistent, and how many calcium ions does one tablet hold?
+
+**Step 1: find the amount of compound.** The molar mass of CaCO~3~ is 100.086 g/mol, and 1250 mg is 1.250 g, so
+
+$$1.250\ \mathrm{g} \times \frac{1\ \mathrm{mol\ CaCO_3}}{100.086\ \mathrm{g}} = 0.012489\ \mathrm{mol\ CaCO_3}.$$
+
+**Step 2: go from moles of compound to moles of calcium.** The formula shows one calcium ion in each formula unit, so there is also 0.012489 mol of Ca^2+^. This step looks trivial here. It would not be for Ca~3~(PO~4~)~2~, where each mole of compound supplies three moles of calcium.
+
+**Step 3: find the mass of calcium.**
+
+$$0.012489\ \mathrm{mol} \times \frac{40.078\ \mathrm{g}}{1\ \mathrm{mol}} = 0.5005\ \mathrm{g} = 501\ \mathrm{mg}.$$
+
+The label is consistent, with the value rounded to 500 mg.
+
+**Step 4: count the ions.**
+
+$$0.012489\ \mathrm{mol} \times \frac{6.022 \times 10^{23}\ \text{ions}}{1\ \mathrm{mol}} = 7.52 \times 10^{21}\ \text{ions}.$$
+
+**Checking the result.** Calcium makes up 40.078 of every 100.086 g of the compound, close to 40%, and 40% of 1250 mg is 500 mg. The same fraction explains why the two numbers on the label keep the same ratio whatever the size of the tablet. A 750 mg tablet of calcium carbonate supplies about 300 mg of calcium.
+
+### The same reasoning in a new setting: fluoride in toothpaste
+
+A toothpaste lists its active ingredient as sodium fluoride, 0.243% by mass. How many fluoride ions are in a pea-sized dab of 0.25 g?
+
+Start again from mass and head for moles. The dab contains 0.25 g × 0.00243 = 6.08 × 10^−4^ g of NaF, whose molar mass is 22.990 + 18.998 = 41.988 g/mol. So
+
+$$6.08 \times 10^{-4}\ \mathrm{g} \times \frac{1\ \mathrm{mol}}{41.988\ \mathrm{g}} = 1.45 \times 10^{-5}\ \mathrm{mol\ NaF}.$$
+
+Each formula unit holds one fluoride ion, and
+
+$$1.45 \times 10^{-5}\ \mathrm{mol} \times 6.022 \times 10^{23}\ \mathrm{mol^{-1}} = 8.7 \times 10^{18}\ \text{fluoride ions}.$$
+
+The compound, the percentage and the purpose are all different from the tablet's, but the path is the same: grams, then moles, then ions, with the formula supplying the step from compound to ion. Nearly nine quintillion ions in a dab that weighs a quarter of a gram is also a fair reminder that a "trace" of something can still be an enormous number of particles.
+
+## A misreading to avoid
+
+The periodic table lists magnesium as 24.305 and chlorine as 35.45, and it is natural to picture every magnesium atom weighing 24.305 u. Not one does.
+
+Suppose a class has 20 students who are 18 years old and 5 who are 23. The mean age is 19, and no one in the room is 19. An average atomic mass works the same way. Every magnesium atom on Earth is close to 24, 25 or 26 u, and 24.305 describes the collection.
+
+Why does such a number work so well in calculations? Because any sample you can weigh contains so many atoms that the mix inside it is the natural mix. A milligram of magnesium holds more than 10^19^ atoms. Multiply the number of atoms by the average and you have the mass of the sample, even though you would be wrong about every atom in it. The average is exactly the right number for a crowd and the wrong one for an individual.
+
+One more warning of the same kind. A mole is a number of particles, not a mass. A mole of helium and a mole of sucrose contain equally many particles, but one has a mass of 4 g and the other 342 g.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. A periodic table is all you need.
+
+1. Iodine-131, used to treat thyroid disease, is given as the iodide ion, I^−^. Count its protons, neutrons and electrons. There should be more electrons than protons, and the neutrons should number in the seventies.
+2. Boron has two natural isotopes: 10.013 u (19.9% of atoms) and 11.009 u (80.1%). Before calculating, decide which whole number the average should be nearer to. Then find it and compare with the periodic table.
+3. Name each compound: K~2~CO~3~, Fe~2~O~3~, SO~3~, NH~4~NO~3~, PCl~5~, CuSO~4~. Two of them need Roman numerals, and two need prefixes.
+4. Write formulas for magnesium nitride, calcium phosphate, tin(IV) oxide and dinitrogen monoxide. For the ionic ones, check that the charges add up to zero.
+5. A cup of coffee contains 95 mg of caffeine, C~8~H~10~N~4~O~2~. Find the molar mass, which should be a little over 194 g/mol. Then find the number of caffeine molecules in the cup and the number of nitrogen atoms in them. The first count should be near 3 × 10^20^.
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 2.3, Atomic Structure and Symbolism](https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism), for isotopes, ions and average atomic mass;
+- [Section 2.5, The Periodic Table](https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table), and [Section 2.6, Ionic and Molecular Compounds](https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds), for groups and the ions they form;
+- [Section 2.7, Chemical Nomenclature](https://openstax.org/books/chemistry-2e/pages/2-7-chemical-nomenclature), for many more names;
+- [Section 3.1, Formula Mass and the Mole Concept](https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept), for moles and molar mass.
+
+The [resources page](../resources/index.qmd) lists the course's free materials, and the [syllabus page](../syllabus.qmd) gives an overview of the course.
+
+## Where this goes next
+
+You can now look at a mass and see a number of particles. [Unit 3](unit-03.qmd) puts that to work on reactions. When calcium carbonate meets stomach acid, the balanced equation says how many hydrogen ions each carbonate ion uses up, and the mole turns that statement about particles into one about grams. From there you can work out how much product a reaction can make, which ingredient will run out first, and how far a real reaction falls short of the ideal.

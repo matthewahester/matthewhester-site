@@ -1,0 +1,110 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+  - index.qmd
+  - syllabus.qmd
+  - schedule.qmd
+  - resources/*.qmd
+  - notes/*.qmd
+  - labs/*.qmd
+  - '!_state/'
+  resources:
+  - assets/
+  - downloads/
+lang: en
+website:
+  title: 'Introductory Physics I: Mechanics'
+  site-url: https://matthewhester.com/intro-physics/
+  navbar:
+    left:
+    - href: index.qmd
+      text: Home
+    - href: syllabus.qmd
+      text: Syllabus
+    - href: schedule.qmd
+      text: Schedule
+    background: dark
+    pinned: true
+  sidebar:
+    style: floating
+    contents:
+    - section: Notes
+      href: notes/index.qmd
+      contents:
+      - href: notes/index.qmd
+        text: Overview
+      - href: notes/unit-01.qmd
+        text: 1 — Measurement, Units, Estimation and Vectors
+      - href: notes/unit-02.qmd
+        text: 2 — Motion in One Dimension
+      - href: notes/unit-03.qmd
+        text: 3 — Constant-Acceleration Kinematics and Free Fall
+      - href: notes/unit-04.qmd
+        text: 4 — Two-Dimensional Motion and Projectiles
+      - href: notes/unit-05.qmd
+        text: 5 — Newton's Laws and Free-Body Diagrams
+      - href: notes/unit-06.qmd
+        text: 6 — Friction, Inclined Planes and Connected Systems
+      - href: notes/unit-07.qmd
+        text: 7 — Uniform Circular Motion, Banked Curves and Gravitation
+      - href: notes/unit-08.qmd
+        text: 8 — Work, Kinetic Energy and the Work-Energy Theorem
+      - href: notes/unit-09.qmd
+        text: 9 — Potential Energy, Conservation of Energy and Power
+      - href: notes/unit-10.qmd
+        text: 10 — Impulse, Linear Momentum and Collisions
+      - href: notes/unit-11.qmd
+        text: 11 — Rotational Kinematics, Torque and Rotational Dynamics
+      - href: notes/unit-12.qmd
+        text: 12 — Static Equilibrium, Rotational Energy and Angular Momentum
+      - href: notes/unit-13.qmd
+        text: 13 — Oscillations and Simple Harmonic Motion
+      - href: notes/unit-14.qmd
+        text: 14 — Mechanical Waves, Sound and Standing Waves
+      - href: notes/unit-15.qmd
+        text: 15 — Semester Review and Synthesis
+    - section: Labs
+      href: labs/index.qmd
+      contents:
+      - href: labs/index.qmd
+        text: Overview
+      - href: labs/unit-02.qmd
+        text: 'Lab 1: Cart on an Inclined Track'
+      - href: labs/unit-06.qmd
+        text: 'Lab 2: Static and Kinetic Friction on Surfaces'
+      - href: labs/unit-09.qmd
+        text: 'Lab 3: Spring Stretch and Energy Conservation'
+      - href: labs/unit-12.qmd
+        text: 'Lab 4: Rolling Disk and Hoop on a Ramp'
+      - href: labs/unit-13.qmd
+        text: 'Lab 5: Pendulum Period and Small-Angle Limits'
+    - section: Resources
+      href: resources/index.qmd
+      contents:
+      - href: resources/index.qmd
+        text: Overview
+    collapse-level: 2
+  page-footer:
+    left: '© 2027 Introductory Physics I: Mechanics'
+    center: '[Course Library · matthewhester.com](https://matthewhester.com/courses.html)'
+    right: Draft course site · Built with [Quarto](https://quarto.org)
+format:
+  html:
+    toc: true
+    toc-location: right
+    toc-expand: 2
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    html-math-method: mathml
+    css: styles/course_family_sections.css
+    theme: cosmo
+    fontsize: 1.05em
+    mainfont: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif
+    monofont: JetBrains Mono, Consolas, Menlo, monospace
+execute:
+  enabled: false
+  freeze: false
+  warning: false
+  message: false

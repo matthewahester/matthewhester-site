@@ -1,0 +1,222 @@
+# Unit 6: Gas Mixtures, Kinetic Molecular Theory and Real Gases
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The samples, tanks and readings in them are invented for teaching. Molar masses, vapor pressures, van der Waals constants and other constants are ordinary reference values, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+On the summit of Mount Everest the air is 21% oxygen. On a beach the air is 21% oxygen too. Yet most people who reach the summit breathe from a tank, and someone carried there suddenly from sea level would pass out within a few minutes.
+
+If the recipe of the air is the same, what has changed? The percentage turns out to be the wrong number to look at. What a pair of lungs responds to is the pressure of the oxygen by itself, and this unit is about how each gas in a mixture makes its own contribution. From there it goes down to the molecules, to see why gases behave as they do. Then it looks at the conditions under which they stop behaving.
+
+### Why a mixture leads to the molecules
+
+[Unit 5](unit-05.qmd) treated a gas as four numbers: pressure, volume, temperature and amount. That was enough for one pure gas at ordinary conditions. It leaves some questions open. How can two gases share a room without getting in each other's way? Why does a balloon filled with helium sag by the next morning while one filled with breath lasts for days? Why does a gas squeezed hard enough turn into a liquid, when the ideal gas law says nothing of the sort? All of these have their explanation in what the molecules are doing. A simple model of moving molecules accounts for the gas laws, and looking at where the model breaks down accounts for the exceptions.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- find the partial pressure of each gas in a mixture from its mole fraction, and the reverse;
+- correct for water vapor when a gas is collected over water;
+- state the assumptions of the kinetic molecular theory and use them to explain the gas laws;
+- read a distribution of molecular speeds, and predict how it changes with temperature and with molar mass;
+- compare the speeds and the rates of effusion of two gases;
+- say when a real gas departs from $PV = nRT$, in which direction, and why.
+
+## Words we will use carefully
+
+- **Partial pressure.** The pressure one gas in a mixture would exert if it filled the container alone.
+- **Mole fraction, $x$.** The moles of one component divided by the total moles. It has no units.
+- **Vapor pressure.** The pressure of the vapor that stands over a liquid in a closed space, once evaporation and condensation are in balance. It depends on the temperature.
+- **Kinetic molecular theory.** A model of a gas as tiny particles in constant random motion.
+- **Root-mean-square speed, $u_\mathrm{rms}$.** The speed of a molecule that has the average kinetic energy.
+- **Diffusion.** The gradual mixing of gases as their molecules wander.
+- **Effusion.** The escape of a gas through a hole so small that molecules pass through one at a time.
+- **Real gas.** Any actual gas, as opposed to the ideal gas of the equation.
+
+## Gases in company
+
+### Each gas presses as if the others were absent
+
+Molecules in a gas are so far apart that those of one kind hardly notice those of another. So each gas in a mixture obeys the ideal gas law on its own, and the total pressure is the sum of the separate contributions. This is *Dalton's law of partial pressures*:
+
+$$P_\mathrm{total} = P_\mathrm{A} + P_\mathrm{B} + P_\mathrm{C} + \cdots$$
+
+All the gases share one volume and one temperature, so each one's share of the pressure equals its share of the moles:
+
+$$P_\mathrm{A} = x_\mathrm{A}\,P_\mathrm{total}, \qquad x_\mathrm{A} = \frac{n_\mathrm{A}}{n_\mathrm{total}}.$$
+
+Now the Everest question can be settled with one multiplication. Oxygen makes up 0.2095 of the molecules in dry air at any height people can reach.
+
+![Partial pressures of oxygen, nitrogen and argon at four heights](../assets/figures/unit-06/partial-pressures.svg){fig-alt="Stacked bars of air pressure in torr. Oxygen is 21 percent of every bar: 159 torr at sea level, 119 torr in an airliner cabin, 102 torr in La Paz at 3.6 km and 49 torr on the summit of Everest. Totals are 760, 567, 487 and 236 torr."}
+
+At sea level its partial pressure is 0.2095 × 760 torr, or 159 torr. On the summit the total is only about 236 torr, and oxygen's share is 49 torr. Oxygen moves from the lungs into the blood because its pressure in the lungs is higher than its pressure in the blood, so a drop from 159 to 49 leaves very little push. The same figure explains why airliners are pressurized. The air outside at cruising height has an even lower oxygen pressure than the summit does.
+
+The rule also runs the other way. If a diver's tank at 10.0 atm holds 2.00 mol of helium for every 0.500 mol of oxygen, the mole fraction of oxygen is 0.500/2.50 = 0.200, and its partial pressure is 2.00 atm.
+
+### Collecting a gas over water
+
+A convenient way to trap the gas from a reaction is to let it bubble up into a tube full of water. The gas pushes the water out and fills the tube. But some water evaporates into the space, so what you have collected is a mixture.
+
+![Oxygen collected over water at 24.0 °C, and the vapor pressure of water](../assets/figures/unit-06/gas-over-water.svg){fig-alt="Left, an inverted tube of oxygen and water vapor over water; its total pressure, 748.0 torr, is 725.6 torr of oxygen plus 22.4 torr of water vapor. Right, the vapor pressure of water rising from 5 torr at 0 to 92 torr at 50 degrees Celsius."}
+
+The amount of water vapor depends only on the temperature, because evaporation and condensation come into balance at a definite pressure, the *vapor pressure* of water. At 24.0 °C it is 22.4 torr. If the gas in the tube is at the pressure of the room, 748.0 torr, then Dalton's law gives the part that belongs to the oxygen:
+
+$$P_{\mathrm{O_2}} = 748.0\ \mathrm{torr} - 22.4\ \mathrm{torr} = 725.6\ \mathrm{torr}.$$
+
+Leaving out the correction would overstate the oxygen by about 3% at this temperature. The curve in the figure climbs steeply, and at 50 °C the error would be about 14%.
+
+## What the molecules are doing
+
+### A model with five assumptions
+
+The *kinetic molecular theory* pictures a gas this way:
+
+1. the molecules are very small compared with the distances between them;
+2. they move constantly, at random, in straight lines until they hit something;
+3. they neither attract nor repel one another;
+4. when they collide, no kinetic energy is lost overall;
+5. their average kinetic energy is proportional to the kelvin temperature, and at a given temperature it is the same for every gas.
+
+The gas laws follow. Halve the volume and each molecule reaches a wall twice as often, so the pressure doubles, as Boyle found. Raise the temperature and the molecules strike harder and more often, so either the pressure rises or the walls move out, as Charles found. Dalton's law follows from the third assumption: if the molecules ignore one another, one gas cannot change what another one does.
+
+The fifth assumption does the most work. If a helium atom and a nitrogen molecule have the same average kinetic energy, $\tfrac{1}{2}mu^2$, the lighter one must be moving faster. Working it out gives the root-mean-square speed:
+
+$$u_\mathrm{rms} = \sqrt{\frac{3RT}{M}}.$$
+
+Take care with the units here. Speeds in meters per second need $R = 8.314$ J/(mol·K) and a molar mass in *kilograms* per mole. For nitrogen at 25 °C,
+
+$$u_\mathrm{rms} = \sqrt{\frac{3(8.314)(298.15)}{0.028014}} = 515\ \mathrm{m/s},$$
+
+which is faster than the speed of sound in air. For helium it is 1363 m/s.
+
+### Not all molecules move at the same speed
+
+An average hides a wide spread. Collisions constantly speed some molecules up and slow others down, and the result is a steady *distribution* of speeds, worked out by James Clerk Maxwell and Ludwig Boltzmann in the nineteenth century.
+
+![Maxwell-Boltzmann speed distributions, by temperature and by molar mass](../assets/figures/unit-06/molecular-speeds.svg){fig-alt="Two graphs of molecular speed. Left, nitrogen peaks near 420 m/s at 300 K; at 1000 K its curve is lower, wider and peaks near 770. Right, at 300 K carbon dioxide peaks near 340, nitrogen near 420 and helium near 1120 m/s."}
+
+Two patterns stand out. In the left-hand graph, heating nitrogen moves the peak to the right and flattens the curve. The flattening is forced on it. Every curve accounts for 100% of the molecules, so if the speeds spread over a wider range there must be fewer molecules at each one. In the right-hand graph the temperature is the same for all three gases, so the average kinetic energy is too, and the lightest gas has the fastest and most widely spread molecules.
+
+Look also at the far right of the curve for hot nitrogen. A small rise in temperature shifts the peak only slightly, but it can multiply the number of very fast molecules several times over. That detail will matter a great deal in [Unit 12](unit-12.qmd), where only the fast molecules have enough energy to react.
+
+### Why smells travel slowly and balloons go flat
+
+If nitrogen molecules move at 500 m/s, why does the smell of a spilled perfume take minutes to cross a room? Because no molecule gets far in a straight line. In ordinary air a molecule suffers billions of collisions each second and changes direction every time, so it staggers outward very slowly. This slow mixing is *diffusion*. In a real room, drafts usually carry a smell much faster than diffusion could.
+
+*Effusion* is simpler. When a hole is smaller than the usual distance between collisions, a molecule gets out only if it happens to fly straight at the hole, and fast molecules arrive there more often. The rate is therefore proportional to the speed, and so to $1/\sqrt{M}$. For two gases at the same temperature and pressure this gives *Graham's law*:
+
+$$\frac{\text{rate of A}}{\text{rate of B}} = \sqrt{\frac{M_\mathrm{B}}{M_\mathrm{A}}}.$$
+
+![Relative rates of effusion for six gases, with the inverse-square-root curve](../assets/figures/unit-06/effusion-rates.svg){fig-alt="Rate of effusion relative to nitrogen against molar mass, falling along a curve. Hydrogen 3.73, helium 2.65, methane 1.32, nitrogen 1.00, carbon dioxide 0.80 and sulfur hexafluoride 0.44."}
+
+Helium at 4.00 g/mol effuses $\sqrt{28.0/4.00}$ = 2.65 times as fast as nitrogen. The skin of a rubber balloon is not quite a set of pinholes, but helium's light, quick atoms do find their way out sooner than the molecules of the air would, and the balloon sags.
+
+## When the ideal picture fails
+
+### Crowding and stickiness
+
+Two of the five assumptions are not strictly true. Molecules do take up some room, and they do attract one another. At ordinary pressures neither matters much, since the molecules are so far apart. Squeeze a gas to hundreds of atmospheres and both begin to show.
+
+![The ratio PV/nRT against pressure for hydrogen, nitrogen and methane](../assets/figures/unit-06/real-gas-deviation.svg){fig-alt="PV over nRT against pressure up to 600 atm. An ideal gas stays at 1. Hydrogen rises above 1 throughout. Nitrogen dips slightly, then rises. Methane dips to 0.78 near 140 atm, then climbs past 1 near 305 atm."}
+
+For an ideal gas $PV/nRT$ is exactly 1 at any pressure. Methane first drops below 1. Its molecules attract one another, so each one is held back a little as it is about to strike the wall, and the pressure is lower than the ideal law predicts. At still higher pressures the curve turns and climbs above 1. By then the molecules themselves fill a sizable share of the container, and the space left for them to move in is smaller than $V$. Hydrogen molecules attract one another so weakly that at this temperature only the second effect shows.
+
+Johannes van der Waals put both corrections into one equation:
+
+$$\left(P + \frac{an^2}{V^2}\right)(V - nb) = nRT.$$
+
+The constant $b$ allows for the room the molecules take up, and $a$ for how strongly they attract. Each gas has its own pair, found by experiment. For methane they are $a = 2.25$ L^2^·atm/mol^2^ and $b = 0.0428$ L/mol.
+
+When can you trust the simple law? When the pressure is low and the temperature is well above the one at which the gas would turn to liquid. Low pressure keeps the molecules apart. High temperature keeps them moving too fast for attraction to matter. At 1 atm and room temperature, most common gases follow $PV = nRT$ to within 1%.
+
+## Worked example: testing a bottle of hydrogen peroxide
+
+Drugstore hydrogen peroxide is labeled 3% by mass. To check an old bottle, a student adds a catalyst to 8.40 g of the liquid, which breaks down all the peroxide:
+
+$$2\,\mathrm{H_2O_2}(aq) \longrightarrow 2\,\mathrm{H_2O}(l) + \mathrm{O_2}(g).$$
+
+The gas, collected over water at 24.0 °C, fills 94.6 mL when the pressure in the room is 748.0 torr. Is the bottle still good?
+
+**Step 1: find the pressure of the oxygen alone.** From the vapor pressure curve earlier in this unit, water vapor accounts for 22.4 torr, which leaves 725.6 torr, or
+
+$$725.6\ \mathrm{torr} \times \frac{1\ \mathrm{atm}}{760\ \mathrm{torr}} = 0.9547\ \mathrm{atm}.$$
+
+**Step 2: find the moles of oxygen.** Use liters and kelvins:
+
+$$n = \frac{PV}{RT} = \frac{(0.9547\ \mathrm{atm})(0.0946\ \mathrm{L})}{(0.08206)(297.15\ \mathrm{K})} = 3.704 \times 10^{-3}\ \mathrm{mol\ O_2}.$$
+
+**Step 3: cross the equation and find the mass of peroxide.**
+
+$$3.704 \times 10^{-3}\ \mathrm{mol\ O_2} \times \frac{2\ \mathrm{mol\ H_2O_2}}{1\ \mathrm{mol\ O_2}} \times \frac{34.014\ \mathrm{g}}{1\ \mathrm{mol}} = 0.252\ \mathrm{g\ H_2O_2}.$$
+
+**Step 4: compare with the sample.** 0.252 g out of 8.40 g is 3.00%. The bottle is as strong as its label.
+
+**Checking the result.** Using the full 748.0 torr would have given 3.09%. That looks harmless here, but it is the kind of error that always pushes the same way, so repeating the experiment would never reveal it. In the language of [Unit 1](unit-01.qmd), it would spoil the accuracy without touching the precision.
+
+## Worked example: how hard is the gas pressing in a fuel tank?
+
+Some city buses run on compressed natural gas, which is mostly methane. Suppose a 75.0 L tank is filled with 12.0 kg of methane at 25 °C. Compare the pressure from the ideal gas law with the one from the van der Waals equation.
+
+**Step 1: find the moles.** 12,000 g divided by 16.043 g/mol is 748 mol.
+
+**Step 2: use the ideal gas law.**
+
+$$P = \frac{nRT}{V} = \frac{(748)(0.08206)(298.15)}{75.0} = 244\ \mathrm{atm}.$$
+
+**Step 3: correct for the room the molecules take up.** The product $nb$ is 748 × 0.0428 = 32.0 L, leaving 43.0 L to move in:
+
+$$\frac{nRT}{V - nb} = \frac{(748)(0.08206)(298.15)}{43.0} = 426\ \mathrm{atm}.$$
+
+**Step 4: correct for attraction.** Subtract
+
+$$\frac{an^2}{V^2} = \frac{(2.25)(748)^2}{(75.0)^2} = 224\ \mathrm{atm},$$
+
+which leaves a pressure of about 202 atm.
+
+**Checking the result.** Each correction is close to the size of the whole ideal pressure, one upward and the other downward, and they partly cancel. The final pressure is 17% below the ideal value, which is the dip you can see in the figure. For the bus company this is good news: at a given pressure, the tank holds noticeably more fuel than the ideal gas law would promise.
+
+### The same reasoning in a new setting: how deep can a diver take enriched air?
+
+Scuba divers sometimes breathe air enriched to 32% oxygen. Oxygen itself becomes harmful when its partial pressure is too high, and diving agencies commonly set a limit of 1.40 atm. Water adds about 1 atm of pressure for every 10 m of depth, on top of the 1 atm of air at the surface. What depth does the limit allow?
+
+This is the Everest calculation turned around. There the total pressure was known and you wanted the partial pressure. Here the partial pressure is fixed by the limit, and you want the total:
+
+$$P_\mathrm{total} = \frac{P_{\mathrm{O_2}}}{x_{\mathrm{O_2}}} = \frac{1.40\ \mathrm{atm}}{0.32} = 4.4\ \mathrm{atm}.$$
+
+The air above the sea supplies 1 atm, and the water has to supply the other 3.4, which puts the limit at about 34 m. A climber short of oxygen and a diver with too much of it are living with the same equation. (Real dives are planned with an agency's tables and a trained instructor, not with a sentence from a chemistry course.)
+
+## A misreading to avoid
+
+When a gas is heated at constant pressure, it takes up more space. It is tempting to picture each molecule swelling, like popcorn. The molecules stay the same size.
+
+What changes is how fast they move and how far apart they are. If the volume of a balloon doubles, its molecules take up only half as large a share of it as before, and that share was tiny to begin with. At room conditions a mole of nitrogen occupies about 24 L, and the molecules themselves would fit into roughly 0.04 L of that, less than a fifth of one percent. Everything else is empty space. Heating a gas makes more empty space.
+
+The same mistake turns up with metals and liquids, and it is wrong there as well. A heated steel bridge grows longer because its atoms vibrate through a wider range and sit slightly farther apart. Neither the atoms in the bridge nor the molecules in the balloon have changed in size, and their mass has not changed either.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. Say which assumption or law you are using before you calculate.
+
+1. A tank for a deep dive holds 3.60 mol of helium, 0.90 mol of nitrogen and 0.50 mol of oxygen at a total pressure of 120. atm. Find the partial pressure of each gas. The three should add up to 120. atm.
+2. Magnesium reacts with hydrochloric acid to give hydrogen. The gas is collected over water at 22.0 °C, where the vapor pressure of water is 19.8 torr. It fills 48.6 mL at a total pressure of 752.0 torr. What mass of magnesium reacted? Expect a little under 50 mg.
+3. Water vapor and carbon dioxide both leave your lungs at the same temperature. Which molecules move faster on average, and by what factor? The factor should be between 1.5 and 1.6.
+4. An unknown gas effuses 0.462 times as fast as nitrogen under the same conditions. Find its molar mass and suggest what it could be. Look among the noble gases.
+5. Rank these samples of carbon dioxide from most nearly ideal to least: 1 atm and 100 °C; 50 atm and 100 °C; 50 atm and 0 °C. Explain the order twice, once in terms of crowding and once in terms of attraction.
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 9.3, Stoichiometry of Gaseous Substances, Mixtures, and Reactions](https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions), for partial pressures and collection over water;
+- [Section 9.4, Effusion and Diffusion of Gases](https://openstax.org/books/chemistry-2e/pages/9-4-effusion-and-diffusion-of-gases);
+- [Section 9.5, The Kinetic-Molecular Theory](https://openstax.org/books/chemistry-2e/pages/9-5-the-kinetic-molecular-theory), for speeds and their distribution;
+- [Section 9.6, Non-Ideal Gas Behavior](https://openstax.org/books/chemistry-2e/pages/9-6-non-ideal-gas-behavior), for the van der Waals equation.
+
+The [resources page](../resources/index.qmd) lists the course's free materials.
+
+## Where this goes next
+
+Temperature now has a meaning at the scale of molecules: it measures their average kinetic energy. That raises the next question. When something hot warms something cold, energy moves from one to the other. How much moves, and how can you measure it? [Unit 7](unit-07.qmd) takes up heat, and shows how two foam cups and a thermometer can weigh the energy of a chemical change.

@@ -1,0 +1,216 @@
+# Unit 10: Impulse, Linear Momentum and Collisions
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as the free-fall acceleration are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+Jump off a low wall with your knees locked and the landing hurts. Bend your knees and it does not, although you were moving just as fast. A tennis ball meets a racket for a few thousandths of a second and leaves at highway speed. A small car and a heavy van collide, and an investigator works out from the wreckage how fast the car must have been going. What do these have in common?
+
+This unit answers four questions. How does a force that lasts only a moment change a motion? Why can you make a landing softer by making it longer? What stays the same when two objects collide, however violently? And why does kinetic energy sometimes survive a collision and sometimes not?
+
+### Why collisions need their own idea
+
+Newton's second law still holds during a collision, but it is hard to use directly. The forces are enormous, they change in thousandths of a second, and nobody can list them. Energy does not settle the matter either, because an unknown share of it goes into bending, heating and noise.
+
+What saves us is the third law. While two objects push on each other, the two forces are equal and opposite at every instant, whatever their size. That simple fact leads to a quantity that the collision cannot change. It is called momentum, and with it you can connect the moment before a crash with the moment after and never ask what happened in between. The same quantity explains rockets, recoil, and the way a squid swims.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- calculate momentum, with its direction, and the impulse of a force;
+- find an impulse from the area under a force-time graph;
+- explain how a longer stopping time reduces the average force;
+- decide when the total momentum of a system is conserved;
+- solve one-dimensional collisions, with careful signs;
+- tell elastic, inelastic and completely inelastic collisions apart by their kinetic energy;
+- find the center of mass of two objects and describe its motion.
+
+## Words we will use carefully
+
+- **Momentum, $\vec{p}$.** Mass times velocity, $\vec{p} = m\vec{v}$, in kg·m/s. It is a vector and points the way the object moves.
+- **Impulse, $\vec{J}$.** The effect of a force acting for a time: average force times time, or the area under a force-time graph. Its unit is N·s, which is the same as kg·m/s.
+- **System.** The set of objects you decide to follow together.
+- **Internal force.** A force between two objects inside the system. **External forces** come from outside it.
+- **Isolated system.** A system whose net external force is zero, or too small to matter during the time you are studying.
+- **Elastic collision.** A collision in which the total kinetic energy is the same before and after.
+- **Inelastic collision.** A collision in which some kinetic energy turns into other forms. In a **completely inelastic** collision the objects stick together.
+- **Center of mass.** The average position of the mass in a system, weighted by how much mass is where.
+
+## Impulse and momentum
+
+### The second law over a stretch of time
+
+In Unit 8 we multiplied the second law by a distance and found energy. Now multiply it by a time. Since $a = \Delta v/\Delta t$,
+
+$$F_{\text{net}}\,\Delta t = m\,\Delta v = mv_{\text{final}} - mv_{\text{initial}}.$$
+
+The right side is the change in the quantity $mv$, which we call momentum. The left side is the impulse. So **the impulse of the net force on an object equals the change in its momentum**:
+
+$$\vec{J} = \vec{F}_{\text{av}}\,\Delta t = \Delta\vec{p}.$$
+
+A force acting over a *distance* changes kinetic energy. The same force acting over a *time* changes momentum. Both are ways of adding up the effect of a force, and they give different information. Momentum keeps the direction, while kinetic energy throws it away.
+
+Direction matters more here than anywhere else in this unit. A ball that hits a wall at 10 m/s and bounces straight back at 10 m/s has the same kinetic energy as before. Its momentum has changed from $+10m$ to $-10m$, a change of $-20m$, not zero. Choose a positive direction and write the signs.
+
+### The area under a force-time graph
+
+When a force changes during the contact, cut the time into short strips, as you did for work, and add the areas. The impulse is the area under the graph of force against time.
+
+![Net force against time for a stiff and a soft landing](../assets/figures/unit-10/impulse-area.svg){fig-alt="Net force against time for a 65.0 kg person landing at 3.50 m/s. Stiff legs: a tall peak lasting 0.050 s, average 4.55 kN. Bent knees: a low hump lasting 0.25 s, average 0.91 kN. Each area is 228 N·s."}
+
+The figure compares two landings by the same person from the same wall. Both start at 3.50 m/s and end at rest, so both have the same change in momentum, $(65.0)(3.50) = 228$ kg·m/s, and the two areas are equal. With stiff legs the area is squeezed into 0.050 s and the force must be high. With bent knees it is spread over 0.25 s, and the average force is one fifth as large.
+
+You cannot choose the impulse. The fall has already fixed it. You can choose the time. Airbags, helmet linings, climbing ropes that stretch, sand under playground equipment and the bend in your knees all work by the same trade: more time, less force. Unit 8 told the same story with distance. A longer stop means a smaller force whichever way you count it.
+
+## Conservation of momentum
+
+### Why the total does not change
+
+Let a car run into a van. While they touch, the car pushes on the van and the van pushes back on the car. By the third law those forces are equal and opposite at every instant, however complicated they are.
+
+![Forces on a car and a van during their collision](../assets/figures/unit-10/equal-opposite-impulses.svg){fig-alt="Force against time during 0.12 s of contact. The force of the car on the van is positive; the force of the van on the car is its mirror image. The impulses are +8640 and −8640 N·s."}
+
+Equal and opposite forces that act for the same time give equal and opposite impulses. Whatever momentum the van gains, the car loses exactly. The total for the two together does not change. This holds for any two objects, and for any number:
+
+$$\vec{p}_{1i} + \vec{p}_{2i} = \vec{p}_{1f} + \vec{p}_{2f} \qquad\text{when the net external force is zero.}$$
+
+The condition is important. Momentum is conserved for a *system*, when nothing outside the system pushes on it with a net force. Internal forces, however large, only pass momentum from one member to another.
+
+Road friction on a crashing car is an external force, so strictly the condition fails. But the collision is over in a tenth of a second. In that time friction's impulse is tiny beside the impulse of the crash, so we may compare the moments just before and just after as if the system were isolated. Wait a few seconds longer and friction will have taken all the momentum away. Saying "just before" and "just after" is part of the method.
+
+### Three kinds of ending
+
+Momentum conservation alone does not decide what happens after a collision. A 2.00 kg cart moving at 3.00 m/s can meet a 1.00 kg cart at rest and the pair can end in many ways, all with the same total momentum.
+
+![One collision between two carts with three possible results](../assets/figures/unit-10/collision-outcomes.svg){fig-alt="A 2.00 kg cart at 3.00 m/s meets a 1.00 kg cart at rest. Elastic: 1.00 and 4.00 m/s, 9.00 J. Partly inelastic: 1.50 and 3.00 m/s, 6.75 J. Stuck together: 2.00 m/s, 6.00 J. Momentum is 6.00 each time."}
+
+- **Elastic.** The kinetic energy afterward is the same as before, 9.00 J. Carts with magnets that repel each other come very close to this, and so do billiard balls.
+- **Partly inelastic.** Some kinetic energy has become thermal energy, sound or a dent. Most everyday collisions are of this kind.
+- **Completely inelastic.** The objects stick and move together. This ending loses the most kinetic energy that momentum conservation allows. Here 3.00 J is gone.
+
+Why not more? Because the total momentum is 6.00 kg·m/s and has to stay so, the pair cannot come to rest. They must keep moving at 2.00 m/s, and that motion takes 6.00 J.
+
+For an elastic collision in one dimension there is a convenient second fact: the objects separate as fast as they approached. Before, the first cart gained on the second at 3.00 m/s. Afterward the second pulls away at $4.00 - 1.00 = 3.00$ m/s. That rule, along with momentum, is enough to solve any elastic collision on a line without writing squares.
+
+### A procedure for collisions
+
+1. Sketch *before* and *after*, with arrows and labels. Choose the positive direction.
+2. Decide what the system is, and check that outside forces can be ignored while the objects touch.
+3. Write the total momentum before and after, with signs, and set them equal.
+4. If the objects stick, they share one final velocity. If the collision is elastic, add the relative-speed rule. Otherwise you need one more measurement.
+5. Compare the kinetic energies. The total can stay the same or fall. It can rise only if something such as a spring or an explosion released stored energy.
+
+### Which law for which stage?
+
+An arrow of mass 0.0300 kg leaves the bow of Unit 8 at 56.1 m/s and sticks in a soft target of mass 2.97 kg that hangs at rest from long cords. The target swings back. How high does it rise?
+
+It is tempting to write one equation: kinetic energy of the arrow equals potential energy of the target. That gives a rise of 1.6 m, which is absurd for such a light blow, and the reason is worth finding. The motion has two stages, and a different quantity is conserved in each.
+
+*The impact.* The arrow tears into the target, so kinetic energy is not conserved. Momentum is:
+
+$$(0.0300)(56.1) = (3.00)\,v, \qquad v = 0.561\ \mathrm{m/s}.$$
+
+*The swing.* Now the cords pull from outside, so momentum is not conserved. Mechanical energy is:
+
+$$\tfrac12 v^2 = gh, \qquad h = \frac{(0.561)^2}{2(9.80)} = 0.016\ \mathrm{m}.$$
+
+The target rises 1.6 cm. The kinetic energy dropped from 47.2 J to 0.47 J in the impact, so 99 percent of it went into the target as thermal energy and torn straw. The single equation was wrong by a factor of one hundred because it skipped that stage. Run backward, the same two steps let you find the speed of an arrow with nothing but a scale and a ruler.
+
+## The center of mass
+
+### One place that moves simply
+
+For two objects on a line, the center of mass is at
+
+$$x_{\text{cm}} = \frac{m_1x_1 + m_2x_2}{m_1 + m_2}.$$
+
+It is an average position that leans toward the heavier object. For a 2.00 kg cart at 0 and a 1.00 kg cart at 6.0 m, it is at $(0 + 6.0)/3.00 = 2.0$ m, a third of the way from the heavier cart.
+
+Divide the total momentum by the total mass and you get the velocity of that place:
+
+$$v_{\text{cm}} = \frac{m_1v_1 + m_2v_2}{m_1 + m_2}.$$
+
+If the total momentum does not change, then neither does $v_{\text{cm}}$. The center of mass moves at a steady velocity right through the collision.
+
+![Positions of two carts and of their center of mass through a collision](../assets/figures/unit-10/center-of-mass.svg){fig-alt="Position against time for the elastic collision at 2.0 s. The 2.00 kg cart slows from 3.00 to 1.00 m/s and the 1.00 kg cart goes from rest to 4.00 m/s. The center of mass keeps to one straight line at 2.00 m/s."}
+
+Each cart's line has a sharp bend at the collision. The dashed line has none. For the three endings in the previous figure the dashed line would be identical.
+
+The result is more general. The center of mass of any system moves as though all the mass were there and only the external forces acted. A diver can twist and fold in the air in any way they like, but the diver's center of mass follows a plain parabola from the board to the water. That is why, back in Unit 4, we could treat a long jumper as a single particle without apology.
+
+## Worked example 1: a tennis ball meets a racket
+
+A tennis ball of mass 0.0580 kg arrives at 30.0 m/s and leaves the racket at 38.0 m/s in the opposite direction. The contact lasts 5.00 ms. Find the impulse on the ball and the average force on it.
+
+**Step 1: choose a positive direction.** Let the direction in which the ball *leaves* be positive. Then $v_i = -30.0$ m/s and $v_f = +38.0$ m/s.
+
+**Step 2: find the change in momentum.**
+
+$$\Delta p = m(v_f - v_i) = (0.0580)\left(38.0 - (-30.0)\right) = (0.0580)(68.0) = 3.94\ \mathrm{kg \cdot m/s}.$$
+
+That is the impulse, $J = 3.94$ N·s, in the direction in which the ball leaves.
+
+**Step 3: find the average force.**
+
+$$F_{\text{av}} = \frac{J}{\Delta t} = \frac{3.944}{0.00500} = 789\ \mathrm{N}.$$
+
+**Checking the result.** The ball weighs 0.57 N, so the racket pushes with well over a thousand times its weight. That is why we can ignore gravity during the hit. The commonest slip is in step 2. If you subtract the sizes and get $38.0 - 30.0 = 8.0$ m/s, the force comes out as 93 N, which is far too small. The racket has to stop the ball *and* send it back, and the minus sign on the first velocity is what counts both jobs. By the third law the ball pushes back on the racket with 789 N as well, and the player's arm feels it.
+
+## Worked example 2: a car runs into a parked van
+
+A 1200 kg car moving at 12.0 m/s runs into an 1800 kg van standing at rest with its brakes off. The two lock together. How fast do they move just after the collision? How much kinetic energy disappears? How does the collision feel to the people in each vehicle, if it lasts 0.120 s?
+
+**Step 1: the system.** Car and van together. During 0.120 s the road's friction is negligible beside the forces of the crash.
+
+**Step 2: conserve momentum.** Let the car's direction be positive.
+
+$$(1200)(12.0) + 0 = (1200 + 1800)\,v, \qquad v = \frac{14{,}400}{3000} = 4.80\ \mathrm{m/s}.$$
+
+**Step 3: compare kinetic energies.**
+
+$$K_i = \tfrac12(1200)(12.0)^2 = 86.4\ \mathrm{kJ}, \qquad K_f = \tfrac12(3000)(4.80)^2 = 34.6\ \mathrm{kJ}.$$
+
+So 51.8 kJ, or 60 percent, has gone into bending metal, heat and sound.
+
+**Step 4: look at each vehicle.** The car's velocity changed by $4.80 - 12.0 = -7.20$ m/s and the van's by $+4.80$ m/s. Over 0.120 s the average accelerations are $-60$ m/s² for the car and $+40$ m/s² for the van.
+
+**Checking the result.** The final speed lies between 0 and 12.0 m/s, and it is less than half of 12.0 because the van is the heavier of the two. Check the impulses as well: $(1200)(-7.20) = -8640$ N·s for the car and $(1800)(+4.80) = +8640$ N·s for the van, equal and opposite as the third law demands. The average force on each was $8640/0.120 = 72$ kN. The *forces* were the same size. The car's passengers were treated more roughly because the car has less mass, and so a larger acceleration.
+
+### The same reasoning in a new setting: the recoil of a heartbeat
+
+With each beat, a resting heart throws about 70 mL of blood, close to 0.074 kg, toward the head at about 1 m/s. If you were lying on a table that could slide without friction, what would happen to the rest of you?
+
+You and your blood are the system, and nothing outside pushes along the table, so the total momentum stays zero. While the blood moves toward your head, a 70 kg body must move toward the feet:
+
+$$(0.074)(1) + (70)\,v = 0, \qquad v \approx -0.001\ \mathrm{m/s}.$$
+
+That is about a millimeter per second, for about a tenth of a second, so the body shifts by roughly 0.1 mm. A moment later the blood turns around the great arch of the aorta and the body is pushed back. The movement is tiny, but it is real and it can be measured. In the 1930s the physician Isaac Starr built an instrument that could record it, and the recording is called a ballistocardiogram. Today a sensor in a chair or a bathroom scale can pick up the same signal. It is the recoil of a cannon, scaled down to a heartbeat.
+
+## A misreading to avoid
+
+After a collision between a truck and a small car, the car is usually in much worse shape, and people conclude that the truck hit the car harder than the car hit the truck. The damage seems to prove it.
+
+The third law says otherwise, and it makes no exception for trucks. At every instant the force of the truck on the car equals the force of the car on the truck. What differs is the *effect*. Divide the same force by a small mass and you get a large acceleration. Divide it by a large mass and you get a small one. The car's velocity changes more, its passengers are thrown about more, and its lighter frame may crumple more. All of that is compatible with equal forces.
+
+Say the two ideas in separate sentences: "The forces are equal. The accelerations are not." When a problem asks who was pushed harder, the third law settles it without any numbers. When it asks who was hurt more, look at mass, at acceleration and at how the vehicles are built.
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. Write your positive direction first.
+
+1. Two skaters, with masses of 50.0 kg and 75.0 kg, stand facing each other at rest and push off. The lighter one moves away at 3.00 m/s. Find the velocity of the other. Then find the total kinetic energy before and after. It went from zero to several hundred joules. Where did it come from?
+2. A 0.145 kg baseball moving at 40.0 m/s is caught. Find the average force on the glove if the ball stops in 0.0100 s. It should be a bit less than 600 N. Compare this with the glove in [Unit 8](unit-08.qmd), and explain why time and distance lead to the same conclusion.
+3. A 3.00 kg cart moving right at 2.00 m/s meets a 1.00 kg cart moving left at 4.00 m/s, and they stick. Find their final velocity. It should be small and to the right. What fraction of the kinetic energy is gone?
+4. A 2.00 kg cart moving at 3.00 m/s collides elastically with another 2.00 kg cart at rest. Use momentum and the relative-speed rule to find both final velocities. What is special about equal masses?
+5. An 80 kg person stands at one end of a 120 kg raft that is 4.0 m long and floats at rest on still water. The person walks to the other end. Which way does the raft move? What can you say about the center of mass of the person and the raft, if the water's drag is ignored?
+
+## Where to read more
+
+These notes are the reading for this unit. If the signs cause trouble, redo the tennis ball with the opposite choice of positive direction, and see that the size of the force does not change. The area argument is the same one you used in [Unit 3](unit-03.qmd) for displacement and in [Unit 8](unit-08.qmd) for work, and it is worth laying the three side by side. For the third law, return to the pairs in [Unit 5](unit-05.qmd).
+
+## Where this goes next
+
+So far every object has moved from place to place without our asking whether it was spinning. [Unit 11](unit-11.qmd) turns to rotation. There you will find a twin for almost everything you have learned: an angular velocity beside velocity, a torque beside force, and a rotational inertia beside mass. Even momentum has its counterpart, and Unit 12 will show that it too is conserved, which is what lets a skater spin faster by pulling in both arms.

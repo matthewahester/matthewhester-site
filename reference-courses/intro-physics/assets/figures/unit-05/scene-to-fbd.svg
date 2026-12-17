@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 486" width="680" height="486" role="img" aria-labelledby="t d">
+  <title id="t">From a scene to a free-body diagram</title>
+  <desc id="d">Left, a suitcase pulled across a floor by a strap at 35 degrees. Right, its free-body diagram: weight 176 newtons down, normal force 142 newtons up, strap tension 60.0 newtons at 35 degrees and rolling resistance 12.0 newtons to the left, all drawn from one dot to one scale.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="485" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">From a scene to a free-body diagram</text>
+  <text x="40" y="70" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">The scene</text>
+  <line x1="36" y1="330" x2="300" y2="330" stroke="#55524c" stroke-width="1.8"/>
+  <line x1="48" y1="330" x2="40" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="60" y1="330" x2="52" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="72" y1="330" x2="64" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="84" y1="330" x2="76" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="96" y1="330" x2="88" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="108" y1="330" x2="100" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="120" y1="330" x2="112" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="132" y1="330" x2="124" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="144" y1="330" x2="136" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="156" y1="330" x2="148" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="168" y1="330" x2="160" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="180" y1="330" x2="172" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="192" y1="330" x2="184" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="204" y1="330" x2="196" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="216" y1="330" x2="208" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="228" y1="330" x2="220" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="240" y1="330" x2="232" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="252" y1="330" x2="244" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="264" y1="330" x2="256" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="276" y1="330" x2="268" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="288" y1="330" x2="280" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="300" y1="330" x2="292" y2="338" stroke="#55524c" stroke-width="1" class="g"/>
+  <rect x="84" y="226" width="108" height="88" rx="6" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.8"/>
+  <circle cx="104" cy="322" r="7" fill="#fdfcfa" stroke="#55524c" stroke-width="2"/>
+  <circle cx="172" cy="322" r="7" fill="#fdfcfa" stroke="#55524c" stroke-width="2"/>
+  <text x="138" y="276" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">18.0 kg</text>
+  <line x1="192" y1="234" x2="267.36" y2="181.23" stroke="#1c1b19" stroke-width="3"/>
+  <circle cx="273.36" cy="176.23" r="8" fill="#ecebe7" stroke="#55524c" stroke-width="1.4"/>
+  <line x1="192" y1="234" x2="254" y2="234" stroke="#8a8780" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <polyline points="232,234 231.95,231.96 231.79,229.93 231.53,227.92 231.17,225.91 230.71,223.93 230.15,221.97 229.49,220.05 228.73,218.16 227.87,216.31 226.93,214.51 225.89,212.75 224.77,211.06" fill="none" stroke="#55524c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="240" y="224" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">35°</text>
+  <text x="269.36" y="159.23" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">strap, 60.0 N</text>
+  <text x="40" y="366" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">What touches the suitcase?</text>
+  <text x="40" y="385" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">The strap and the floor.</text>
+  <text x="40" y="403" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">What acts without touching it?</text>
+  <text x="40" y="421" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">Only Earth's gravity.</text>
+  <line x1="330" y1="62" x2="330" y2="462" stroke="#e6e3dc" stroke-width="1.4" class="g"/>
+  <text x="352" y="70" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">The free-body diagram</text>
+  <line x1="478" y1="244" x2="478" y2="411.6" stroke="#1f6fc4" stroke-width="3.2"/>
+  <polygon points="478,420.4 473.7,410.27 482.3,410.27" fill="#1f6fc4"/>
+  <line x1="478" y1="244" x2="478" y2="110.8" stroke="#00876c" stroke-width="3.2"/>
+  <polygon points="478,102 482.3,112.13 473.7,112.13" fill="#00876c"/>
+  <line x1="478" y1="244" x2="519.29" y2="215.09" stroke="#1c1b19" stroke-width="3.2"/>
+  <polygon points="527.15,209.59 520.79,219.76 515.41,212.08" fill="#1c1b19"/>
+  <line x1="478" y1="244" x2="469.2" y2="244" stroke="#c4571f" stroke-width="3.2"/>
+  <polygon points="462,244 470.28,240.48 470.28,247.52" fill="#c4571f"/>
+  <circle cx="478" cy="244" r="5.5" fill="#1c1b19"/>
+  <text x="466" y="132" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">normal force</text>
+  <text x="466" y="150" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">142 N</text>
+  <text x="466" y="382" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">weight</text>
+  <text x="466" y="400" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">176 N</text>
+  <text x="537.15" y="205.59" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">tension 60.0 N</text>
+  <text x="537.15" y="223.59" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">at 35° above</text>
+  <text x="537.15" y="241.59" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">horizontal</text>
+  <text x="454" y="240" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">resistance</text>
+  <text x="454" y="258" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">12.0 N</text>
+  <text x="352" y="452" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">One dot, four arrows, each with a name and a size</text>
+</svg>

@@ -1,0 +1,31 @@
+::: {.course-hero}
+
+# Introductory Physics I: Mechanics
+
+[Students learn to read motion graphs, construct free-body diagrams, track forces, work, energy, linear and angular momentum, and analyze oscillations and mechanical waves using real quantitative models rather than formula hunting.]{.course-hero-tagline}
+
+:::
+
+::: {.course-fact-row}
+4 credits · In person · Spring 2027
+:::
+
+## What you will learn
+
+- Measure physical quantities with appropriate units and uncertainty, resolve vectors into components, and describe 1D and 2D motion using graphs and constant-acceleration equations.
+- Draw clean free-body diagrams and apply Newton's three laws to blocks, friction, inclined planes, connected systems, and uniform circular motion.
+- Analyze mechanical systems and collisions using work, kinetic and potential energy, conservation of energy with dissipative losses, impulse, and linear momentum.
+- Model rotational motion, torque, static equilibrium, and angular momentum for rigid bodies.
+- Analyze simple harmonic motion (springs and pendulums) and mechanical/sound waves, and interpret experimental data tables and plots.
+
+## How the course runs
+
+Introductory Physics I: Mechanics runs in Spring 2027, from January 11 to April 30, 2027. Classes meet in person. Your section's meeting days and times are in its syllabus and in your course's learning management system. It is organized in 15 units. The units follow the 15 teaching weeks in order, one unit each week, with no class on January 18 (MLK Day) or during Spring Break, March 15 to 19. The prerequisite is College Algebra and Trigonometry; no calculus is assumed. Zero textbook cost: everything students need to study is on this free public site. Students need a basic non-programmable scientific calculator, and the practice labs also use a spreadsheet program. The practice labs are ungraded, and graded work stays off this site. This is a synthetic demonstration course: no real university, instructor or students stand behind it.
+
+## Start here
+
+Begin with [Measurement, Units, Estimation and Vectors](notes/unit-01.qmd), then follow the unit list in the sidebar.
+
+## How to use this site
+
+Everything you need is on this site, at no cost: unit notes, labs and the files they use, the syllabus summary, the schedule, and supporting resources. The LMS remains authoritative for section logistics and graded details.

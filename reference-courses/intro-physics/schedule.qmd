@@ -1,0 +1,23 @@
+# Schedule
+
+Spring 2027 runs from January 11 to April 30, 2027. Your section's meeting days and times are in its syllabus and in your course's learning management system.
+
+| Unit | Topic focus | Lab |
+|------|-------------|-----|
+| [Measurement, Units, Estimation and Vectors](notes/unit-01.qmd) | SI units, dimensional analysis, estimation, significant figures and measurement uncertainty, vector addition and components | — |
+| [Motion in One Dimension](notes/unit-02.qmd) | displacement, average and instantaneous velocity, acceleration, reading position-time and velocity-time graphs | [Lab 1: Cart on an Inclined Track](labs/unit-02.qmd) |
+| [Constant-Acceleration Kinematics and Free Fall](notes/unit-03.qmd) | the kinematic equations, area and slope rules for motion graphs, vertical free fall, why free-fall acceleration does not depend on mass | — |
+| [Two-Dimensional Motion and Projectiles](notes/unit-04.qmd) | independent horizontal and vertical components, range and peak height, angled launch and landing, relative velocity | — |
+| [Newton's Laws and Free-Body Diagrams](notes/unit-05.qmd) | inertia, force as an interaction between objects, net force and acceleration, third-law pairs, a systematic procedure for free-body diagrams | — |
+| [Friction, Inclined Planes and Connected Systems](notes/unit-06.qmd) | static and kinetic friction thresholds, tilted coordinate axes, ramps, pulleys, two-body tension problems | [Lab 2: Static and Kinetic Friction on Surfaces](labs/unit-06.qmd) |
+| [Uniform Circular Motion, Banked Curves and Gravitation](notes/unit-07.qmd) | centripetal acceleration, net inward force, flat and banked turns, Newton's law of universal gravitation, orbital speed | — |
+| [Work, Kinetic Energy and the Work-Energy Theorem](notes/unit-08.qmd) | work by constant and varying forces, area under force-displacement graphs, kinetic energy, net work and speed changes | — |
+| [Potential Energy, Conservation of Energy and Power](notes/unit-09.qmd) | gravitational and spring potential energy, mechanical energy accounting with friction losses, mechanical power | [Lab 3: Spring Stretch and Energy Conservation](labs/unit-09.qmd) |
+| [Impulse, Linear Momentum and Collisions](notes/unit-10.qmd) | impulse as area under a force-time graph, conservation of momentum, one-dimensional elastic, inelastic and completely inelastic collisions, center of mass | — |
+| [Rotational Kinematics, Torque and Rotational Dynamics](notes/unit-11.qmd) | angular displacement, velocity and acceleration, moment of inertia, lever arms and torque, Newton's second law for rotation | — |
+| [Static Equilibrium, Rotational Energy and Angular Momentum](notes/unit-12.qmd) | conditions for static equilibrium, rolling without slipping, rotational kinetic energy, conservation of angular momentum | [Lab 4: Rolling Disk and Hoop on a Ramp](labs/unit-12.qmd) |
+| [Oscillations and Simple Harmonic Motion](notes/unit-13.qmd) | Hooke's law, period and frequency of mass-spring oscillators and simple pendulums, energy exchange in simple harmonic motion, damping and resonance | [Lab 5: Pendulum Period and Small-Angle Limits](labs/unit-13.qmd) |
+| [Mechanical Waves, Sound and Standing Waves](notes/unit-14.qmd) | transverse and longitudinal waves, wave speed, frequency and wavelength, superposition, standing waves on strings and in air columns, intensity and the Doppler shift | — |
+| [Semester Review and Synthesis](notes/unit-15.qmd) | problems that combine several topics, how to choose among kinematics, forces, energy, momentum, rotation and waves | — |
+
+The LMS remains authoritative for section logistics and graded details.

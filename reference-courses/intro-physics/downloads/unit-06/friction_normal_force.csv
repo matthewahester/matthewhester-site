@@ -1,0 +1,16 @@
+block,normal_force_N,peak_force_N,sliding_force_N
+wood,9.8,4.13,2.90
+wood,14.7,6.10,4.34
+wood,19.6,8.21,5.88
+wood,24.5,10.15,7.32
+wood,29.4,12.15,8.79
+rubber,9.8,7.78,6.45
+rubber,14.7,11.94,9.71
+rubber,19.6,16.29,12.79
+rubber,24.5,20.26,16.04
+rubber,29.4,24.04,19.90
+aluminum,9.8,3.11,2.19
+aluminum,14.7,4.50,3.18
+aluminum,19.6,5.97,4.26
+aluminum,24.5,7.80,5.28
+aluminum,29.4,9.00,6.38

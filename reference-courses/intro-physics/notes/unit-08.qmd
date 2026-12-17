@@ -1,0 +1,207 @@
+# Unit 8: Work, Kinetic Energy and the Work-Energy Theorem
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as the free-fall acceleration are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+An archer draws a bow, pulling harder the farther back the string goes, and then lets go. How fast does the arrow leave? A driver doubles the speed of a car. Why does the stopping distance more than double? Someone drags a crate across a warehouse with a rope that slants upward. How much of the effort turns into speed?
+
+This unit answers four questions. What does a force accomplish when it acts over a distance, and why does its direction matter? What do you do when the force keeps changing? What happens to an object's speed when the net work on it is positive, zero or negative? And when is this way of thinking better than tracking forces and accelerations step by step?
+
+### Why have a second method at all?
+
+Newton's second law follows a motion from one instant to the next. That is powerful, but it can be a lot of trouble. The force of a bowstring changes at every moment, so the acceleration changes too, and the equations of Unit 3 no longer apply. Yet the question about the arrow has nothing to do with the moments in between. It asks only about the end.
+
+Work and kinetic energy are made for questions like that. They compare the start of a motion with its finish. They are also scalars, plain numbers with signs but no directions, so there are no components to keep track of once the work has been found. The price is that they do not tell you how long anything takes, or which way an object is moving. Learning to choose between the two methods is part of learning mechanics, and Unit 15 comes back to the choice.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- calculate the work done by a constant force at any angle to the motion;
+- explain when work is positive, negative or zero, and what each means for the object;
+- find the work done by a changing force from the area under a force-displacement graph;
+- calculate the force and the work involved in stretching a spring;
+- use the work-energy theorem to connect net work with a change in speed;
+- explain why kinetic energy and stopping distance grow with the square of the speed.
+
+## Words we will use carefully
+
+- **Work, $W$.** The energy a force transfers to an object as the object moves: the component of the force along the displacement, times the displacement. It is a scalar, and it can be negative.
+- **Joule (J).** The unit of work and energy. One joule is the work done by a force of one newton over one meter in the direction of the force, so 1 J is 1 N·m, or 1 kg·m²/s². Lifting an apple by one meter takes about 1 J.
+- **Net work.** The sum of the work done by every force on an object. It equals the work done by the net force.
+- **Kinetic energy, $K$.** The energy an object has because it is moving, $\tfrac12 mv^2$. It is never negative.
+- **Work-energy theorem.** The statement that the net work done on an object equals the change in its kinetic energy.
+- **Hooke's law.** For a spring that is not stretched too far, the force needed is proportional to the stretch: $F = kx$.
+- **Spring constant, $k$.** The number in Hooke's law, in newtons per meter. A stiff spring has a large $k$.
+
+## Work done by a constant force
+
+### Only the part along the motion counts
+
+Push a box across a floor, and the farther and harder you push, the more you accomplish. But direction matters. Push straight down on the box and it does not get anywhere, however hard you press. The work done by a constant force is
+
+$$W = F d\cos\theta,$$
+
+where $d$ is the size of the displacement and $\theta$ is the angle between the force and the displacement. The factor $F\cos\theta$ is simply the component of the force along the motion.
+
+![Work done by the same force at four angles to the motion](../assets/figures/unit-08/work-angle.svg){fig-alt="Four boxes moved the same distance d to the right by a force of the same size F. Along the motion the work is +Fd; at 60° it is half as much; at 90° it is zero; pointing backward it is −Fd."}
+
+The figure shows the four cases to remember.
+
+- **Along the motion,** 0°: the work is $+Fd$, as large as it can be.
+- **At a slant,** such as 60°: $\cos 60^\circ = \tfrac12$, so half of the force's size counts.
+- **At a right angle,** 90°: the work is zero. The normal force on a sliding box does no work, and neither does the weight of a box on a level floor. The net force on a satellite in a circular orbit does none either, which is why its speed stays the same.
+- **Against the motion,** 180°: the work is $-Fd$. Kinetic friction on a sliding object is the usual example.
+
+### What the sign means
+
+Positive work gives energy to the object and tends to speed it up. Negative work takes energy away and tends to slow it down. The sign does not show a direction in space. Work has no direction, and you should never draw an arrow for it or split it into components.
+
+Lowering something carefully is a good test. When you lower a suitcase at a steady speed, your hand pulls up while the suitcase moves down, so your hand does negative work. Gravity does an equal amount of positive work. The two add to zero, and the speed does not change.
+
+When several forces act, find the work done by each and add them with their signs. The result is the net work. You could also find the net force first and then its work, and you would get the same number.
+
+## Work done by a changing force
+
+### The area under the graph
+
+If the force changes during the motion, no single value of $F$ can go into the formula. You have met this difficulty before. In Unit 3 the velocity was changing, and the displacement turned out to be the area under the velocity-time graph. The same reasoning works here. Cut the displacement into short steps. In each step the force is nearly constant, so the work is the area of a thin strip. Add the strips, and **the work done by a force is the area under its graph against displacement**.
+
+![Force against distance as a bow is drawn, with the area below](../assets/figures/unit-08/bow-force-area.svg){fig-alt="Force rises from 0 to 120 N over the first 0.30 m of draw, then to 180 N at 0.60 m. The area below is a triangle of 18.0 J and a trapezoid of 45.0 J, a total of 63.0 J."}
+
+The unit confirms it: newtons on one axis times meters on the other gives joules. A curved graph can be handled by counting squares or by drawing shapes that nearly fit. If the force points against the motion, its area counts as negative.
+
+### The force of a spring
+
+Hang masses on a spring and measure how far it stretches. Twice the load gives twice the stretch, as long as you do not overdo it. That is Hooke's law, $F = kx$, where $x$ is the stretch or the compression measured from the relaxed length. A spring with $k = 200$ N/m needs 20 N to stretch it by 0.10 m and 40 N for 0.20 m.
+
+Hooke's law describes much more than coils of wire. A diving board, a tendon and a steel beam all follow it for small enough changes in shape. Past some limit each of them stops following it, and bends for good or breaks.
+
+Since the force grows steadily from zero, its graph is a straight line through zero, and the area below is a triangle of base $x$ and height $kx$:
+
+$$W = \tfrac12 (x)(kx) = \tfrac12 kx^2.$$
+
+![Work to stretch a spring, shown as the area under its force line](../assets/figures/unit-08/spring-force-area.svg){fig-alt="Spring force against stretch for a 200 N/m spring. At 0.10 m the force is 20 N and the area is 1.0 J. Stretching on to 0.20 m, where the force is 40 N, takes 3.0 J more, 4.0 J in all."}
+
+The second 0.10 m costs three times as much as the first, because the spring is already pulling back when you start. In total, twice the stretch takes four times the work. The factor $\tfrac12$ is there because the average force is half of the final force. Leaving it out is the most common slip with springs.
+
+## Kinetic energy and the work-energy theorem
+
+### Where one half m v squared comes from
+
+Suppose a constant net force acts along the motion of an object while it moves a distance $d$. Unit 3 gave
+
+$$v^2 = v_0^2 + 2ad.$$
+
+Multiply every term by $\tfrac12 m$ and rearrange:
+
+$$mad = \tfrac12 mv^2 - \tfrac12 mv_0^2.$$
+
+The left side is $F_{\text{net}}\,d$, the net work. The right side is a quantity calculated at the end minus the same quantity calculated at the start. That quantity deserves a name, and it is the kinetic energy, $K = \tfrac12 mv^2$. So
+
+$$W_{\text{net}} = \Delta K = K_{\text{final}} - K_{\text{initial}}.$$
+
+This is the **work-energy theorem**. We found it with a constant force, but cutting the motion into short steps shows that it holds for a changing force as well, and along a curved path too. It is the second law, summed over distance.
+
+Read it in both directions. If you know the forces, it tells you the final speed. If you know the speeds, it tells you the net work that must have been done, even when the forces are too complicated to measure.
+
+### What the square means
+
+Kinetic energy grows with the square of the speed.
+
+![Kinetic energy of a 1200 kg car against its speed](../assets/figures/unit-08/kinetic-energy-speed.svg){fig-alt="Kinetic energy of a 1200 kg car rising along an upward curve with speed: 60 kJ at 10 m/s, 240 kJ at 20 m/s and 540 kJ at 30 m/s, so three times the speed means nine times the energy."}
+
+Doubling the speed of a car gives it four times the kinetic energy. To stop it, friction has to do negative work of that size, $f d = \tfrac12 mv^2$. If the braking force is the same, the distance is four times as long. This is the result from the braking chart in Unit 3, seen from the other side, and now you can see what is behind it: the brakes have four times as much energy to remove.
+
+Going from 20 m/s to 30 m/s adds 300 kJ, while going from 0 to 10 m/s adds only 60 kJ. The same 10 m/s costs five times as much at the higher speed. Mass matters too, but less dramatically. Doubling the mass only doubles the kinetic energy.
+
+### A way to solve work-energy problems
+
+1. Choose the object, and choose the start and the end of the motion you care about.
+2. Draw the free-body diagram. Every force on it may do work.
+3. Find the work done by each force, with its sign. Cross out the ones at a right angle to the motion.
+4. Add them to get the net work.
+5. Set the net work equal to $\tfrac12 mv^2 - \tfrac12 mv_0^2$ and solve.
+
+## Worked example 1: dragging a crate with a slanted rope
+
+A 25.0 kg crate, starting from rest, is dragged 6.00 m across a level floor by a rope that pulls with 120 N at 30.0° above the horizontal. Kinetic friction is 70.0 N. How much work does each force do, and how fast is the crate moving at the end?
+
+**Step 1: list the forces.** Rope, weight, normal force, friction.
+
+**Step 2: find the work done by each.**
+
+- Rope: $W = (120)(6.00)\cos 30.0^\circ = +624$ J.
+- Weight: at a right angle to the motion, so 0.
+- Normal force: also at a right angle, so 0.
+- Friction: $W = (70.0)(6.00)\cos 180^\circ = -420$ J.
+
+![Work done by each force on the crate, and the net work](../assets/figures/unit-08/work-bars.svg){fig-alt="Bars of work on the crate over 6.00 m: rope +624 J, weight 0, normal force 0, friction −420 J, and net work +204 J."}
+
+**Step 3: add them.** With one more digit kept, $W_{\text{net}} = 623.5 - 420.0 = 203.5$ J.
+
+**Step 4: use the theorem.** The crate starts from rest, so $203.5 = \tfrac12 (25.0)v^2$ and
+
+$$v = \sqrt{\frac{2(203.5)}{25.0}} = 4.03\ \mathrm{m/s}.$$
+
+**Checking the result.** Newton's second law should agree. The net force along the floor is $120\cos 30.0^\circ - 70.0 = 33.9$ N, so $a = 1.36$ m/s², and $v^2 = 2(1.357)(6.00) = 16.3$ m²/s², which is 4.03 m/s again. Now look at the bars. Two thirds of the energy supplied through the rope was taken away by friction and went into warming the floor and the crate. Only one third became motion. The weight of 245 N, the largest force in the problem, did nothing at all, because the crate never moved up or down.
+
+## Worked example 2: how fast does the arrow leave the bow?
+
+The graph of the bow shows the force climbing from 0 to 120 N over the first 0.30 m and from 120 N to 180 N over the next 0.30 m. About 75 percent of the work done in drawing it reaches an arrow of mass 0.0300 kg, and the rest stays in the moving limbs and the string. Find the arrow's speed.
+
+**Step 1: split the area into shapes.**
+
+- Triangle: $\tfrac12(0.30\ \mathrm{m})(120\ \mathrm{N}) = 18.0$ J.
+- Trapezoid: width times average height, $(0.30\ \mathrm{m})\,\tfrac12(120 + 180)\ \mathrm{N} = 45.0$ J.
+
+**Step 2: add them.** The archer does 63.0 J of work.
+
+**Step 3: find the arrow's share.** $0.75 \times 63.0 = 47.3$ J.
+
+**Step 4: turn the energy into a speed.**
+
+$$v = \sqrt{\frac{2K}{m}} = \sqrt{\frac{2(47.25)}{0.0300}} = 56.1\ \mathrm{m/s}.$$
+
+**Checking the result.** Is 63 J reasonable? The force never exceeds 180 N and the distance is 0.60 m, so the work must be less than $180 \times 0.60 = 108$ J, the area of the whole rectangle. It is a little more than half of that, which fits a graph that rises most steeply at the start. The speed, about 200 km/h, is typical for an arrow. Notice what this method spared you. The acceleration of the arrow changes at every instant, and we never needed it.
+
+Suppose the archer draws only 0.30 m. The work falls to 18.0 J, and if the arrow again receives 75 percent of it, the arrow leaves at 30.0 m/s. Half the draw gives less than a third of the energy, but more than half the speed, because speed depends on the square root of energy.
+
+### The same reasoning in a new setting: catching a fast ball
+
+A baseball of mass 0.145 kg arrives at 40.0 m/s. To catch it, something has to remove its kinetic energy:
+
+$$K = \tfrac12 (0.145)(40.0)^2 = 116\ \mathrm{J}.$$
+
+The hand does negative work of that size, $F_{\text{av}}\,d = 116$ J, where $d$ is how far the ball moves while it is being stopped. A catcher whose glove gives way and moves back 0.20 m feels an average force of $116/0.20 = 580$ N. Someone who holds a bare hand stiffly and stops the ball in 0.020 m feels $116/0.020 = 5800$ N, ten times as much, and is likely to break a bone.
+
+The ball, the speed and the energy are the same in both cases. Only the distance changes. Car makers use the same equation when they build a front end that crumples, hospitals use it when they lay padded floors, and your knees use it when they bend as you land from a jump. Each one trades a longer distance for a smaller force.
+
+## A misreading to avoid
+
+Hold a heavy box at chest height for five minutes. Your arms shake, you get warm, and you will insist that you did a lot of work. In everyday language you did. In physics, the work you did on the box was zero. The box did not move, so $d = 0$.
+
+Is the definition silly, then? It is not, if you ask what happened to the *box*. It gained no speed and no height. Nothing about it changed, and a shelf could have done the same job all day without being plugged in. The energy you used went somewhere else. Muscle fibers holding a load keep tightening and relaxing, which uses up chemical energy and turns it into heat inside you. So your body did spend energy, but none of it was transferred to the box.
+
+The careful question is therefore always "work done *by which force, on which object*?" Carry the box across a level room at a steady speed and the upward force of your arms still does no work on it, because that force is at a right angle to the motion. Lift it onto a higher shelf and now it does. When a result seems to conflict with how tired you are, check whose energy you are counting.
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. Find the sign of each piece of work before its size.
+
+1. A nurse pushes a hospital bed 40.0 m along a level corridor with a force of 60.0 N directed 25° below the horizontal. How much work does the push do? It should be a bit more than 2 kJ. If the bed moves at a steady speed, what is the net work, and which other force does work?
+2. A car of mass 1500 kg travels at 13.4 m/s, and later at 26.8 m/s. Find its kinetic energy at each speed, and the distance needed to stop from each with a braking force of 10,500 N. The second distance should be four times the first.
+3. A spring with $k = 450$ N/m is compressed by 0.080 m and then launches a 0.050 kg ball along a level, smooth surface. If all the work goes into the ball, how fast does it leave? It should be between 7 and 8 m/s. How fast would it be with twice the compression?
+4. A weightlifter raises an 80.0 kg barbell 2.00 m at a steady speed, holds it for 3.0 s, and lowers it at a steady speed to the floor. Find the work done on the barbell by the lifter in each stage. Then find the work done by gravity in each stage. What is the net work each time?
+5. The Moon moves at about 1 km/s around Earth, and Earth pulls on it all the time. How much work does that pull do in one full circular orbit? Explain the result without calculating anything.
+
+## Where to read more
+
+These notes are the reading for this unit. If the area idea is new to you, go back to the same argument for velocity-time graphs in [Unit 3](unit-03.qmd) and compare the two, line by line. For the forces that go into step 2 of the method, use the diagrams of [Unit 5](unit-05.qmd) and [Unit 6](unit-06.qmd). [Lab 3](../labs/unit-09.qmd), which comes with the next unit, measures a spring constant and puts $\tfrac12 kx^2$ to the test.
+
+## Where this goes next
+
+Friction took energy from the crate, and you cannot get it back. Gravity and springs are different. Lift a box and the work you do is waiting for you when it falls. Draw a bow and the work comes back when you let go. [Unit 9](unit-09.qmd) gives that stored work a name, potential energy, and then finds something remarkable: when only such forces act, the total of kinetic and potential energy does not change at all.

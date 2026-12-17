@@ -1,0 +1,221 @@
+# Unit 12: Static Equilibrium, Rotational Energy and Angular Momentum
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as the free-fall acceleration are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+You hold a 5 kg bag of rice in your hand with your elbow bent, and nothing moves. How hard is your biceps working? A solid disk and a hoop of the same mass are let go together at the top of a ramp, and one of them always wins. Which, and why? A skater turning slowly draws in both arms and becomes a blur. Nobody pushed. Where did the extra speed come from?
+
+This unit answers three questions, one for each half-finished idea in Unit 11. What must be true of the forces and torques on an object that does not move at all? How much kinetic energy is in turning, and what happens when an object rolls? And what is the rotational twin of momentum, and when is it conserved?
+
+### Why stillness needs a theory
+
+An object at rest seems to need no explanation. But bridges, ladders, shelves and skeletons are full of large forces that happen to cancel, and people who build or heal them have to know how large those forces are. A hip carries several times the body's weight during a single step. A shelf bracket can tear out of a wall under a load the wall could easily hold. Both facts come from lever arms.
+
+The second and third ideas reach in another direction. They are conservation laws, and so they let you skip the middle of a motion, just as energy and momentum did for motion along a line. With them, the second alphabet from Unit 11 is complete.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- state the two conditions for static equilibrium and use both;
+- choose an axis that removes an unknown force from the torque equation;
+- find the forces in a muscle, a joint or a support;
+- calculate rotational kinetic energy, and share energy between moving along and turning;
+- use $v = R\omega$ for an object that rolls without slipping, and predict who wins a race down a ramp;
+- calculate angular momentum and use its conservation when an object changes shape;
+- explain why a skater's kinetic energy grows although the angular momentum does not.
+
+## Words we will use carefully
+
+- **Static equilibrium.** The condition of an object that is at rest and stays at rest: no net force and no net torque.
+- **Center of gravity.** The place where the whole weight of an object can be treated as acting. For a uniform rod it is the middle.
+- **Rolling without slipping.** Rolling in which the part of the object that touches the surface is at rest for an instant. Then the center moves at $v = R\omega$.
+- **Translational kinetic energy.** $\tfrac12 mv^2$, the energy of the center of mass moving along.
+- **Rotational kinetic energy.** $\tfrac12 I\omega^2$, the energy of turning about the center of mass or about a fixed axis.
+- **Angular momentum, $L$.** Rotational inertia times angular velocity, $L = I\omega$, in kg·m²/s.
+- **External torque.** A torque that comes from outside the system you have chosen.
+
+## Balance: no net force and no net torque
+
+### Two conditions, not one
+
+Place a ruler on a smooth table. Push its left end away from you and its right end toward you, equally hard. The net force is zero, but the ruler spins. So a net force of zero is not enough to keep something still. Static equilibrium needs two conditions:
+
+$$\sum F_x = 0 \ \text{ and }\ \sum F_y = 0, \qquad \sum \tau = 0.$$
+
+The first says that the object does not start to move along. The second says that it does not start to turn.
+
+When you find torques, the weight of an object acts at its center of gravity. For a uniform beam that is the middle. It does not matter that the weight is really spread along the whole length. Its turning effect is the same as if all of it acted at that one place.
+
+### Choose the axis to suit yourself
+
+If an object is not turning, then it is not turning about *any* axis. So you may take torques about whatever place you like, whether or not there is a hinge there. That freedom is the most useful trick in this part of the course. A force that passes through your chosen axis has no lever arm, and it drops out of the torque equation. So put the axis where an unknown force acts, preferably the one you care about least.
+
+A good order of work is this.
+
+1. Choose the object and draw all the forces *where they act*. A single dot is no longer enough, because the places matter.
+2. Choose the axis at an unknown force.
+3. Write the torque equation, with counterclockwise positive, and solve for the remaining unknown.
+4. Use the force equations to find the one you hid.
+5. Check by taking torques about a different place. They should still add to zero.
+
+### Why muscles work so hard
+
+Muscles attach close to joints. The biceps joins the forearm about 4 cm in front of the elbow, while the hand is about 35 cm away. A load in the hand has a lever arm almost nine times as long as the muscle's, so the muscle has to pull almost nine times as hard as the load pushes, and more to hold up the arm itself. The figure shows the result, and the first worked example finds the numbers.
+
+![Forces on a level forearm that holds a load](../assets/figures/unit-12/forearm-equilibrium.svg){fig-alt="A level forearm with the elbow as axis. The biceps pulls up with 494 N at 4.0 cm; the forearm's weight, 15.0 N, acts at 15.0 cm; a 50.0 N load at 35.0 cm; the elbow pushes down with 429 N."}
+
+It looks like poor engineering, and for strength it is. But look at it from the other side. When the biceps shortens by 1 cm, the hand moves almost 9 cm. Muscles can pull hard but cannot shorten far or fast. The arrangement gives up force to gain reach and speed.
+
+### When something tips over
+
+Balance can also be lost. Tilt a tall cabinet slightly and let go, and it rocks back. Tilt it too far and it falls. The weight acts at the center of gravity, and while the cabinet is tilted the only support is at the edge it is resting on. If the center of gravity is still inside that edge, the weight's torque turns the cabinet back. If it has passed beyond the edge, the torque turns it over.
+
+So an object tips when a vertical line through its center of gravity leaves its base. For a cabinet 0.60 m wide whose center of gravity is 0.90 m above the floor, that happens at
+
+$$\tan\theta = \frac{0.30}{0.90}, \qquad \theta = 18.4^\circ.$$
+
+Move the heavy items to the bottom drawers, so that the center of gravity drops to 0.60 m, and the angle grows to 26.6°. A low center of gravity and a wide base both help, and that is the whole theory of racing cars, floor lamps and wrestlers. It is also why a walker or a cane steadies a patient. It can take some of the weight, and it also makes the base much wider.
+
+## Energy in rotation
+
+### A spinning object has kinetic energy
+
+A flywheel on a fixed axle goes nowhere, and yet every piece of it is moving. A piece of mass $m$ at a distance $r$ has speed $r\omega$ and kinetic energy $\tfrac12 m(r\omega)^2$. Add up all the pieces and the sum is
+
+$$K_{\text{rot}} = \tfrac12\left(\sum mr^2\right)\omega^2 = \tfrac12 I\omega^2.$$
+
+It is the same kind of energy as before, measured in joules and belonging in the same account. The twin has simply replaced mass with rotational inertia and velocity with angular velocity.
+
+### Rolling shares the energy
+
+A wheel that rolls without slipping does two things at once. Its center moves along at $v$, and it turns at $\omega = v/R$. So it has two shares of kinetic energy:
+
+$$K = \tfrac12 Mv^2 + \tfrac12 I\omega^2.$$
+
+Write the rotational inertia as $I = cMR^2$, where $c$ is the number from the shape: 1 for a hoop, $\tfrac12$ for a solid disk, $\tfrac25$ for a solid sphere. With $\omega = v/R$ the radius cancels, and
+
+$$K = \tfrac12 Mv^2(1 + c).$$
+
+Now release the object from rest at a height $h$. If it rolls without slipping, friction is static and takes no energy, so $Mgh = \tfrac12 Mv^2(1+c)$ and
+
+$$v = \sqrt{\frac{2gh}{1 + c}}.$$
+
+![Shares of kinetic energy for four objects at the bottom of a ramp](../assets/figures/unit-12/rolling-energy-split.svg){fig-alt="Shares of kinetic energy from a height of 0.80 m. Sliding block: 100% moving along, 3.96 m/s. Solid sphere 71% and 29% turning, 3.35. Solid disk 67% and 33%, 3.23. Hoop 50% and 50%, 2.80 m/s."}
+
+All four objects in the figure start with the same energy for each kilogram. The sliding block puts all of it into moving along. The hoop has to put half of it into turning, so less is left for speed. Mass and radius do not appear in the result. Only $c$ does, and that is the shape.
+
+The same number sets the acceleration. Dividing the work of gravity between the two shares at every moment gives, for a ramp at angle $\theta$,
+
+$$a = \frac{g\sin\theta}{1 + c}.$$
+
+A disk should accelerate at two thirds of $g\sin\theta$ and a hoop at one half. Lab 4 puts those fractions to the test.
+
+One detail surprises many people. Without friction, the disk would not roll at all. It would slide down without turning. Static friction supplies the torque that makes it turn, and it does so without taking any energy, because the part of the disk that touches the ramp is not sliding.
+
+## Angular momentum
+
+### The rotational twin of momentum
+
+Momentum is mass times velocity. Its twin is
+
+$$L = I\omega.$$
+
+In Unit 10 an external force acting for a time changed the momentum of a system. In the same way, an external *torque* acting for a time changes its angular momentum. And if the net external torque is zero, **the total angular momentum does not change**:
+
+$$I_i\omega_i = I_f\omega_f.$$
+
+There is one important difference from momentum along a line. The mass of an object rarely changes, so a steady momentum means a steady velocity. But the rotational inertia of an object can change in an instant, because it depends on shape. When $I$ shrinks, $\omega$ must grow to keep the product the same.
+
+### The skater
+
+![A skater with arms out and arms in, with four quantities compared](../assets/figures/unit-12/skater-angular-momentum.svg){fig-alt="A skater from above, arms out at 1.00 turn per second and arms in at 3.00. Bars compare arms in with arms out: rotational inertia one third, angular velocity 3 times, angular momentum the same, kinetic energy 3 times."}
+
+A skater turns once each second with arms out and a rotational inertia of 3.60 kg·m². Pulling the arms in brings it down to 1.20 kg·m², one third as much. The ice gives almost no torque, so the angular momentum is fixed and the angular velocity triples, to three turns each second.
+
+Now look at the last bar. The kinetic energy has tripled as well, from 71 J to 213 J. Angular momentum was conserved and kinetic energy was not. Where did the extra 142 J come from? From the skater's muscles. The arms were moving in circles and had to be pulled inward against their tendency to go straight. That pull did work. Let the arms go and the skater slows down again.
+
+So the two conservation laws answer different questions, exactly as in a collision. Ask whether an outside torque acts, to decide about angular momentum. Ask whether anything does work or turns energy into heat, to decide about mechanical energy.
+
+## Worked example 1: the force in a biceps
+
+A person holds a load of 50.0 N in one hand with the forearm level. The forearm and hand weigh 15.0 N, with the center of gravity 15.0 cm from the elbow. The load is 35.0 cm from the elbow. The biceps pulls straight up, 4.0 cm from the elbow. Find the biceps force and the force at the elbow joint.
+
+**Step 1: draw the forces where they act.** There are four: the biceps up, the two weights down, and the push of the upper arm bone at the elbow, whose direction we do not know yet.
+
+**Step 2: choose the axis.** The elbow force is unknown, so put the axis at the elbow.
+
+**Step 3: write the torques,** with counterclockwise positive. If the hand is to the right of the elbow, the biceps force turns the arm counterclockwise and the weights turn it clockwise:
+
+$$F_B(0.040) - (15.0)(0.150) - (50.0)(0.350) = 0.$$
+
+$$F_B = \frac{2.25 + 17.5}{0.040} = 494\ \mathrm{N}.$$
+
+**Step 4: use the forces.** Up and down they must add to zero. With $F_E$ for the elbow force, taken as positive upward,
+
+$$494 - 15.0 - 50.0 + F_E = 0, \qquad F_E = -429\ \mathrm{N}.$$
+
+The minus sign says that the upper arm bone pushes *down* on the forearm.
+
+**Checking the result.** Take torques about the hand instead. The biceps force is 0.310 m away, the forearm's weight 0.200 m and the elbow 0.350 m: $-(493.75)(0.310) + (15.0)(0.200) + (428.75)(0.350) = -153.1 + 3.0 + 150.1 = 0$. It balances there too. The biceps pulls with nearly ten times the load, and the joint is squeezed by a force almost as large. That is why holding something at arm's length is so tiring, and why a small load can hurt an injured elbow.
+
+## Worked example 2: the disk and the hoop
+
+A solid disk and a hoop are released together from rest at the top of a ramp 0.80 m high. They roll without slipping. Find the speed of each at the bottom. Does it matter that the hoop has twice the mass?
+
+**Step 1: write the energy account** for a rolling object with $I = cMR^2$:
+
+$$Mgh = \tfrac12 Mv^2 + \tfrac12(cMR^2)\left(\frac{v}{R}\right)^2 = \tfrac12 Mv^2(1 + c).$$
+
+**Step 2: solve in symbols.** Both $M$ and $R$ cancel, leaving $v = \sqrt{2gh/(1+c)}$.
+
+**Step 3: put in each shape.**
+
+$$\text{disk, } c = \tfrac12: \quad v = \sqrt{\frac{2(9.80)(0.80)}{1.5}} = 3.23\ \mathrm{m/s}$$
+
+$$\text{hoop, } c = 1: \quad v = \sqrt{\frac{2(9.80)(0.80)}{2}} = 2.80\ \mathrm{m/s}$$
+
+**Step 4: compare.** The disk is ahead all the way down and arrives first. The hoop's extra mass makes no difference, because $M$ canceled in step 2.
+
+**Checking the result.** Without any rotation the speed would be $\sqrt{2gh} = 3.96$ m/s. Both values are below that, and the hoop, which puts the larger share into turning, is the slower. For the hoop the two shares should be equal, since $\tfrac12 I\omega^2 = \tfrac12 MR^2(v/R)^2 = \tfrac12 Mv^2$. Then only half of the energy $Mgh$ goes into moving along, so $v^2$ should be half of $2gh$, and it is.
+
+### The same reasoning in a new setting: a diver folds up
+
+A diver leaves the board with the body straight and turning slowly, at half a turn each second. The rotational inertia is 14.0 kg·m². In a tight tuck it drops to 4.0 kg·m². How fast does the diver turn in the tuck, and how long do two and a half somersaults take?
+
+Once in the air, the only force on the diver is gravity. It acts at the center of gravity, so it has no lever arm about that place and gives no torque. The angular momentum is fixed at the moment of leaving the board:
+
+$$(14.0)(0.50) = (4.0)\,\omega_f, \qquad \omega_f = 1.75\ \text{turns per second}.$$
+
+Two and a half turns at that rate take $2.5/1.75 = 1.43$ s. Straight, the diver would need 5.0 s, far longer than any dive lasts. Near the water the diver opens out again, the rotational inertia rises, and the turning slows to a rate at which a clean entry is possible.
+
+Notice that we used turns per second all the way through. Both sides of $I_i\omega_i = I_f\omega_f$ have the same unit for $\omega$, so any unit will do. That is not true of $\tfrac12 I\omega^2$ or $v = R\omega$, which need radians.
+
+## A misreading to avoid
+
+Ask which will reach the bottom of a ramp first, a heavy solid disk or a light one. Many people choose the heavy one, because it is pulled down harder. Others choose the light one, because it is easier to turn. Some choose the one with the larger radius, because it covers more ground in each turn.
+
+All three are wrong. It is a tie. The mass cancels because a heavier disk is pulled harder, is harder to accelerate along the ramp and is harder to turn, each in the same proportion. The radius cancels too. A larger disk has more rotational inertia, but it needs to turn more slowly to keep up with its own center. Only the number $c$ survives, and all solid disks have the same one, whatever their size.
+
+This is the free-fall argument of Unit 3 in a new form. Whenever gravity provides the pull and mass provides the resistance, mass drops out. If your intuition objects, roll a soup can and a solid metal cylinder down a board and watch. Choose a can of thick soup or beans. A can of thin broth behaves differently. Why might that be?
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. For balance problems, say where you put the axis and why.
+
+1. A child of mass 30.0 kg sits 1.80 m from the middle of a seesaw. Where should a 45.0 kg child sit to balance it? What force does the support at the middle supply, if the board's mass is 12.0 kg? The support's force should equal the weight of everything.
+2. A uniform plank 4.00 m long with a mass of 10.0 kg rests on a support at each end. A 60.0 kg painter stands 1.00 m from the left end. Find the force from each support. The left one should be about two and a half times the right one.
+3. A thin hollow ball has $c = \tfrac23$. Predict its acceleration on a ramp as a fraction of $g\sin\theta$. Where would it finish in a race against a solid sphere, a disk and a hoop?
+4. A flywheel is a solid disk of mass 20.0 kg and radius 0.250 m, spinning at 3000 revolutions per minute. How much energy does it store? It should be close to 31 kJ. How high would that energy lift a 1200 kg car?
+5. A playground turntable is a solid disk of mass 100 kg and radius 1.50 m, turning freely at 1.20 rad/s. A 25.0 kg child steps onto the rim from rest. Find the new angular velocity. It should be two thirds of the old one. Is kinetic energy conserved? Which kind of collision from [Unit 10](unit-10.qmd) does this resemble?
+
+## Where to read more
+
+These notes are the reading for this unit. The companion lab, [Lab 4: Rolling Disk and Hoop on a Ramp](../labs/unit-12.qmd), gives you motion-sensor readings for a disk, a hoop and a sliding block on the same ramp, so that you can test the fractions two thirds and one half. If lever arms are still uncertain, return to the wrench in [Unit 11](unit-11.qmd). If the energy account is, return to the checklist in [Unit 9](unit-09.qmd).
+
+## Where this goes next
+
+Motion along a line, motion in a circle and rotation are now all in hand. [Unit 13](unit-13.qmd) turns to a kind of motion that repeats: a mass on a spring, a pendulum, a plucked string. It needs no new laws. It needs only a force that always points back toward one place and grows in proportion to the distance from it. From that single condition a smooth and surprisingly regular motion follows, and it will lead on to waves and sound in [Unit 14](unit-14.qmd).

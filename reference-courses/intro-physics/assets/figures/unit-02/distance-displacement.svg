@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 268" width="680" height="268" role="img" aria-labelledby="t d">
+  <title id="t">Distance traveled and displacement are different numbers</title>
+  <desc id="d">A number line in meters. A walker goes from 2 meters forward to 9 meters, then back to 5 meters. The distance traveled is 11 meters and the displacement is plus 3 meters.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="267" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Distance traveled and displacement are different numbers</text>
+  <line x1="46" y1="190" x2="634" y2="190" stroke="#55524c" stroke-width="1.8"/>
+  <line x1="60" y1="185" x2="60" y2="195" stroke="#55524c" stroke-width="1.4"/>
+  <text x="60" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0</text>
+  <line x1="116" y1="185" x2="116" y2="195" stroke="#55524c" stroke-width="1.4"/>
+  <text x="116" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1</text>
+  <line x1="172" y1="185" x2="172" y2="195" stroke="#55524c" stroke-width="1.4"/>
+  <text x="172" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">2</text>
+  <line x1="228" y1="185" x2="228" y2="195" stroke="#55524c" stroke-width="1.4"/>
+  <text x="228" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">3</text>
+  <line x1="284" y1="185" x2="284" y2="195" stroke="#55524c" stroke-width="1.4"/>
+  <text x="284" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">4</text>
+  <line x1="340" y1="185" x2="340" y2="195" stroke="#55524c" stroke-width="1.4"/>
+  <text x="340" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">5</text>
+  <line x1="396" y1="185" x2="396" y2="195" stroke="#55524c" stroke-width="1.4"/>
+  <text x="396" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">6</text>
+  <line x1="452" y1="185" x2="452" y2="195" stroke="#55524c" stroke-width="1.4"/>
+  <text x="452" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">7</text>
+  <line x1="508" y1="185" x2="508" y2="195" stroke="#55524c" stroke-width="1.4"/>
+  <text x="508" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">8</text>
+  <line x1="564" y1="185" x2="564" y2="195" stroke="#55524c" stroke-width="1.4"/>
+  <text x="564" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">9</text>
+  <line x1="620" y1="185" x2="620" y2="195" stroke="#55524c" stroke-width="1.4"/>
+  <text x="620" y="212" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">10</text>
+  <text x="340" y="236" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">position <tspan font-style="italic">x</tspan> (m)</text>
+  <line x1="172" y1="62" x2="172" y2="184" stroke="#8a8780" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="340" y1="120" x2="340" y2="184" stroke="#8a8780" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="172" y1="84" x2="554.4" y2="84" stroke="#1f6fc4" stroke-width="3"/>
+  <polygon points="564,84 552.95,88.69 552.95,79.31" fill="#1f6fc4"/>
+  <text x="295.2" y="74" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">7 m forward</text>
+  <path d="M 564 84 C 592 84 592 112 564 112" fill="none" stroke="#1f6fc4" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+  <line x1="564" y1="112" x2="349.6" y2="112" stroke="#1f6fc4" stroke-width="3"/>
+  <polygon points="340,112 351.05,107.31 351.05,116.69" fill="#1f6fc4"/>
+  <text x="452" y="131" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">4 m back</text>
+  <line x1="172" y1="160" x2="328.8" y2="160" stroke="#c4571f" stroke-width="4"/>
+  <polygon points="340,160 327.11,165.47 327.11,154.53" fill="#c4571f"/>
+  <text x="352" y="165" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">displacement: +3 m</text>
+  <circle cx="172" cy="190" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="172" cy="190" r="5" fill="#1c1b19"/>
+  <circle cx="340" cy="190" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="340" cy="190" r="5" fill="#1c1b19"/>
+  <text x="162" y="150" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">start</text>
+  <text x="330" y="142" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">end</text>
+  <text x="634" y="256" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">distance traveled: 7 m + 4 m, or 11 m</text>
+</svg>

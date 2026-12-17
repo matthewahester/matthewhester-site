@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 562" width="680" height="562" role="img" aria-labelledby="t d">
+  <title id="t">One motion, three graphs</title>
+  <desc id="d">Position, velocity and acceleration against time for a block on a spring, one above another, beside a dot moving around a circle whose height matches the block's position. At the center the speed is greatest, 0.8 meters per second, and the acceleration is zero. At the far end the velocity is zero and the acceleration is greatest, 6.4 meters per second squared, toward the center.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="561" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">One motion, three graphs</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">A 0.250 kg block on a 16.0 N/m spring, released from rest at 0.100 m</text>
+  <line x1="300" y1="102" x2="300" y2="206" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="356.67" y1="102" x2="356.67" y2="206" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="413.33" y1="102" x2="413.33" y2="206" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="470" y1="102" x2="470" y2="206" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="526.67" y1="102" x2="526.67" y2="206" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="583.33" y1="102" x2="583.33" y2="206" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="640" y1="102" x2="640" y2="206" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="300" y1="197.33" x2="640" y2="197.33" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="300" y1="154" x2="640" y2="154" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="300" y1="110.67" x2="640" y2="110.67" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="300" y1="154" x2="640" y2="154" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="300" y1="102" x2="300" y2="206" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="292" y="201.33" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">−0.10</text>
+  <text x="292" y="158" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="292" y="114.67" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0.10</text>
+  <text x="640" y="94" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19" font-weight="bold">position (m)</text>
+  <line x1="300" y1="250" x2="300" y2="354" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="356.67" y1="250" x2="356.67" y2="354" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="413.33" y1="250" x2="413.33" y2="354" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="470" y1="250" x2="470" y2="354" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="526.67" y1="250" x2="526.67" y2="354" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="583.33" y1="250" x2="583.33" y2="354" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="640" y1="250" x2="640" y2="354" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="300" y1="345.33" x2="640" y2="345.33" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="300" y1="302" x2="640" y2="302" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="300" y1="258.67" x2="640" y2="258.67" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="300" y1="302" x2="640" y2="302" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="300" y1="250" x2="300" y2="354" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="292" y="349.33" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">−0.8</text>
+  <text x="292" y="306" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="292" y="262.67" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0.8</text>
+  <text x="640" y="242" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19" font-weight="bold">velocity (m/s)</text>
+  <line x1="300" y1="398" x2="300" y2="502" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="356.67" y1="398" x2="356.67" y2="502" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="413.33" y1="398" x2="413.33" y2="502" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="470" y1="398" x2="470" y2="502" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="526.67" y1="398" x2="526.67" y2="502" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="583.33" y1="398" x2="583.33" y2="502" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="640" y1="398" x2="640" y2="502" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="300" y1="493.33" x2="640" y2="493.33" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="300" y1="450" x2="640" y2="450" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="300" y1="406.67" x2="640" y2="406.67" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="300" y1="450" x2="640" y2="450" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="300" y1="398" x2="300" y2="502" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="300" y="519" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.0</text>
+  <text x="356.67" y="519" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.2</text>
+  <text x="413.33" y="519" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.4</text>
+  <text x="470" y="519" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.6</text>
+  <text x="526.67" y="519" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.8</text>
+  <text x="583.33" y="519" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1.0</text>
+  <text x="640" y="519" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1.2</text>
+  <text x="292" y="497.33" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">−6.4</text>
+  <text x="292" y="454" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="292" y="410.67" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">6.4</text>
+  <text x="470" y="540" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">time (s)</text>
+  <text x="640" y="390" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19" font-weight="bold">acceleration (m/s²)</text>
+  <line x1="355.63" y1="102" x2="355.63" y2="502" stroke="#55524c" stroke-width="1.1" stroke-dasharray="3 4"/>
+  <line x1="411.26" y1="102" x2="411.26" y2="502" stroke="#55524c" stroke-width="1.1" stroke-dasharray="3 4"/>
+  <text x="355.63" y="94" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">center</text>
+  <text x="411.26" y="94" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">far end</text>
+  <polyline points="300,110.67 302.27,110.76 304.53,111.02 306.8,111.46 309.07,112.08 311.33,112.87 313.6,113.82 315.87,114.94 318.13,116.22 320.4,117.66 322.67,119.24 324.93,120.97 327.2,122.83 329.47,124.82 331.73,126.93 334,129.15 336.27,131.47 338.53,133.88 340.8,136.38 343.07,138.95 345.33,141.58 347.6,144.26 349.87,146.98 352.13,149.73 354.4,152.49 356.67,155.27 358.93,158.03 361.2,160.78 363.47,163.51 365.73,166.19 368,168.83 370.27,171.4 372.53,173.9 374.8,176.32 377.07,178.65 379.33,180.88 381.6,183 383.87,185 386.13,186.87 388.4,188.61 390.67,190.21 392.93,191.66 395.2,192.95 397.47,194.09 399.73,195.06 402,195.86 404.27,196.49 406.53,196.95 408.8,197.23 411.07,197.33 413.33,197.26 415.6,197.01 417.87,196.58 420.13,195.98 422.4,195.21 424.67,194.27 426.93,193.16 429.2,191.89 431.47,190.47 433.73,188.9 436,187.19 438.27,185.34 440.53,183.36 442.8,181.26 445.07,179.05 447.33,176.74 449.6,174.33 451.87,171.84 454.13,169.28 456.4,166.66 458.67,163.98 460.93,161.26 463.2,158.52 465.47,155.75 467.73,152.98 470,150.21 472.27,147.46 474.53,144.73 476.8,142.04 479.07,139.4 481.33,136.82 483.6,134.31 485.87,131.88 488.13,129.55 490.4,127.31 492.67,125.18 494.93,123.17 497.2,121.28 499.47,119.53 501.73,117.92 504,116.46 506.27,115.16 508.53,114.01 510.8,113.02 513.07,112.2 515.33,111.56 517.6,111.09 519.87,110.79 522.13,110.67 524.4,110.73 526.67,110.96 528.93,111.37 531.2,111.96 533.47,112.72 535.73,113.64 538,114.74 540.27,115.99 542.53,117.4 544.8,118.96 547.07,120.66 549.33,122.5 551.6,124.46 553.87,126.55 556.13,128.75 558.4,131.06 560.67,133.45 562.93,135.94 565.2,138.49 567.47,141.11 569.73,143.78 572,146.5 574.27,149.24 576.53,152.01 578.8,154.78 581.07,157.55 583.33,160.31 585.6,163.03 587.87,165.73 590.13,168.37 592.4,170.96 594.67,173.47 596.93,175.91 599.2,178.25 601.47,180.5 603.73,182.64 606,184.66 608.27,186.56 610.53,188.32 612.8,189.94 615.07,191.42 617.33,192.74 619.6,193.9 621.87,194.9 624.13,195.73 626.4,196.39 628.67,196.88 630.93,197.19 633.2,197.33 635.47,197.29 637.73,197.07 640,196.67" fill="none" stroke="#00876c" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="300,302 302.27,304.77 304.53,307.53 306.8,310.27 309.07,312.97 311.33,315.63 313.6,318.23 315.87,320.77 318.13,323.23 320.4,325.6 322.67,327.88 324.93,330.05 327.2,332.1 329.47,334.04 331.73,335.84 334,337.5 336.27,339.02 338.53,340.38 340.8,341.59 343.07,342.63 345.33,343.51 347.6,344.22 349.87,344.76 352.13,345.12 354.4,345.31 356.67,345.31 358.93,345.15 361.2,344.8 363.47,344.28 365.73,343.58 368,342.72 370.27,341.69 372.53,340.49 374.8,339.14 377.07,337.64 379.33,335.99 381.6,334.2 383.87,332.28 386.13,330.23 388.4,328.07 390.67,325.81 392.93,323.44 395.2,320.99 397.47,318.46 399.73,315.86 402,313.21 404.27,310.51 406.53,307.77 408.8,305.01 411.07,302.24 413.33,299.47 415.6,296.71 417.87,293.97 420.13,291.26 422.4,288.6 424.67,285.99 426.93,283.45 429.2,280.98 431.47,278.6 433.73,276.32 436,274.14 438.27,272.07 440.53,270.13 442.8,268.32 445.07,266.64 447.33,265.11 449.6,263.73 451.87,262.51 454.13,261.45 456.4,260.56 458.67,259.83 460.93,259.28 463.2,258.9 465.47,258.7 467.73,258.68 470,258.83 472.27,259.16 474.53,259.67 476.8,260.35 479.07,261.2 481.33,262.22 483.6,263.4 485.87,264.74 488.13,266.23 490.4,267.86 492.67,269.64 494.93,271.55 497.2,273.58 499.47,275.73 501.73,277.99 504,280.35 506.27,282.79 508.53,285.32 510.8,287.91 513.07,290.56 515.33,293.26 517.6,295.99 519.87,298.75 522.13,301.52 524.4,304.29 526.67,307.05 528.93,309.79 531.2,312.5 533.47,315.17 535.73,317.78 538,320.33 540.27,322.81 542.53,325.19 544.8,327.49 547.07,329.68 549.33,331.75 551.6,333.71 553.87,335.53 556.13,337.22 558.4,338.76 560.67,340.15 562.93,341.39 565.2,342.46 567.47,343.37 569.73,344.11 572,344.68 574.27,345.07 576.53,345.29 578.8,345.33 581.07,345.19 583.33,344.87 585.6,344.38 587.87,343.72 590.13,342.88 592.4,341.88 594.67,340.71 596.93,339.39 599.2,337.91 601.47,336.29 603.73,334.52 606,332.62 608.27,330.6 610.53,328.46 612.8,326.21 615.07,323.86 617.33,321.42 619.6,318.91 621.87,316.32 624.13,313.67 626.4,310.98 628.67,308.25 630.93,305.5 633.2,302.73 635.47,299.95 637.73,297.19 640,294.45" fill="none" stroke="#1f6fc4" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="300,493.33 302.27,493.24 304.53,492.98 306.8,492.54 309.07,491.92 311.33,491.13 313.6,490.18 315.87,489.06 318.13,487.78 320.4,486.34 322.67,484.76 324.93,483.03 327.2,481.17 329.47,479.18 331.73,477.07 334,474.85 336.27,472.53 338.53,470.12 340.8,467.62 343.07,465.05 345.33,462.42 347.6,459.74 349.87,457.02 352.13,454.27 354.4,451.51 356.67,448.73 358.93,445.97 361.2,443.22 363.47,440.49 365.73,437.81 368,435.17 370.27,432.6 372.53,430.1 374.8,427.68 377.07,425.35 379.33,423.12 381.6,421 383.87,419 386.13,417.13 388.4,415.39 390.67,413.79 392.93,412.34 395.2,411.05 397.47,409.91 399.73,408.94 402,408.14 404.27,407.51 406.53,407.05 408.8,406.77 411.07,406.67 413.33,406.74 415.6,406.99 417.87,407.42 420.13,408.02 422.4,408.79 424.67,409.73 426.93,410.84 429.2,412.11 431.47,413.53 433.73,415.1 436,416.81 438.27,418.66 440.53,420.64 442.8,422.74 445.07,424.95 447.33,427.26 449.6,429.67 451.87,432.16 454.13,434.72 456.4,437.34 458.67,440.02 460.93,442.74 463.2,445.48 465.47,448.25 467.73,451.02 470,453.79 472.27,456.54 474.53,459.27 476.8,461.96 479.07,464.6 481.33,467.18 483.6,469.69 485.87,472.12 488.13,474.45 490.4,476.69 492.67,478.82 494.93,480.83 497.2,482.72 499.47,484.47 501.73,486.08 504,487.54 506.27,488.84 508.53,489.99 510.8,490.98 513.07,491.8 515.33,492.44 517.6,492.91 519.87,493.21 522.13,493.33 524.4,493.27 526.67,493.04 528.93,492.63 531.2,492.04 533.47,491.28 535.73,490.36 538,489.26 540.27,488.01 542.53,486.6 544.8,485.04 547.07,483.34 549.33,481.5 551.6,479.54 553.87,477.45 556.13,475.25 558.4,472.94 560.67,470.55 562.93,468.06 565.2,465.51 567.47,462.89 569.73,460.22 572,457.5 574.27,454.76 576.53,451.99 578.8,449.22 581.07,446.45 583.33,443.69 585.6,440.97 587.87,438.27 590.13,435.63 592.4,433.04 594.67,430.53 596.93,428.09 599.2,425.75 601.47,423.5 603.73,421.36 606,419.34 608.27,417.44 610.53,415.68 612.8,414.06 615.07,412.58 617.33,411.26 619.6,410.1 621.87,409.1 624.13,408.27 626.4,407.61 628.67,407.12 630.93,406.81 633.2,406.67 635.47,406.71 637.73,406.93 640,407.33" fill="none" stroke="#c4571f" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="130" cy="154" r="43.33" fill="#fdfcfa" stroke="#8a8780" stroke-width="1.6"/>
+  <line x1="130" y1="154" x2="130" y2="110.67" stroke="#8a8780" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="130" y1="154" x2="167.53" y2="132.33" stroke="#55524c" stroke-width="1.5"/>
+  <line x1="173.53" y1="132.33" x2="331.09" y2="132.33" stroke="#55524c" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <circle cx="167.53" cy="132.33" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="167.53" cy="132.33" r="5" fill="#00876c"/>
+  <circle cx="337.09" cy="132.33" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="337.09" cy="132.33" r="5" fill="#00876c"/>
+  <circle cx="130" cy="154" r="2.6" fill="#1c1b19"/>
+  <polyline points="130,98.67 132.7,98.73 135.4,98.93 138.08,99.26 140.75,99.72 143.39,100.31 145.99,101.03 148.56,101.87 151.09,102.84 153.56,103.93 155.98,105.14 158.33,106.47 160.62,107.91 162.84,109.46 164.97,111.12 167.03,112.88" fill="none" stroke="#55524c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="167.03,112.88 158.52,109.95 163.22,104.72" fill="#55524c"/>
+  <text x="143" y="133" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19"><tspan font-style="italic">ωt</tspan></text>
+  <text x="40" y="226" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">The dot goes around at a steady</text>
+  <text x="40" y="243" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">rate. Its height is the block's</text>
+  <text x="40" y="260" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">position.</text>
+  <text x="40" y="300" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">The speed is greatest as the</text>
+  <text x="40" y="317" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">block passes the center.</text>
+  <text x="40" y="446" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">The acceleration always points</text>
+  <text x="40" y="463" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">back toward the center.</text>
+</svg>

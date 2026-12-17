@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" role="img" aria-labelledby="t d">
+  <title id="t">Twice the stretch, four times the work</title>
+  <desc id="d">Spring force against stretch for a spring of constant 200 newtons per meter. Stretched 0.10 meters the force is 20 newtons and the area below the line is 1.0 joule. Stretched 0.20 meters the force is 40 newtons and the whole area is 4.0 joules.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="409" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Twice the stretch, four times the work</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">A spring of constant 200 N/m</text>
+  <line x1="76" y1="76" x2="76" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="188.8" y1="76" x2="188.8" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="301.6" y1="76" x2="301.6" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="414.4" y1="76" x2="414.4" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="527.2" y1="76" x2="527.2" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="640" y1="76" x2="640" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="352" x2="640" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="296.8" x2="640" y2="296.8" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="241.6" x2="640" y2="241.6" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="186.4" x2="640" y2="186.4" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="131.2" x2="640" y2="131.2" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="76" x2="640" y2="76" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="352" x2="640" y2="352" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="76" y1="76" x2="76" y2="352" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="76" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.00</text>
+  <text x="188.8" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.05</text>
+  <text x="301.6" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.10</text>
+  <text x="414.4" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.15</text>
+  <text x="527.2" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.20</text>
+  <text x="640" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.25</text>
+  <text x="68" y="356" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="68" y="300.8" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">10</text>
+  <text x="68" y="245.6" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">20</text>
+  <text x="68" y="190.4" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">30</text>
+  <text x="68" y="135.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">40</text>
+  <text x="68" y="80" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">50</text>
+  <text x="358" y="390" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">stretch <tspan font-style="italic">x</tspan> (m)</text>
+  <text x="30" y="214" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 30 214)">force (N)</text>
+  <polygon points="301.6,352 301.6,241.6 527.2,131.2 527.2,352" fill="#f7e2d6" class="ok"/>
+  <polygon points="76,352 76,352 301.6,241.6 301.6,352" fill="#dce9f8" class="ok"/>
+  <polyline points="76,352 640,76" fill="none" stroke="#1c1b19" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="301.6" y1="352" x2="301.6" y2="241.6" stroke="#55524c" stroke-width="1.3" stroke-dasharray="4 4"/>
+  <line x1="527.2" y1="352" x2="527.2" y2="131.2" stroke="#55524c" stroke-width="1.3" stroke-dasharray="4 4"/>
+  <circle cx="301.6" cy="241.6" r="6.2" fill="#fdfcfa" class="ok"/>
+  <circle cx="301.6" cy="241.6" r="4.6" fill="#1c1b19"/>
+  <circle cx="527.2" cy="131.2" r="6.2" fill="#fdfcfa" class="ok"/>
+  <circle cx="527.2" cy="131.2" r="4.6" fill="#1c1b19"/>
+  <text x="229.41" y="328.82" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#1c1b19" font-weight="bold">1.0 J</text>
+  <text x="414.4" y="285.76" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#1c1b19" font-weight="bold">3.0 J more</text>
+  <text x="291.6" y="233.6" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">20 N</text>
+  <text x="517.2" y="123.2" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">40 N</text>
+  <text x="94.05" y="103.6" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">The area is a triangle: ½ × stretch × force,</text>
+  <text x="94.05" y="122.6" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">which is ½<tspan font-style="italic">kx</tspan><tspan dy="-4.68" font-size="9.88">2</tspan><tspan dy="4.68">. Out to 0.20 m it is 4.0 J.</tspan></text>
+</svg>

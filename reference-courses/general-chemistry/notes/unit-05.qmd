@@ -1,0 +1,222 @@
+# Unit 5: Gas Laws and Gas Stoichiometry
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The tires, balloons and readings in them are invented for teaching. The gas constant, molar masses, standard-atmosphere values and other constants are ordinary reference values, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+A cyclist with a flat tire takes a small steel cartridge out of a jersey pocket. It is about as long as a thumb and has one number stamped on it: 16 g. Screwed onto the valve, it hisses for a couple of seconds, and the tire is hard again.
+
+The number is the mass of carbon dioxide inside. The rider, though, cares about pressure. With too little the rim hits the road, and with too much the tire can burst. How do you get from a mass of gas to the pressure it will produce? This unit builds the one equation that connects them. It then puts that equation to work in both directions, so that gases can join the stoichiometry of the last two units.
+
+### Why gases are simpler than they look
+
+Solids and liquids each have their own density, and there is no short cut to knowing it. Gases look as if they should be worse, since a gas will take any volume you offer it. In fact they are easier. At ordinary pressures the molecules of a gas are so far apart that their size and identity hardly matter. A mole of helium and a mole of carbon dioxide, at the same temperature and pressure, fill the same volume to within about half a percent, even though one molecule is eleven times heavier than the other. One equation therefore serves for every gas, and it needs only four quantities, all of which can be measured.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- explain what pressure is, and convert between atmospheres, torr and kilopascals;
+- predict how a gas sample responds when its pressure, temperature or amount changes;
+- use $PV = nRT$ to find any one of the four quantities from the other three;
+- find the molar mass of a gas from its density, and the density from its molar mass;
+- use gas volumes in stoichiometry, on either side of a balanced equation;
+- explain why gas calculations need kelvins and absolute pressures.
+
+## Words we will use carefully
+
+- **Pressure, $P$.** Force divided by the area it acts on.
+- **Atmosphere, torr and kilopascal.** Three units of pressure: 1 atm = 760 torr = 101.325 kPa.
+- **Absolute pressure.** The whole pressure of a gas, counted from zero. A *gauge pressure*, such as a tire gauge shows, is counted from the pressure of the surrounding air.
+- **Kelvin temperature, $T$.** Temperature counted from absolute zero: the Celsius value plus 273.15.
+- **Ideal gas.** A gas that obeys $PV = nRT$ exactly. Real gases come close at ordinary pressures.
+- **Gas constant, $R$.** 0.08206 L·atm/(mol·K), the same for every gas.
+- **Molar volume.** The volume of one mole of a gas at a stated temperature and pressure, about 24.5 L at 25 °C and 1 atm.
+
+## What a pressure gauge measures
+
+### Force spread over an area
+
+Every molecule that bounces off a wall gives it a tiny push, and there are so many collisions that the pushes blur into a steady force. Divide that force by the area of the wall and you have the pressure.
+
+The air around you presses on everything with about 10 newtons on each square centimeter, roughly the weight of a one-liter bottle of water on your thumbnail. You do not notice, because the air inside your body pushes back equally. This pressure comes from the weight of the air overhead, and so it falls as you climb above some of that air.
+
+![Air pressure against altitude, read in atmospheres, kilopascals or torr](../assets/figures/unit-05/pressure-altitude.svg){fig-alt="Curve of air pressure falling with altitude, on atm, kPa and torr axes. Sea level 1.000 atm. Denver, 1.6 km, 0.823 atm or 83.4 kPa or 626 torr. Summit of Everest, 8.8 km, 0.310 atm. Airliner, 11 km, 0.223 atm."}
+
+A *barometer* measures this pressure by balancing it against a liquid. Fill a long glass tube with mercury, turn it upside down in a dish of mercury, and the column falls until it stands about 76 cm high, with empty space above it. The weight of the column is then exactly matched by the push of the atmosphere on the dish. Water is 13.6 times less dense than mercury, so a water barometer would need a column more than 10 m tall. That also sets the limit for a drinking straw. Sucking on a straw only removes the air at the top. The atmosphere does the lifting, and it can lift water no higher than about 10 m.
+
+Chemists use three units, for historical reasons. The *atmosphere* is close to the average pressure at sea level. The *torr* goes back to the mercury barometer, in which ordinary air holds up a column of mercury 760 millimeters tall. The *kilopascal* is the SI unit. To convert, use 1 atm = 760 torr = 101.325 kPa in the usual way. A weather station that reads 745 torr is reporting
+
+$$745\ \mathrm{torr} \times \frac{1\ \mathrm{atm}}{760\ \mathrm{torr}} = 0.980\ \mathrm{atm}.$$
+
+### A tire gauge does not start at zero
+
+A gauge on a flat tire reads zero, yet the tire is not empty. It holds air at 1 atm, the same as outside. Tire gauges report the *difference* between inside and outside, which is what decides how stiff the tire feels. Gas laws need the whole pressure. Before using a gauge reading in any calculation below, add the pressure of the surrounding air.
+
+## Three laws and the equation that joins them
+
+### Boyle, Charles and Avogadro
+
+Take one sample of gas and change one condition at a time.
+
+![Volume of a gas sample against pressure, temperature and amount, one at a time](../assets/figures/unit-05/three-gas-laws.svg){fig-alt="Three graphs of volume for one gas sample. Against pressure, volume halves when pressure doubles. Against Celsius temperature it follows a line that reaches zero at −273. Against moles it follows a line from zero."}
+
+In the left-hand panel the temperature and the amount are fixed and the gas is squeezed. Double the pressure and the volume halves, so the product $PV$ stays the same. This is *Boyle's law*.
+
+In the middle panel the pressure and the amount are fixed and the gas is warmed. The volume rises along a straight line. Follow the line backward and it reaches zero volume at −273 °C, whichever gas you use. That temperature is absolute zero, and it is the reason for the kelvin scale. Counted in kelvins, the volume is simply proportional to the temperature. This is *Charles's law*.
+
+In the right-hand panel more gas is added at fixed temperature and pressure. Twice the moles take up twice the volume. This is *Avogadro's law*, and it holds whatever the gas is.
+
+Each law makes sense if you picture the molecules. Squeeze a gas into half the space and its molecules reach the walls twice as often, so the pressure doubles. Warm it and the molecules move faster and hit harder. The walls must then move outward until the collisions are spread thinly enough for the pressure to drop back to where it was. Add more molecules and the walls must again move outward, for the same reason. Notice what the picture leaves out. Nothing in it depends on what the molecules are made of, and that is why one set of laws covers them all. [Unit 6](unit-06.qmd) makes this picture exact.
+
+### The ideal gas law
+
+All three statements fit into one:
+
+$$PV = nRT.$$
+
+With $P$ in atmospheres, $V$ in liters, $n$ in moles and $T$ in kelvins, the gas constant is
+
+$$R = 0.08206\ \frac{\mathrm{L \cdot atm}}{\mathrm{mol \cdot K}}.$$
+
+The units of $R$ are the best safeguard you have. If a pressure is in torr or a temperature in degrees Celsius, the units will not cancel and the mistake shows.
+
+Try it on one mole at 25 °C and 1.00 atm:
+
+$$V = \frac{nRT}{P} = \frac{(1.00\ \mathrm{mol})(0.08206)(298.15\ \mathrm{K})}{1.00\ \mathrm{atm}} = 24.5\ \mathrm{L}.$$
+
+That is worth remembering as a rough size: a mole of any gas at room conditions fills a cube about 29 cm on a side. At 0 °C it would be 22.4 L.
+
+You may have met "22.4 liters per mole" before, stated as if it were a property of gases in general. It is true only at 0 °C and 1 atm. Use it for a gas in a warm room and you will be wrong by about 9%. Nothing is gained by memorizing it, because $V = nRT/P$ gives the volume at whatever conditions you really have.
+
+When the *same* sample goes from one set of conditions to another, $n$ and $R$ do not change, so
+
+$$\frac{P_1V_1}{T_1} = \frac{P_2V_2}{T_2}.$$
+
+This is the *combined gas law*. It is handy because $P$ and $V$ may be in any units, as long as they match on the two sides. The temperatures must still be in kelvins.
+
+How do you know which form to use? Count the states. If a problem describes a gas once, with three quantities given and one missing, use $PV = nRT$. If it describes the same gas twice, before and after some change, use the combined gas law and drop anything that stays constant. A sealed steel tank left in the sun keeps its volume, so $V$ cancels and leaves $P_1/T_1 = P_2/T_2$. If gas is added or let out along the way, the amount has changed, and you have to go back to $PV = nRT$ and treat the two states separately.
+
+## Density, molar mass and moles of gas
+
+### The density of a gas reveals its molar mass
+
+Take one liter of gas. The ideal gas law says how many moles it holds, $n/V = P/RT$, and the molar mass turns those moles into grams. The result is the density:
+
+$$d = \frac{PM}{RT}.$$
+
+At a fixed temperature and pressure, density is proportional to molar mass.
+
+![Density of seven gases against molar mass, compared with air](../assets/figures/unit-05/gas-density.svg){fig-alt="Gas density against molar mass at 25 degrees Celsius and 1.00 atm. Hydrogen, helium, methane, nitrogen, oxygen, carbon dioxide and sulfur dioxide lie on one line through zero. A level line marks air at 1.18 g/L between nitrogen and oxygen."}
+
+The figure explains some everyday facts. Helium lifts a balloon because it is seven times less dense than air. Carbon dioxide is about one and a half times as dense as air, so the gas from dry ice or from fermenting grain flows downhill and can fill a cellar, where it is dangerous because it pushes out the air.
+
+Turned around, the equation identifies gases. Suppose a monitoring team samples gas seeping from an old landfill and finds a density of 0.656 g/L at 25 °C and 1.00 atm. Then
+
+$$M = \frac{dRT}{P} = \frac{(0.656\ \mathrm{g/L})(0.08206)(298.15\ \mathrm{K})}{1.00\ \mathrm{atm}} = 16.0\ \mathrm{g/mol},$$
+
+which matches methane, CH~4~, the gas that buried waste usually gives off.
+
+### Gases in a balanced equation
+
+The ideal gas law gives moles, and moles are what equations are about. So a gas volume becomes one more way in and out of the stoichiometry you already know.
+
+![The routes from a measured quantity of A to a quantity of B](../assets/figures/unit-05/mole-map.svg){fig-alt="Map. Mass, number of particles, volume of a solution, or gas with known pressure and temperature each lead to moles of A. The mole ratio leads to moles of B, and from there to the same four quantities."}
+
+Bread dough makes a homely example. Yeast turns sugar into carbon dioxide and ethanol:
+
+$$\mathrm{C_6H_{12}O_6}(aq) \longrightarrow 2\,\mathrm{C_2H_5OH}(aq) + 2\,\mathrm{CO_2}(g).$$
+
+Suppose the dough for one loaf has to trap 1.50 L of gas at 30 °C and 1.00 atm. The gas law gives the moles of CO~2~, the equation halves them, and the molar mass of glucose, 180.16 g/mol, finishes the job:
+
+$$n = \frac{(1.00\ \mathrm{atm})(1.50\ \mathrm{L})}{(0.08206)(303.15\ \mathrm{K})} = 0.0603\ \mathrm{mol\ CO_2},$$
+
+$$0.0603\ \mathrm{mol\ CO_2} \times \frac{1\ \mathrm{mol\ glucose}}{2\ \mathrm{mol\ CO_2}} \times \frac{180.16\ \mathrm{g}}{1\ \mathrm{mol}} = 5.43\ \mathrm{g}.$$
+
+A heaping teaspoon of sugar is enough to raise the loaf. In a real kitchen much of the gas escapes, so the yeast uses more than that.
+
+There is a short cut when both substances are gases at the same temperature and pressure. Equal moles then fill equal volumes, so the coefficients are also a ratio of volumes. In N~2~ + 3 H~2~ → 2 NH~3~, one liter of nitrogen reacts with three liters of hydrogen, and two liters of ammonia form.
+
+## Worked example: the cartridge and the flat tire
+
+A cartridge holding 16.0 g of carbon dioxide is emptied into a road-bike tire with a volume of 1.10 L. The tire starts out collapsed, so count the CO~2~ as the only gas in it. What will the pressure be at 20 °C?
+
+**Step 1: find the moles of gas.**
+
+$$16.0\ \mathrm{g} \times \frac{1\ \mathrm{mol}}{44.009\ \mathrm{g}} = 0.3636\ \mathrm{mol\ CO_2}.$$
+
+**Step 2: put the temperature in kelvins.** 20 + 273.15 = 293.15 K.
+
+**Step 3: solve the ideal gas law for $P$.**
+
+$$P = \frac{nRT}{V} = \frac{(0.3636\ \mathrm{mol})(0.08206)(293.15\ \mathrm{K})}{1.10\ \mathrm{L}} = 7.95\ \mathrm{atm}.$$
+
+**Step 4: say what the gauge will show.** The result is an absolute pressure. A gauge subtracts the outside air and shows 7.95 − 1.00 = 6.95 atm. In the pounds per square inch printed on the side of the tire, that is about 102 psi, since 1 atm is 14.7 psi.
+
+**Checking the result.** Estimate it another way. A mole of gas takes up about 24 L at room conditions, so a bit over a third of a mole would like about 9 L. Pushing 9 L into a 1.1 L tire calls for a pressure of about 8 atm. The gauge value is also sensible in practice, as narrow road tires are commonly ridden at 80 to 110 psi. The maker chose 16 g for a reason.
+
+## Worked example: a day's oxygen on a space station
+
+One crew member uses about 640. L of oxygen a day, measured at the cabin conditions of 1.00 atm and 22 °C. On a space station the oxygen is made by passing an electric current through water:
+
+$$2\,\mathrm{H_2O}(l) \longrightarrow 2\,\mathrm{H_2}(g) + \mathrm{O_2}(g).$$
+
+What mass of water does one person's oxygen use up each day?
+
+**Step 1: turn the gas volume into moles.** The temperature is 295.15 K, and
+
+$$n = \frac{PV}{RT} = \frac{(1.00\ \mathrm{atm})(640.\ \mathrm{L})}{(0.08206)(295.15\ \mathrm{K})} = 26.4\ \mathrm{mol\ O_2}.$$
+
+**Step 2: cross the equation.** Each mole of O~2~ comes from two moles of water. Doubling the unrounded value gives 52.85 mol of water.
+
+**Step 3: convert to grams.**
+
+$$52.85\ \mathrm{mol} \times \frac{18.015\ \mathrm{g}}{1\ \mathrm{mol}} = 952\ \mathrm{g\ H_2O}.$$
+
+**Checking the result.** Under a kilogram of water, a little less than a liter, turns into 640 L of oxygen. The sizes fit: a mole of liquid water is a small mouthful, 18 mL, while a mole of gas at cabin conditions is 24 L. The reaction makes twice as many moles of hydrogen as of oxygen, so without any more arithmetic you know that 1280 L of hydrogen comes off at the same time.
+
+### The same reasoning in a new setting: a weather balloon on the way up
+
+A weather balloon is released with 2.50 m^3^ of helium at 1.00 atm and 22 °C. At a height of 20 km, the pressure is 0.0540 atm and the temperature is −56.5 °C. How large is the balloon there?
+
+No reaction this time, and no moles to find. The sample stays the same while two conditions change at once, so use the combined gas law, with kelvins: 295.15 K at launch and 216.65 K at 20 km.
+
+$$V_2 = V_1 \times \frac{P_1}{P_2} \times \frac{T_2}{T_1} = 2.50\ \mathrm{m^3} \times \frac{1.00}{0.0540} \times \frac{216.65}{295.15} = 34.0\ \mathrm{m^3}.$$
+
+![A weather balloon at launch and at 20 km, drawn to scale](../assets/figures/unit-05/weather-balloon.svg){fig-alt="Two circles to scale. At launch: 1.00 atm, 22 degrees Celsius, 2.50 cubic meters, 1.7 m across. At 20 km: 0.0540 atm, −56.5 degrees Celsius, 34.0 cubic meters, 4.0 m across. The pressure drop outweighs the cooling."}
+
+Read each ratio as a question before you calculate it. Lower pressure lets the gas expand, so the pressure ratio has to be bigger than 1. Cold makes it shrink, so the temperature ratio has to be smaller than 1. Here the pressure wins easily, and the balloon ends up nearly 14 times as large. That is why weather balloons look limp at launch. They are filled with room to grow.
+
+## A misreading to avoid
+
+Warm a balloon from 20 °C to 40 °C. The temperature has doubled, so surely the volume doubles?
+
+It grows by 7%. In kelvins the change is from 293 K to 313 K, and 313/293 is 1.07. The number on a Celsius thermometer doubled only because of where the Celsius scale happens to put its zero, at the freezing temperature of water. Nothing about a gas is zero there. To double the volume at constant pressure you would have to double the kelvin temperature, to 586 K, which is 313 °C.
+
+Gauge pressure sets the same trap. A tire that reads 2 atm on a gauge does not hold twice as much gas as one that reads 1 atm. The absolute pressures are 3 atm and 2 atm, so it holds half again as much. Ratios make sense only on a scale whose zero means "none." For temperature that is the kelvin scale, and for pressure it is the absolute scale. Make both conversions before you write down any ratio.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. Convert temperatures to kelvins first, every time.
+
+1. A pressure sensor on a hillside reads 88.0 kPa. Express this in atmospheres and in torr, and use the altitude figure to estimate how high the sensor is. The height should be a little over 1 km.
+2. In [Unit 3](unit-03.qmd), 7.00 g of baking soda released 0.0833 mol of carbon dioxide. What volume does the gas fill at 22 °C and 1.00 atm? It should be about the size of a large soft-drink bottle.
+3. The tire in the worked example is left in the sun and warms from 20 °C to 45 °C. Its volume hardly changes. Find the new absolute pressure and the new gauge reading. The gauge should go up by about 0.7 atm.
+4. A volatile liquid is boiled in a 0.1250 L flask until only its vapor fills the flask, at 99.5 °C and 0.985 atm. The vapor has a mass of 0.234 g. Is the liquid more likely to be acetone, C~3~H~6~O, or butanol, C~4~H~10~O? The two molar masses differ by 16 g/mol, so the data should decide clearly.
+5. A camp stove burns 100. g of propane, C~3~H~8~. What volume of carbon dioxide does it give off at 25 °C and 1.00 atm? Expect between 150 and 180 L, about as much as a bathtub holds.
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 9.1, Gas Pressure](https://openstax.org/books/chemistry-2e/pages/9-1-gas-pressure), for pressure, barometers and units;
+- [Section 9.2, Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law](https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law);
+- [Section 9.3, Stoichiometry of Gaseous Substances, Mixtures, and Reactions](https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions), for density, molar mass and reactions.
+
+The [resources page](../resources/index.qmd) lists the course's free materials.
+
+## Where this goes next
+
+So far every gas has been pure. Air is not, and neither is the gas bubbling up through water in a laboratory, nor the mixture in a diver's tank. [Unit 6](unit-06.qmd) asks what each gas in a mixture contributes, then looks at the molecules themselves: how fast they move, why a helium balloon goes flat overnight, and what happens to $PV = nRT$ when a gas is squeezed so hard that its molecules can no longer ignore one another.

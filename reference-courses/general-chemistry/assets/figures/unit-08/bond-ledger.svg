@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="t d">
+<title id="t">Breaking bonds costs energy; making bonds pays it back</title>
+<desc id="d">Bars of bond energy. Broken: C double bond C, 611, and H–H, 436, total 1047 kJ. Formed: C–C, 345, and two C–H, 830, total 1175 kJ. The difference is 128 kJ released, close to the 136.4 kJ from formation values.</desc>
+<rect x="0.5" y="0.5" width="679" height="419" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Breaking bonds costs energy; making bonds pays it back</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Ethylene and hydrogen forming ethane: C<tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86">H</tspan><tspan dy="2.86" font-size="11">4</tspan><tspan dy="-2.86"> + H</tspan><tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86"> → C</tspan><tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86">H</tspan><tspan dy="2.86" font-size="11">6</tspan></text>
+<line x1="84.0" y1="352.0" x2="440.0" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="352.0" x2="84.0" y2="352.0" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="356.6" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0</text>
+<line x1="84.0" y1="310.8" x2="440.0" y2="310.8" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="310.8" x2="84.0" y2="310.8" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="315.4" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">200</text>
+<line x1="84.0" y1="269.5" x2="440.0" y2="269.5" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="269.5" x2="84.0" y2="269.5" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="274.1" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">400</text>
+<line x1="84.0" y1="228.3" x2="440.0" y2="228.3" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="228.3" x2="84.0" y2="228.3" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="232.9" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">600</text>
+<line x1="84.0" y1="187.1" x2="440.0" y2="187.1" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="187.1" x2="84.0" y2="187.1" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="191.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">800</text>
+<line x1="84.0" y1="145.8" x2="440.0" y2="145.8" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="145.8" x2="84.0" y2="145.8" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="150.4" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">1000</text>
+<line x1="84.0" y1="104.6" x2="440.0" y2="104.6" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="104.6" x2="84.0" y2="104.6" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="109.2" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">1200</text>
+<line x1="84.0" y1="352.0" x2="440.0" y2="352.0" stroke="#6b6862" stroke-width="1.3"/>
+<line x1="84.0" y1="84.0" x2="84.0" y2="352.0" stroke="#6b6862" stroke-width="1.3"/>
+<text x="37.1" y="218.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 37.1 218.0)">Energy (kJ)</text>
+<rect x="115.2" y="226.0" width="124.6" height="126.0" rx="0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="177.4" y="294.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">C=C  611</text>
+<rect x="115.2" y="136.2" width="124.6" height="89.9" rx="0" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="177.4" y="186.1" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">H–H  436</text>
+<text x="177.4" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2a5d7b" text-anchor="middle" font-weight="bold">bonds broken</text>
+<text x="177.4" y="389.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#2a5d7b" text-anchor="middle">energy in: 1047 kJ</text>
+<rect x="284.2" y="280.9" width="124.6" height="71.1" rx="0" fill="#cf8560" stroke="#9a4524" stroke-width="1.4"/>
+<text x="346.6" y="321.4" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">C–C  345</text>
+<rect x="284.2" y="109.8" width="124.6" height="171.1" rx="0" fill="#f6e4da" stroke="#9a4524" stroke-width="1.4"/>
+<text x="346.6" y="200.3" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">2 C–H  830</text>
+<text x="346.6" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#9a4524" text-anchor="middle" font-weight="bold">bonds formed</text>
+<text x="346.6" y="389.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#9a4524" text-anchor="middle">energy out: 1175 kJ</text>
+<line x1="244.2" y1="136.2" x2="440.0" y2="136.2" stroke="#1c1b19" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="424.0" y1="129.8" x2="424.0" y2="116.2" stroke="#1c1b19" stroke-width="2"/>
+<polygon points="424.0,109.8 427.7,117.8 420.3,117.8" fill="#1c1b19"/>
+<polygon points="424.0,136.2 420.3,128.2 427.7,128.2" fill="#1c1b19"/>
+<text x="456.0" y="124.2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" font-weight="bold">extra energy given out:</text>
+<text x="456.0" y="143.2" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#9a4524" font-weight="bold">about 128 kJ</text>
+<text x="456.0" y="170.2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">so Δ<tspan font-style="italic">H</tspan> is about −128 kJ</text>
+<text x="456.0" y="208.2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">From formation values:</text>
+<text x="456.0" y="227.2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">Δ<tspan font-style="italic">H</tspan> = −136.4 kJ</text>
+<text x="456.0" y="265.2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d">The four C–H bonds</text>
+<text x="456.0" y="284.2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d">already in ethylene are</text>
+<text x="456.0" y="303.2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d">left alone, so they do</text>
+<text x="456.0" y="322.2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d">not enter the ledger.</text>
+</svg>

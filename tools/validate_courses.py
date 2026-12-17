@@ -31,6 +31,7 @@ KINDS = {"site", "course", "direction"}
 STATUSES = {
     "Current offering",
     "Maintained public reference",
+    "Synthetic reference",
     "In development",
     "No public materials yet",
     "Curriculum direction",
@@ -55,6 +56,7 @@ KIND_STATUS = {
     "site": {
         "Current offering",
         "Maintained public reference",
+        "Synthetic reference",
         "In development",
         "Archived resource",
     },

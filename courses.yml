@@ -1,10 +1,11 @@
-# Course registry — the authoritative source for every public course record.
+# Course registry: the authoritative source for every public course record.
 #
 # Governed by TEACHING_PORTFOLIO_ARCHITECTURE.md sections 3, 4 and 6. Read by
 # the Course Library (courses.qmd) through Quarto's native listing facility.
 # Nothing else on the site should restate a course title, status, summary,
-# or URL: change it here and the Library follows.
-# tools/validate_courses.py enforces every rule below and fails the render.
+# or URL without explicit architectural approval: change it here and the
+# Library follows. tools/validate_courses.py enforces every rule below and
+# fails the render.
 #
 # Fields
 #   order      required. Curated display position, a unique positive integer.
@@ -12,106 +13,67 @@
 #              never by a visitor-facing sort menu, so this is the only thing
 #              that decides sequence. Leave gaps when inserting is likely.
 #   title      required. Course name as the public site shows it.
-#   code       optional. University catalog number. Omit when not known.
+#   code       optional. University or synthetic catalog number. Omit if unknown.
 #   level      required. Undergraduate | Graduate.
 #   kind       required. site | course | direction.
 #                site      a public course-material site exists; the record links to it.
 #                course    a real catalog course with no public site; never links.
 #                direction planning-stage curriculum area; never links.
 #   status     required. Public-material status, not the course's existence:
-#                Current offering | Maintained public reference | In development
-#                | No public materials yet | Curriculum direction | Archived resource
-#              `In development` is legal for a linked site as well as an unlinked
-#              course: a public collection may be published while it is still
-#              being assembled. The site must then say plainly that dates,
-#              policies, assessments, and readings remain provisional (control
-#              section 4). `No public materials yet` stays course-only.
+#                Current offering | Maintained public reference | Synthetic reference
+#                | In development | No public materials yet | Curriculum direction
+#                | Archived resource
+#              `Synthetic reference` marks a full synthetic demonstration course
+#              site built with governed-courseware-harness, with no real
+#              institution, instructor, or enrolled students behind it.
 #   group      required. Curriculum grouping, shared across levels.
-#   summary    required. One concise catalog sentence. Not curriculum content.
+#   summary    required. Concise catalog description. Not curriculum content.
 #   path       ONLY for kind: site. The public URL. Absent means non-clickable.
 #   image      optional. The course mark: the object cut out of the course's
-#              poster, written by tools/make_library_marks.py. (Until 2026-11-13
-#              this was a thumbnail of the whole poster.) Name the 80 px file,
-#              <slug>-mark.webp. Its -2x and -3x companions must sit beside it;
-#              the Library offers them to denser screens. Absent is fine. Any
-#              kind may carry one: artwork is not what separates a published
-#              site from a planning-stage direction (control section 2, display
-#              invariant 4) -- the link, the call to action, and the status
-#              line are.
-#   reviewed   optional. Last substantive review date. NEVER invent one; omit
-#              until a real review date is curated.
+#              poster, written by tools/make_library_marks.py. Name the 80 px
+#              file, <slug>-mark.webp, with -2x and -3x companions beside it.
+#   reviewed   optional. Last substantive review date (YYYY-MM-DD). Never invent one.
 #   categories derived index of [level, status, group] so Quarto's listing can
-#              filter on all three. Mirror the typed fields above; do not add
-#              values that are not already one of them.
-#
-# Unknown values are omitted, never guessed. See section 6 of the control.
+#              filter on all three. Mirror the typed fields above exactly.
 
 # ---------------------------------------------------------------------------
-# Undergraduate public course sites — curriculum order, not alphabetical.
+# Live university course site
 # ---------------------------------------------------------------------------
 
 - order: 10
   title: "Intro to Statistics"
+  code: "MATH 21003"
   level: Undergraduate
   kind: site
   status: "Current offering"
   group: "Introductory statistics"
-  summary: "Data, evidence, models, uncertainty, and simulation."
+  summary: "Live Spring 2027 open-source statistics course (data, causal diagrams, models, uncertainty, and simulation), initially built under deterministic harness governance and iteratively refined directly through classroom teaching. Graded work and LMS logistics stay in Blackboard."
   path: "/intro-stats/"
   image: "assets/images/course-motifs/marks/intro-stats-mark.webp"
   categories: ["Undergraduate", "Current offering", "Introductory statistics"]
 
-- order: 20
-  title: "Intro to Mathematical Software"
+# ---------------------------------------------------------------------------
+# Synthetic reference courses (governed-courseware-harness demonstrations)
+# ---------------------------------------------------------------------------
+
+- order: 110
+  title: "Introductory Physics I: Mechanics"
+  code: "SYN-PHYS-1410"
   level: Undergraduate
   kind: site
-  status: "Current offering"
-  group: "Computing and workflow"
-  summary: "LaTeX, R, Quarto, reproducible workflow, and careful AI-assisted work."
-  path: "/math-software/"
-  image: "assets/images/course-motifs/marks/intro-math-software-mark.webp"
-  categories: ["Undergraduate", "Current offering", "Computing and workflow"]
+  status: "Synthetic reference"
+  group: "Synthetic STEM reference"
+  summary: "Full 15-week algebra and trigonometry mechanics synthetic demonstration course built with governed-courseware-harness: 15 weekly units, 5 ungraded companion CSV practice labs (67,148 words), 67 SVG figures, and 11 datasets at zero textbook cost. No real university, instructor, or graded LMS data stands behind it."
+  path: "/intro-physics/"
+  categories: ["Undergraduate", "Synthetic reference", "Synthetic STEM reference"]
 
-# ---------------------------------------------------------------------------
-# Graduate — curriculum directions.
-# Seeded only from what the governing materials support. See control section 7.
-# ---------------------------------------------------------------------------
-
-- order: 300
-  title: "Regression and Generalized Linear Models"
-  level: Graduate
-  kind: direction
-  status: "Curriculum direction"
-  group: "Modeling and regression"
-  summary: "Graduate regression resting on the estimation and likelihood theory of the mathematical-statistics sequence. A planning-stage direction, not a scheduled course."
-  categories: ["Graduate", "Curriculum direction", "Modeling and regression"]
-
-- order: 310
-  title: "Computational Statistics"
-  level: Graduate
-  kind: direction
-  status: "Curriculum direction"
-  group: "Computing and workflow"
-  summary: "Computation as a tool for statistical reasoning, with reproducible analysis as the working standard. A planning-stage direction, not a scheduled course."
-  image: "assets/images/course-motifs/marks/computational-statistics-mark.webp"
-  categories: ["Graduate", "Curriculum direction", "Computing and workflow"]
-
-- order: 320
-  title: "Bayesian Modeling"
-  level: Graduate
-  kind: direction
-  status: "Curriculum direction"
-  group: "Bayesian methods"
-  summary: "Graduate Bayesian modeling and workflow, following the conditional-probability and likelihood foundations of the mathematical-statistics sequence. A planning-stage direction, not a scheduled course."
-  image: "assets/images/course-motifs/marks/bayesian-modeling-mark.webp"
-  categories: ["Graduate", "Curriculum direction", "Bayesian methods"]
-
-- order: 330
-  title: "Causal Inference"
-  level: Graduate
-  kind: direction
-  status: "Curriculum direction"
-  group: "Design and causal evidence"
-  summary: "Estimands, identification, and causal reasoning at the graduate level. A planning-stage direction, not a scheduled course."
-  image: "assets/images/course-motifs/marks/causal-inference-mark.webp"
-  categories: ["Graduate", "Curriculum direction", "Design and causal evidence"]
+- order: 120
+  title: "General Chemistry I"
+  code: "SYN-CHEM-1402"
+  level: Undergraduate
+  kind: site
+  status: "Synthetic reference"
+  group: "Synthetic STEM reference"
+  summary: "Full 15-week lecture synthetic demonstration course built with governed-courseware-harness: 15 weekly units (56,630 words), 75 SVG figures, and 58 live-verified OpenStax Chemistry 2e section links under CC BY-NC-SA 4.0. No real university, instructor, or graded LMS data stands behind it."
+  path: "/general-chemistry/"
+  categories: ["Undergraduate", "Synthetic reference", "Synthetic STEM reference"]

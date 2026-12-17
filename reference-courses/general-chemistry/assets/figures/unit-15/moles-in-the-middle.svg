@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 468" width="680" height="468" role="img" aria-labelledby="t d">
+<title id="t">Almost every calculation passes through moles</title>
+<desc id="d">Moles in the center, joined to six boxes: mass by molar mass, particles by Avogadro's number, volume of solution by molarity, gas volume by PV = nRT, heat by enthalpy of reaction, and another substance by coefficients.</desc>
+<rect x="0.5" y="0.5" width="679" height="467" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Almost every calculation passes through moles</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Each arrow names the conversion and the unit of the course that covers it</text>
+<line x1="123.6" y1="151.4" x2="274.0" y2="238.9" stroke="#2a5d7b" stroke-width="2.6"/>
+<polygon points="281.6,243.4 269.6,242.2 274.6,233.5" fill="#2a5d7b"/>
+<polygon points="116.0,147.0 128.1,148.2 123.0,156.9" fill="#2a5d7b"/>
+<rect x="22.0" y="92.0" width="188.0" height="52.0" rx="8" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="116.0" y="113.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">mass</text>
+<text x="116.0" y="131.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">grams</text>
+<line x1="340.0" y1="147.8" x2="340.0" y2="213.2" stroke="#2a5d7b" stroke-width="2.6"/>
+<polygon points="340.0,222.0 334.9,211.0 345.1,211.0" fill="#2a5d7b"/>
+<polygon points="340.0,139.0 345.1,150.0 334.9,150.0" fill="#2a5d7b"/>
+<rect x="246.0" y="84.0" width="188.0" height="52.0" rx="8" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="340.0" y="105.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">number of particles</text>
+<text x="340.0" y="123.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">atoms or molecules</text>
+<line x1="556.4" y1="151.4" x2="406.0" y2="238.9" stroke="#2f6d49" stroke-width="2.6"/>
+<polygon points="398.4,243.4 405.4,233.5 410.4,242.2" fill="#2f6d49"/>
+<polygon points="564.0,147.0 557.0,156.9 551.9,148.2" fill="#2f6d49"/>
+<rect x="470.0" y="92.0" width="188.0" height="52.0" rx="8" fill="#dfeee5" stroke="#2f6d49" stroke-width="1.4"/>
+<text x="564.0" y="113.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">volume of solution</text>
+<text x="564.0" y="131.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">liters</text>
+<line x1="123.7" y1="364.8" x2="273.0" y2="283.8" stroke="#7d5a0e" stroke-width="2.6"/>
+<polygon points="280.8,279.6 273.5,289.3 268.7,280.4" fill="#7d5a0e"/>
+<polygon points="116.0,369.0 123.3,359.3 128.1,368.2" fill="#7d5a0e"/>
+<rect x="22.0" y="372.0" width="188.0" height="52.0" rx="8" fill="#f8edd3" stroke="#7d5a0e" stroke-width="1.4"/>
+<text x="116.0" y="393.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">gas volume</text>
+<text x="116.0" y="411.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">with <tspan font-style="italic">P</tspan> and <tspan font-style="italic">T</tspan></text>
+<line x1="340.0" y1="368.2" x2="340.0" y2="310.8" stroke="#1c1b19" stroke-width="2.6"/>
+<polygon points="340.0,302.0 345.1,313.0 334.9,313.0" fill="#1c1b19"/>
+<polygon points="340.0,377.0 334.9,366.0 345.1,366.0" fill="#1c1b19"/>
+<rect x="246.0" y="380.0" width="188.0" height="52.0" rx="8" fill="#efede7" stroke="#1c1b19" stroke-width="1.4"/>
+<text x="340.0" y="401.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">another substance</text>
+<text x="340.0" y="419.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">moles of it</text>
+<line x1="556.3" y1="364.8" x2="407.0" y2="283.8" stroke="#9a4524" stroke-width="2.6"/>
+<polygon points="399.2,279.6 411.3,280.4 406.5,289.3" fill="#9a4524"/>
+<polygon points="564.0,369.0 551.9,368.2 556.7,359.3" fill="#9a4524"/>
+<rect x="470.0" y="372.0" width="188.0" height="52.0" rx="8" fill="#f6e4da" stroke="#9a4524" stroke-width="1.4"/>
+<text x="564.0" y="393.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">heat</text>
+<text x="564.0" y="411.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">kilojoules</text>
+<ellipse cx="340.0" cy="262.0" rx="66.0" ry="40.0" fill="#d9b25a" stroke="#1c1b19" stroke-width="1.6"/>
+<text x="340.0" y="269.0" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1c1b19" text-anchor="middle" font-weight="bold">moles</text>
+<text x="168.0" y="203.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2a5d7b" text-anchor="end" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">molar mass</text>
+<text x="168.0" y="221.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Unit 2</text>
+<text x="354.0" y="172.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2a5d7b" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Avogadro's</text>
+<text x="354.0" y="190.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">number, Unit 2</text>
+<text x="512.0" y="203.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2f6d49" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">molarity</text>
+<text x="512.0" y="221.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Unit 4</text>
+<text x="168.0" y="300.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#7d5a0e" text-anchor="end" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke"><tspan font-style="italic">PV</tspan> = <tspan font-style="italic">nRT</tspan></text>
+<text x="168.0" y="318.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Unit 5</text>
+<text x="354.0" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">coefficients</text>
+<text x="354.0" y="354.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Unit 3</text>
+<text x="512.0" y="300.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#9a4524" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Δ<tspan font-style="italic">H</tspan> of reaction</text>
+<text x="512.0" y="318.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Unit 8</text>
+<text x="22.0" y="456.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Equilibrium and rate problems start here too, with moles divided by volume.</text>
+</svg>

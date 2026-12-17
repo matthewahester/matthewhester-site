@@ -1,0 +1,247 @@
+# Unit 8: Reaction Enthalpy and Hess's Law
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The meals, batches and situations in them are invented for teaching. Enthalpies of formation, bond energies and other constants are ordinary reference values, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+A city is replacing its old buses and has narrowed the choice to three fuels: natural gas, propane and hydrogen. Two numbers would help the council decide. How much heat does each kilogram of fuel give? And how much carbon dioxide comes with that heat?
+
+You could build three engines and run them. Or you could open a table in the back of a chemistry book, do about six lines of arithmetic, and have both numbers for every fuel on the list, including some that no one has ever put in a bus. The arithmetic works because the heat of a reaction depends only on where it starts and where it finishes. This unit shows why that is so useful, and how to use it.
+
+### Why a table can stand in for an experiment
+
+[Unit 7](unit-07.qmd) measured heat with foam cups. The method is good for a process that is quick, clean and wet. It is no help for a reaction that takes a century, or needs a furnace, or always makes two products at once when you want only one.
+
+Burning carbon to carbon *monoxide* is an example. Try it and you always get some carbon dioxide as well, so the heat you measure is the heat of a mixture of reactions. Yet the value for pure carbon monoxide appears in every table, quoted to a tenth of a kilojoule. It comes from a calculation, using two reactions that *can* be run cleanly, and by the end of this unit you will have done that calculation yourself.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- read a thermochemical equation, and adjust $\Delta H$ when the equation is reversed or multiplied;
+- treat $\Delta H$ as a conversion factor between moles and kilojoules in stoichiometry;
+- combine known reactions with Hess's law to find the enthalpy change of an unknown one;
+- write the formation reaction of a compound, and use a table of standard enthalpies of formation;
+- estimate a reaction enthalpy from average bond energies, and say why the result is only an estimate;
+- explain whether bond breaking and bond making take in energy or give it out.
+
+## Words we will use carefully
+
+- **Enthalpy, $H$.** A property of a system whose change, $\Delta H$, equals the heat exchanged at constant pressure.
+- **Enthalpy of reaction, $\Delta H_\mathrm{rxn}$.** The enthalpy change for a reaction in the amounts shown by its equation.
+- **Thermochemical equation.** A balanced equation written together with its $\Delta H$.
+- **Hess's law.** If a reaction can be written as a sum of steps, its $\Delta H$ is the sum of the $\Delta H$ values of the steps.
+- **Standard state.** The pure substance at a pressure of 1 bar (very nearly 1 atm), here at 25 °C.
+- **Standard enthalpy of formation, $\Delta H_f^\circ$.** The enthalpy change when one mole of a compound forms from its elements, all in their standard states.
+- **Enthalpy of combustion.** The enthalpy change when one mole of a substance burns completely in oxygen.
+- **Average bond energy.** The typical energy needed to break one mole of a given kind of bond in the gas phase.
+
+## Heat that belongs to an equation
+
+### The enthalpy of reaction
+
+Most chemistry happens in containers open to the air, at constant pressure. The heat exchanged under those conditions is the enthalpy change, $\Delta H$. It has the sign you learned in the last unit: negative when heat is given out, positive when it is taken in.
+
+A balanced equation with its $\Delta H$ beside it is a complete statement about heat. For methane, the main part of natural gas:
+
+$$\mathrm{CH_4}(g) + 2\,\mathrm{O_2}(g) \longrightarrow \mathrm{CO_2}(g) + 2\,\mathrm{H_2O}(l), \qquad \Delta H = -890.5\ \mathrm{kJ}.$$
+
+This says that when one mole of methane burns with two moles of oxygen, 890.5 kJ leaves the system. The states are part of the statement. If the water stays as vapor, only 802.5 kJ is released. The rest would come out only when the vapor condensed.
+
+### Rules that follow from the equation
+
+Since $\Delta H$ belongs to the amounts in the equation, it changes when the equation does.
+
+![How reversing or doubling an equation changes its enthalpy of reaction](../assets/figures/unit-08/equation-rules.svg){fig-alt="Three enthalpy diagrams to one scale. Methane burning falls 890.5 kJ. The reverse reaction climbs 890.5 kJ. The doubled reaction falls 1781.0 kJ, twice as far."}
+
+Double every coefficient and twice as much methane burns, so $\Delta H$ doubles. Turn the equation around and the heat must flow the other way, so the sign changes. If that were not so, you could run a reaction forward and then backward, finish where you began, and have energy left over for nothing. No one has ever managed that.
+
+### Stoichiometry with a heat term
+
+A thermochemical equation gives one more kind of conversion factor. For propane, the fuel in a barbecue tank,
+
+$$\mathrm{C_3H_8}(g) + 5\,\mathrm{O_2}(g) \longrightarrow 3\,\mathrm{CO_2}(g) + 4\,\mathrm{H_2O}(l), \qquad \Delta H = -2219.9\ \mathrm{kJ},$$
+
+so 100. g of propane gives
+
+$$100.\ \mathrm{g} \times \frac{1\ \mathrm{mol\ C_3H_8}}{44.097\ \mathrm{g}} \times \frac{-2219.9\ \mathrm{kJ}}{1\ \mathrm{mol\ C_3H_8}} = -5.03 \times 10^3\ \mathrm{kJ}.$$
+
+That is enough, with no losses, to bring about 15 liters of cold water to a boil. The kilojoules sit in the chain where grams or liters sat before, and the ratio could just as well have been taken per mole of oxygen used or per mole of water formed.
+
+## Adding equations: Hess's law
+
+### Only the start and the finish matter
+
+Enthalpy is a property of the substances present, like the altitude of a place. If you walk from a valley to a ridge, your change in altitude does not depend on the path you took, or on how many hills you crossed along the way. In the same way, the change in enthalpy between two sets of substances does not depend on the route between them. This is *Hess's law*.
+
+Inside a hot engine, nitrogen and oxygen from the air combine to form nitrogen monoxide, NO. Out in the open air, the NO goes on to react with more oxygen and becomes nitrogen dioxide, NO~2~, the brown gas in smog.
+
+![Enthalpy levels for nitrogen and oxygen forming nitrogen dioxide in one step or two](../assets/figures/unit-08/hess-ladder.svg){fig-alt="Enthalpy ladder. Start, N2 plus 2 O2, at 0. Step 1 climbs 180.5 kJ to 2 NO plus O2. Step 2 falls 114.1 kJ to 2 NO2. The direct route climbs 66.4 kJ from the start to the same final level."}
+
+The two steps can be added like algebraic equations, with whatever appears on both sides canceling:
+
+$$\mathrm{N_2} + \mathrm{O_2} \longrightarrow 2\,\mathrm{NO}, \qquad \Delta H = +180.5\ \mathrm{kJ}$$
+
+$$2\,\mathrm{NO} + \mathrm{O_2} \longrightarrow 2\,\mathrm{NO_2}, \qquad \Delta H = -114.1\ \mathrm{kJ}$$
+
+$$\mathrm{N_2} + 2\,\mathrm{O_2} \longrightarrow 2\,\mathrm{NO_2}, \qquad \Delta H = +66.4\ \mathrm{kJ}$$
+
+The 2 NO made in the first step is used up in the second, so it disappears from the sum. You do not need to know whether the reaction really goes by these two steps. Any set of steps that adds up to the right overall equation gives the right $\Delta H$.
+
+### One table for every reaction
+
+If any route will do, choose one that works for everything. Take the reactants apart into their elements, then put the elements together again as products. Nobody would carry out a reaction that way, but Hess's law does not mind.
+
+For each compound, then, only one number is needed: its *standard enthalpy of formation*, $\Delta H_f^\circ$, the enthalpy change when one mole of it forms from its elements in their standard states. The formation value of an element in its ordinary form, such as O~2~ gas or solid carbon as graphite, is zero, because nothing has to be done to it.
+
+Writing the formation reaction itself is a good habit, because it shows exactly what the number refers to. For ethanol it is
+
+$$2\,\mathrm{C}(s) + 3\,\mathrm{H_2}(g) + \tfrac{1}{2}\,\mathrm{O_2}(g) \longrightarrow \mathrm{C_2H_5OH}(l), \quad \Delta H_f^\circ = -277.6\ \mathrm{kJ/mol}.$$
+
+Two things are fixed. There is exactly one mole of the compound on the right, even if that forces a fraction on the left. And everything on the left is an element in its ordinary form, so hydrogen and oxygen appear as H~2~ and O~2~ and never as single atoms. A negative value says that the compound sits lower in enthalpy than its elements, as most do. A few, such as NO and ethylene, sit higher, and their formation values are positive.
+
+| Substance | $\Delta H_f^\circ$, kJ/mol | Substance | $\Delta H_f^\circ$, kJ/mol |
+|---|---|---|---|
+| CO~2~(*g*) | −393.5 | C~2~H~5~OH(*l*) | −277.6 |
+| CO(*g*) | −110.5 | C~6~H~12~O~6~(*s*) | −1273.3 |
+| H~2~O(*l*) | −285.8 | CaCO~3~(*s*) | −1207.6 |
+| H~2~O(*g*) | −241.8 | CaO(*s*) | −634.9 |
+| CH~4~(*g*) | −74.6 | Mg(OH)~2~(*s*) | −924.5 |
+| C~3~H~8~(*g*) | −103.8 | C~2~H~4~(*g*) | +52.4 |
+| NO(*g*) | +90.3 | C~2~H~6~(*g*) | −84.0 |
+
+Making lime from limestone, a step in producing cement, shows how the table is used.
+
+![Enthalpies of limestone and of its products, both measured from the elements](../assets/figures/unit-08/formation-route.svg){fig-alt="Enthalpy levels measured from the elements at zero. Calcium carbonate lies at −1207.6 kJ and calcium oxide plus carbon dioxide at −1028.4 kJ. Going from the first to the second climbs 179.2 kJ."}
+
+Each side of the equation sits at some depth below its elements. The reaction enthalpy is the difference between the two depths:
+
+$$\Delta H^\circ = \sum n\,\Delta H_f^\circ(\text{products}) - \sum n\,\Delta H_f^\circ(\text{reactants}),$$
+
+where each $n$ is a coefficient from the equation. For the limestone,
+
+$$\Delta H^\circ = [(-634.9) + (-393.5)] - (-1207.6) = +179.2\ \mathrm{kJ}.$$
+
+The positive sign means that heat has to be supplied the whole time, which is why a cement kiln burns so much fuel. Two slips are common here: forgetting to multiply by a coefficient, and losing a minus sign when subtracting a negative number. Writing each side's total on its own line before subtracting prevents both.
+
+## Estimating from bonds
+
+### Breaking costs, making pays
+
+Formation values tell you how much heat a reaction gives but not why. For that, look at the bonds. Two atoms that are bonded have lower energy than the same two atoms apart. It always takes energy to pull them away from each other, and energy always comes out when they join. A reaction breaks some bonds and makes others, and the balance between the two decides the sign of $\Delta H$:
+
+$$\Delta H \approx \sum(\text{energy of bonds broken}) - \sum(\text{energy of bonds formed}).$$
+
+![Average bond energies spent and recovered when ethylene takes up hydrogen](../assets/figures/unit-08/bond-ledger.svg){fig-alt="Bars of bond energy. Broken: C double bond C, 611, and H–H, 436, total 1047 kJ. Formed: C–C, 345, and two C–H, 830, total 1175 kJ. The difference is 128 kJ released, close to the 136.4 kJ from formation values."}
+
+Here are average values for some common bonds, in kJ/mol:
+
+| Bond | Energy | Bond | Energy |
+|---|---|---|---|
+| H–H | 436 | C–C | 345 |
+| C–H | 415 | C=C | 611 |
+| O–H | 464 | O=O | 498 |
+| N–H | 390 | C=O (in CO~2~) | 799 |
+| H–Cl | 431 | N≡N | 946 |
+
+When ethylene takes up hydrogen, the bonds formed are worth 128 kJ more than the bonds broken, so about 128 kJ is released. Formation values give 136.4 kJ. The estimate misses by about 6%, because a C–H bond does not have exactly the same strength in every molecule and the table lists an average over many. The method also assumes that everything is a gas. Use it for a quick estimate, or when no formation value exists, and use formation values when you need accuracy.
+
+Fuels now make sense. Burning methane breaks C–H and O=O bonds and forms the very strong bonds of CO~2~ and H~2~O. Most of the heat of any fire comes from making those product bonds, and not from something stored inside the fuel and let loose when it breaks.
+
+### Which method should you use?
+
+You now have several ways to the same quantity, and the data in front of you decide between them. If formation values are available for everything in the equation, use them. They are accurate, and the method never changes. If you are given other reactions and their enthalpy changes, add them up with Hess's law. If all you have is the structures of the molecules, estimate from bond energies and report the result as an estimate. And if the reaction will run cleanly in a cup, measure it, because every one of the tables began that way.
+
+## Worked example: a hot dinner without a flame
+
+A flameless heater for camping meals contains powdered magnesium. Add water and it reacts:
+
+$$\mathrm{Mg}(s) + 2\,\mathrm{H_2O}(l) \longrightarrow \mathrm{Mg(OH)_2}(s) + \mathrm{H_2}(g).$$
+
+How much magnesium would it take to warm a 230. g meal from 10 °C to 65 °C, if the food has a specific heat of 3.5 J/(g·°C) and no heat is lost?
+
+**Step 1: find $\Delta H$ from formation values.** Magnesium and hydrogen are elements, so they count as zero:
+
+$$\Delta H^\circ = (-924.5) - 2(-285.8) = -352.9\ \mathrm{kJ}$$
+
+for each mole of magnesium.
+
+**Step 2: find the heat the meal needs**, as in Unit 7:
+
+$$q = (230.\ \mathrm{g})(3.5\ \mathrm{J/(g \cdot {}^\circ C)})(55\ {}^\circ\mathrm{C}) = 4.43 \times 10^4\ \mathrm{J} = 44.3\ \mathrm{kJ}.$$
+
+**Step 3: convert kilojoules to grams of magnesium.**
+
+$$44.3\ \mathrm{kJ} \times \frac{1\ \mathrm{mol\ Mg}}{352.9\ \mathrm{kJ}} \times \frac{24.305\ \mathrm{g}}{1\ \mathrm{mol}} = 3.1\ \mathrm{g\ Mg}.$$
+
+**Checking the result.** About 3 grams, less than a teaspoon of powder, to heat a whole meal. That seems too little until you compare sizes. The reaction gives 14.5 kJ for each gram of magnesium, and warming one gram of food takes only 0.19 kJ, so a gram of metal can heat about 75 grams of food. Real heaters hold two or three times the calculated amount, because a good part of the heat escapes or boils off water. The equation also gives a warning. Each mole of magnesium makes a mole of hydrogen, about 3 L of flammable gas here, so these heaters must never be used in a closed space or near a flame.
+
+## Worked example: the heat of a reaction nobody can run
+
+Carbon and hydrogen do not simply combine to form methane when you mix them. Even so, find $\Delta H$ for
+
+$$\mathrm{C}(s) + 2\,\mathrm{H_2}(g) \longrightarrow \mathrm{CH_4}(g)$$
+
+from three combustions that are easy to measure:
+
+(a) C(*s*) + O~2~(*g*) → CO~2~(*g*), with $\Delta H = -393.5$ kJ;
+
+(b) H~2~(*g*) + ½ O~2~(*g*) → H~2~O(*l*), with $\Delta H = -285.8$ kJ;
+
+(c) CH~4~(*g*) + 2 O~2~(*g*) → CO~2~(*g*) + 2 H~2~O(*l*), with $\Delta H = -890.5$ kJ.
+
+**Step 1: put each substance in the target where it belongs.** One C on the left: use (a) as it stands. Two H~2~ on the left: use (b) doubled, $\Delta H = -571.6$ kJ. One CH~4~ on the *right*: it is on the left of (c), so reverse (c), and $\Delta H$ becomes $+890.5$ kJ.
+
+**Step 2: add and cancel.** On the left there is one O~2~ from (a), one from the doubled (b), and CO~2~ and 2 H~2~O from the reversed (c). On the right there is CO~2~ from (a), 2 H~2~O from (b), and CH~4~ and 2 O~2~ from (c). The oxygen, the carbon dioxide and the water all cancel, and the target equation is left.
+
+**Step 3: add the enthalpy changes.**
+
+$$\Delta H = -393.5 - 571.6 + 890.5 = -74.6\ \mathrm{kJ}.$$
+
+**Checking the result.** This is a formation reaction, one mole of compound from its elements, and the value matches the table entry for methane. That is no coincidence, because it is how such entries are obtained. Notice too that a fairly small number came out of three large ones. An error of only 0.1% in the methane combustion would shift the result by almost 1 kJ, more than 1% of it, which is why combustion measurements are made with such care.
+
+### The same reasoning in a new setting: choosing fuel for the buses
+
+Return to the council's question. The equation for each fuel and the formation table give the heat of combustion, with no engine required. For propane, for example, the products are 3 CO~2~ and 4 H~2~O, and
+
+$$\Delta H^\circ = [3(-393.5) + 4(-285.8)] - (-103.8) = -2219.9\ \mathrm{kJ}.$$
+
+Divide by the molar mass for the heat per gram, and by the 3 moles of CO~2~ for the heat that comes with each mole of carbon dioxide.
+
+![Heat of combustion of six fuels, per gram of fuel and per mole of carbon dioxide](../assets/figures/unit-08/fuel-comparison.svg){fig-alt="Two bar charts. Per gram: hydrogen 141.8 kJ, methane 55.5, propane 50.3, carbon 32.8, ethanol 29.7, glucose 15.6. Per mole of CO2: methane 891 kJ, propane 740, ethanol 683, glucose 467, carbon 394; hydrogen makes none."}
+
+The ranking depends on the question. Per gram, hydrogen is far ahead, since its molecules are so light. Per mole of carbon dioxide, hydrogen is in a class of its own, and natural gas comes next, with more than twice the heat of coal for the same emission. The calculation is honest about what it leaves out as well. It says nothing about how the hydrogen was made, how heavy its tank must be, or how much natural gas leaks before it is burned. Chemistry supplies the numbers. The choice still belongs to the council.
+
+## A misreading to avoid
+
+Biology classes often say that energy is "stored in the bonds" of sugar or ATP and is "released when the bonds break." Taken literally, that is backward. Breaking a bond always *costs* energy. No bond gives out energy as it breaks.
+
+A picture may help. Two magnets stuck together will not fly apart and hand you energy. You have to pull them apart, and they give energy back when they snap together again. Atoms are the same.
+
+When glucose reacts with oxygen, bonds in both are broken, at a cost. New bonds form in carbon dioxide and water, and those are stronger, so forming them pays back more than was spent. The energy you live on is the difference. It belongs to the whole reaction, oxygen included, and not to any one bond in the sugar. A sealed jar of glucose with no oxygen in it is not a useful store of energy at all. When you read "energy stored in bonds," translate it as "weaker bonds that can be traded for stronger ones."
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. Write the equation first, and predict the sign.
+
+1. Given that C~2~H~4~ + H~2~ → C~2~H~6~ has $\Delta H = -136.4$ kJ, find $\Delta H$ for 2 C~2~H~6~ → 2 C~2~H~4~ + 2 H~2~. The result should be positive.
+2. Find the enthalpy change when carbon burns to carbon monoxide, C + ½ O~2~ → CO, from these two: C + O~2~ → CO~2~, −393.5 kJ; and CO + ½ O~2~ → CO~2~, −283.0 kJ. Compare your value with the table.
+3. Use formation values to find $\Delta H$ for photosynthesis, 6 CO~2~(*g*) + 6 H~2~O(*l*) → C~6~H~12~O~6~(*s*) + 6 O~2~(*g*). It should be equal in size and opposite in sign to the combustion of glucose, about 2800 kJ.
+4. How much heat does 1.00 g of ethanol give when it burns completely to CO~2~ and liquid water? Check your result against the fuel figure.
+5. Estimate $\Delta H$ for CH~4~ + 2 O~2~ → CO~2~ + 2 H~2~O from bond energies, with everything as a gas. Then calculate it from formation values, using water vapor. The two should agree to within about 10 kJ.
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 5.3, Enthalpy](https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy), for thermochemical equations, Hess's law and formation values;
+- [Section 7.5, Strengths of Ionic and Covalent Bonds](https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds), for bond energies;
+- [Section 5.2, Calorimetry](https://openstax.org/books/chemistry-2e/pages/5-2-calorimetry), if you would like to revisit the measurements behind the tables.
+
+The [resources page](../resources/index.qmd) lists the course's free materials.
+
+## Where this goes next
+
+The table of bond energies raises a question it cannot settle. Why should a bond between carbon and oxygen be so much stronger than one between two carbons? Why do atoms bond at all, and why does carbon form four bonds and oxygen two? The explanations lie in how electrons are arranged inside atoms. [Unit 9](unit-09.qmd) goes looking for that arrangement, starting from an unlikely place: the colors of light that hot atoms give off.

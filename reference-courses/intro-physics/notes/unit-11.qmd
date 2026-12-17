@@ -1,0 +1,235 @@
+# Unit 11: Rotational Kinematics, Torque and Rotational Dynamics
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as the free-fall acceleration are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+A centrifuge takes nearly half a minute to reach full speed, and almost as long to stop. A stuck bolt that will not move with a short wrench gives way to a longer one, though you push no harder. You can open a heavy door with one finger at the handle and hardly move it with your whole hand next to the hinge. What is being changed in each of these, if not the size of the force?
+
+This unit answers four questions. How do you describe turning, when every part of a spinning object moves at a different speed? What makes a force good at turning something? Why are some objects harder to spin than others of the same mass? And how do those two ideas combine to give an angular acceleration?
+
+### Why rotation gets its own quantities
+
+Look at a spinning disk. A speck near the rim travels a long way around in one turn, and a speck near the axis hardly travels at all. If you tried to describe the motion with velocity, you would need a different value for every speck. But they all turn through the same *angle* in the same time. Use the angle and one number describes the whole disk.
+
+That single change of viewpoint pays off at once. Every equation you learned for motion along a line has a twin for rotation, with the same shape and new letters. You are not starting over. You are learning to read the same sentences in a second alphabet, and by the end of the unit the two can be written side by side.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- convert between revolutions, degrees and radians, and between revolutions per minute and radians per second;
+- use the constant-acceleration equations for rotation;
+- link the angular motion of an object to the speed and acceleration of any part of it;
+- calculate a torque from a force and its lever arm, with a sign for its direction;
+- explain how the rotational inertia of an object depends on where its mass sits;
+- use net torque equals rotational inertia times angular acceleration;
+- solve problems in which a falling object turns a pulley.
+
+## Words we will use carefully
+
+- **Radian.** The angle for which the arc length equals the radius. A full turn is $2\pi$ radians, so one radian is about 57.3°. It is a ratio of two lengths and has no unit of its own.
+- **Angular displacement, $\theta$.** The angle an object has turned through, in radians.
+- **Angular velocity, $\omega$.** The rate at which the angle changes, in rad/s. The letter is the Greek omega.
+- **Angular acceleration, $\alpha$.** The rate at which the angular velocity changes, in rad/s². The letter is the Greek alpha.
+- **Axis.** The line an object turns about.
+- **Lever arm.** The perpendicular distance from the axis to the line along which a force acts.
+- **Torque, $\tau$.** The turning effect of a force: its size times its lever arm, in N·m. The letter is the Greek tau.
+- **Rotational inertia, $I$.** A measure of how hard it is to change an object's angular velocity, in kg·m². It is also called the **moment of inertia**.
+
+## Describing rotation with one angle
+
+### Angles, arcs and speeds
+
+Mark two dots on a disk, one at 0.10 m from the axis and one at 0.20 m, and turn the disk through 60°.
+
+![Two dots on a disk turned through one angle](../assets/figures/unit-11/arc-and-angle.svg){fig-alt="A disk turned through 60°. A dot 0.10 m from the axis moves 0.105 m along its arc; a dot 0.20 m out moves 0.209 m. Beside it: arc length is rθ, speed is rω, tangential acceleration is rα."}
+
+Both dots turn through the same angle, but the outer one travels twice as far. If the angle is measured in radians, the distance along the arc is simply
+
+$$s = r\theta.$$
+
+That is what radians are for. Here 60° is 1.047 radians, so the arcs are $(0.10)(1.047) = 0.105$ m and $(0.20)(1.047) = 0.209$ m. Divide both sides by the time, and the speed of any dot is
+
+$$v = r\omega.$$
+
+Divide again, and the rate at which that speed grows, the tangential acceleration, is $a_t = r\alpha$. All three links have the same form: the linear quantity equals the radius times the angular one. They work only in radians. If your angular velocity is in revolutions per minute, convert it first: one revolution is $2\pi$ radians and one minute is 60 s.
+
+A dot on a spinning disk also has the centripetal acceleration of Unit 7. With $v = r\omega$ it takes a new form, $a_c = v^2/r = r\omega^2$. It points toward the axis, and it is there even when the disk turns at a steady rate. The tangential acceleration points along the circle and appears only when the rate is changing.
+
+### The same equations in a second alphabet
+
+Angular velocity is to angle what velocity is to position. So if the angular acceleration is constant, the algebra of Unit 3 carries over without any change.
+
+| Motion along a line | Rotation about an axis |
+|---|---|
+| $x$, in m | $\theta$, in rad |
+| $v$, in m/s | $\omega$, in rad/s |
+| $a$, in m/s² | $\alpha$, in rad/s² |
+| $v = v_0 + at$ | $\omega = \omega_0 + \alpha t$ |
+| $x - x_0 = v_0t + \tfrac12 at^2$ | $\theta - \theta_0 = \omega_0t + \tfrac12\alpha t^2$ |
+| $v^2 = v_0^2 + 2a(x-x_0)$ | $\omega^2 = \omega_0^2 + 2\alpha(\theta-\theta_0)$ |
+
+Use the same method as before. List the five quantities, find the one that is neither known nor wanted, and choose the equation that leaves it out. Choose a positive direction of turning too. The usual choice is counterclockwise.
+
+## Torque and rotational inertia
+
+### Torque: a force and where it acts
+
+Push on a door at the handle and it swings easily. Push just as hard near the hinge and it barely moves. Push at the handle but straight toward the hinge and it does not move at all. So the turning effect of a force depends on three things: how hard you push, how far from the axis, and in what direction. Torque gathers them into one number:
+
+$$\tau = F \times (\text{lever arm}) = rF\sin\phi.$$
+
+Here $r$ is the distance from the axis to the place where the force acts and $\phi$ is the angle between the force and the line from the axis to that place.
+
+![One force on a wrench in three directions, with its lever arms](../assets/figures/unit-11/lever-arm.svg){fig-alt="An 80.0 N force at the end of a 0.250 m wrench. At a right angle the lever arm is 0.250 m and the torque 20.0 N·m; at 45° the lever arm is 0.177 m and the torque 14.1 N·m; along the handle both are zero."}
+
+The lever arm is the easiest way to see it. Extend the force in both directions to make a line, then drop a perpendicular from the axis to that line. The length of the perpendicular is the lever arm. In the first panel it is the full length of the wrench. In the second, the line of the force passes closer to the axis. In the third it passes straight through the axis, the lever arm is zero, and no force, however large, would turn the bolt.
+
+Give torques signs. With counterclockwise positive, a torque that would turn the object counterclockwise is positive, and one that would turn it clockwise is negative. The net torque is the sum.
+
+Torque and work share the unit N·m, but they are different things, and only work is ever called joules. In work the force and the displacement lie along the same line. In torque the force and the lever arm are at right angles.
+
+### Rotational inertia: where the mass sits
+
+Mass measures how hard it is to change a velocity. For rotation, mass alone is not enough. Hold a broom in the middle and twist it back and forth. Then hold it at one end and try again. It is the same broom, and the second is much harder.
+
+To see why, picture one small piece of mass $m$ at a distance $r$ from the axis. Pushing it along its circle takes a force $F = ma_t = mr\alpha$, and the torque of that force is $rF = mr^2\alpha$. The distance counts twice: once because a piece farther out must be accelerated more, and once because the torque has to reach farther to do it. Adding up all the pieces gives the rotational inertia,
+
+$$I = \sum mr^2.$$
+
+![Rotational inertia of five shapes](../assets/figures/unit-11/rotational-inertia.svg){fig-alt="Formulas for five objects: hoop MR², solid disk half MR², solid sphere two fifths MR², thin rod about its center one twelfth ML², and thin rod about one end one third ML². Dots mark the axes."}
+
+The formulas in the figure come from doing that sum for whole shapes. You do not need to memorize them, but you should be able to explain their order. All of a hoop's mass is at the distance $R$, so nothing reduces the sum and $I = MR^2$. A disk has much of its mass closer in, so its value is half as large. A sphere has even more of its mass near the axis. A rod turned about its end has most of its mass far away, and its rotational inertia is four times as large as for the same rod turned about its center.
+
+So rotational inertia belongs to an object *and* an axis. Never write it down without saying which axis you mean.
+
+### Building up an object from its parts
+
+Rotational inertia adds. If an object is made of several parts that turn together about one axis, find the value for each part about that axis and add them.
+
+A playground turntable is a solid disk of mass 100 kg and radius 1.50 m. Its rotational inertia is $\tfrac12(100)(1.50)^2 = 112.5$ kg·m². Now a child of mass 25.0 kg sits on it. Treated as a small object at a distance $r$ from the axis, the child adds $mr^2$.
+
+| Where the child sits | Child's part (kg·m²) | Total (kg·m²) |
+|---|---|---|
+| at the center | 0 | 112.5 |
+| halfway out, 0.75 m | 14.1 | 126.6 |
+| at the rim, 1.50 m | 56.3 | 168.8 |
+
+At the center the child makes no difference. At the rim, a child with only a quarter of the turntable's mass adds half as much again to its rotational inertia, and anyone pushing it notices. Going from halfway out to the rim doubles the distance and multiplies the child's part by four.
+
+### The second law for rotation
+
+Put the two ideas together. A net torque gives an object an angular acceleration, and the rotational inertia resists it:
+
+$$\tau_{\text{net}} = I\alpha.$$
+
+Compare it with $F_{\text{net}} = ma$. Torque stands where force stood, rotational inertia where mass stood, and angular acceleration where acceleration stood. With that line the second alphabet is nearly complete:
+
+| Along a line | Rotation |
+|---|---|
+| force $F$ | torque $\tau$ |
+| mass $m$ | rotational inertia $I$ |
+| $F_{\text{net}} = ma$ | $\tau_{\text{net}} = I\alpha$ |
+| work $Fd$ | work $\tau\theta$ |
+| kinetic energy $\tfrac12 mv^2$ | kinetic energy $\tfrac12 I\omega^2$ |
+| momentum $mv$ | angular momentum $I\omega$ |
+
+The last two rows belong to Unit 12. They are here so that you can see them coming.
+
+### Problems that mix the two
+
+Many machines have one part that turns and another that moves along a line, joined by a rope, a chain or a belt. Each part gets its own diagram and its own equation.
+
+1. For each object that moves along a line, draw a free-body diagram and write $F_{\text{net}} = ma$ for it.
+2. For each object that turns, draw the forces *where they act*, since the place matters now, and write $\tau_{\text{net}} = I\alpha$ for it.
+3. Link the motions. If a rope does not slip on a pulley of radius $R$, then $a = R\alpha$ for the rope.
+4. Solve the equations together. Check the direction and size of the tension first.
+
+In Unit 6 the pulley was ideal. It had no mass, and the tension was the same on both sides. A real pulley takes some torque to speed up. If one rope passes over it, the tensions on the two sides have to differ to supply that torque.
+
+## Worked example 1: a centrifuge starts up
+
+A centrifuge rotor starts from rest and reaches 3000 revolutions per minute in 25.0 s, with constant angular acceleration. Find the angular acceleration, the number of turns made during the start, and the acceleration of a sample 0.100 m from the axis at full speed.
+
+**Step 1: convert to radians per second.**
+
+$$\omega = 3000\ \frac{\mathrm{rev}}{\mathrm{min}} \times \frac{2\pi\ \mathrm{rad}}{1\ \mathrm{rev}} \times \frac{1\ \mathrm{min}}{60\ \mathrm{s}} = 314\ \mathrm{rad/s}.$$
+
+**Step 2: find the angular acceleration.**
+
+$$\alpha = \frac{\omega - \omega_0}{t} = \frac{314.2 - 0}{25.0} = 12.6\ \mathrm{rad/s^2}.$$
+
+**Step 3: find the angle.** With constant $\alpha$, the angle is the average angular velocity times the time:
+
+$$\theta = \tfrac12(0 + 314.2)(25.0) = 3927\ \mathrm{rad} = \frac{3927}{2\pi} = 625\ \mathrm{revolutions}.$$
+
+**Step 4: find the accelerations of the sample.**
+
+$$a_t = r\alpha = (0.100)(12.57) = 1.26\ \mathrm{m/s^2}, \qquad a_c = r\omega^2 = (0.100)(314.2)^2 = 9.87\times10^3\ \mathrm{m/s^2}.$$
+
+**Checking the result.** At full speed the rotor makes $3000/60 = 50$ turns each second. During the start its average was half of that, 25 turns a second, for 25.0 s, which is 625 turns, as we found. The two accelerations are worth comparing. Speeding up the rotor gives the sample a gentle push along its circle. To keep it going around at full speed, the end of the tube has to push it inward with about 1000 times its weight. After the start is over, the first acceleration vanishes and the second remains.
+
+## Worked example 2: a falling bucket turns a pulley
+
+A 3.00 kg bucket hangs from a rope wound around a solid disk of mass 4.00 kg and radius 0.150 m, which turns freely on its axis. The bucket is released from rest. Find its acceleration and the tension in the rope.
+
+![The bucket and the disk, with a diagram for each](../assets/figures/unit-11/pulley-bucket.svg){fig-alt="A 3.00 kg bucket hangs from a rope wound on a 4.00 kg disk of radius 0.150 m. Diagrams: on the bucket, tension 11.8 N up and weight 29.4 N down; on the disk, the same tension at its rim."}
+
+**Step 1: write the second law for the bucket,** with down positive because that is the way it moves:
+
+$$mg - T = ma.$$
+
+**Step 2: write the rotational law for the disk.** The tension acts at the rim, at a right angle to the radius, so its lever arm is $R$. The disk's weight and the push of the axle act at the axis and have no lever arm.
+
+$$TR = I\alpha = \left(\tfrac12 MR^2\right)\alpha.$$
+
+**Step 3: link them.** The rope does not slip, so $\alpha = a/R$. Put that in and cancel $R$:
+
+$$T = \tfrac12 Ma.$$
+
+**Step 4: combine.** Adding the bucket's equation, $mg = ma + \tfrac12 Ma$, so
+
+$$a = \frac{mg}{m + \tfrac12 M} = \frac{(3.00)(9.80)}{3.00 + 2.00} = 5.88\ \mathrm{m/s^2}, \qquad T = \tfrac12(4.00)(5.88) = 11.8\ \mathrm{N}.$$
+
+**Checking the result.** The acceleration is less than $g$, because the bucket has to turn the disk as it falls. The tension is less than the bucket's weight of 29.4 N, as it must be for the bucket to speed up downward. Look at the denominator. The disk behaves like an extra 2.00 kg that has to be accelerated but is not pulled down by gravity. The radius canceled, so a wide disk and a narrow one of the same mass would let the bucket fall at the same rate. Try the extremes: with $M = 0$ the bucket falls at $g$, and with an enormous disk it hardly moves.
+
+### The same reasoning in a new setting: stopping a bicycle wheel
+
+A bicycle is upside down for repair, and its front wheel is spinning at 25.0 rad/s. Nearly all of the wheel's 1.20 kg is in the rim and tire, at 0.330 m from the axle. You squeeze the brake, and the pads drag on the rim with a total friction force of 8.00 N. How long does the wheel take to stop, and how many times does it turn?
+
+Treat the wheel as a hoop: $I = MR^2 = (1.20)(0.330)^2 = 0.131$ kg·m². The friction acts along the rim, so its lever arm is the full radius and its torque is $(8.00)(0.330) = 2.64$ N·m, against the motion. Then
+
+$$\alpha = \frac{-2.64}{0.1307} = -20.2\ \mathrm{rad/s^2}, \qquad t = \frac{25.0}{20.2} = 1.24\ \mathrm{s},$$
+
+and the angle turned is $\tfrac12(25.0)(1.24) = 15.5$ rad, about two and a half turns.
+
+This is the stopping-distance problem of Unit 3 and the braking force of Unit 6, translated word for word. It also explains a design choice. Rim brakes grip far from the axle, where a small force has a long lever arm. A disc brake grips much closer in, so for the same torque its pads must squeeze several times harder.
+
+## A misreading to avoid
+
+It is natural to think that a heavier object must always be harder to spin. Mass does matter, but it is only half the story, and often the smaller half.
+
+Compare a 1.0 kg hoop and a 1.5 kg solid disk of the same radius. The disk is heavier. Its rotational inertia is $\tfrac12(1.5)R^2 = 0.75R^2$, while the hoop's is $1.0R^2$. The lighter object is harder to spin. Or take a single object, a pair of 2 kg hand weights, and hold them close to your chest while you turn on a swivel chair. Now hold them at arm's length. Nothing was added, and you became much harder to turn.
+
+Distance enters as a square, and mass does not. Move a piece of mass twice as far from the axis and it counts four times as much. So when you judge rotational inertia, do not ask only how much mass there is. Ask how far from the axis it sits. Designers of racing bicycles pay a great deal to take a few grams off the rims and much less to take them off the hubs, and now you know why.
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. Convert to radians before anything else.
+
+1. A ceiling fan turning at 2.50 revolutions per second is switched off and comes to rest in 20.0 s with constant angular acceleration. Find the angular acceleration and the number of turns it makes while slowing. The number of turns should be exactly half of what it would have made at full speed.
+2. You push on a door with 12.0 N at a right angle, 0.80 m from the hinge. What force would be needed 0.20 m from the hinge for the same torque? Where on the door would no force work at all?
+3. The lower leg hangs straight down from the knee. The large thigh muscle pulls on it with 600 N, with a lever arm of only 4.0 cm. The lower leg and foot have a rotational inertia of 0.30 kg·m² about the knee. Find the torque and the starting angular acceleration. The second should be 80 rad/s². Why may you ignore the leg's weight at that first instant?
+4. Two 2.00 kg balls are fixed to the ends of a light rod 1.00 m long. Find the rotational inertia about the middle of the rod and then about one end. The second should be twice the first. Explain why, in terms of distances.
+5. A grinding wheel is a solid disk of mass 3.00 kg and radius 0.120 m. What net torque brings it from rest to 1800 revolutions per minute in 4.00 s? It should be close to 1 N·m.
+
+## Where to read more
+
+These notes are the reading for this unit. Make your own copy of the two tables of twins and add a third column with an example of each quantity from daily life. If the bucket problem was hard, review two connected objects in [Unit 6](unit-06.qmd) first, and then notice what changes when the pulley has mass. For centripetal acceleration, return to [Unit 7](unit-07.qmd).
+
+## Where this goes next
+
+[Unit 12](unit-12.qmd) finishes the story of rotation. First it looks at what happens when the net torque is zero, which is the condition that keeps bridges, ladders and forearms still. Then it adds rotational kinetic energy, which decides who wins when a disk and a hoop race down a ramp. Last comes angular momentum, the rotational twin of momentum, which explains the spinning skater.

@@ -1,0 +1,236 @@
+# Unit 15: Review and Cross-Unit Quantitative Synthesis
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The pressure readings, the cyclist and the swimming pool in them are invented for teaching. Enthalpies, bond energies, boiling points and equilibrium constants are ordinary reference values, rounded, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+Close to half of the nitrogen atoms in your body have probably passed through a steel reactor. Plants need nitrogen but cannot use the gas in the air. Farmers supply it as ammonia, or as fertilizers made from ammonia, and the ammonia is made from nitrogen and hydrogen in factories that run day and night. By common estimates, about half the people now alive depend on it for their food.
+
+The reaction fits on one line:
+
+$$\mathrm{N_2}(g) + 3\,\mathrm{H_2}(g) \rightleftharpoons 2\,\mathrm{NH_3}(g).$$
+
+More than a century passed between the time when chemists learned what ammonia is made of and the year 1909, when Fritz Haber showed how to make it from its elements in useful amounts. What was so difficult? No single unit of this course can tell you. You need moles, gas laws, enthalpy, bonding, rates and equilibrium, and you need them together.
+
+### Why one reaction takes a whole course
+
+In every unit so far, the title told you which tool to pick up. Outside a course, nobody does that for you. A problem arrives as a situation: a reactor that makes too little, an athlete who is overheating, a swimming pool that has turned cloudy. What remains to be learned is how to *choose*, and that can be practiced like anything else.
+
+This unit first gives you a way of choosing. It then puts the ammonia reaction through every kind of question in the course. It ends with problems that each need several units at once.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- decide from the wording of a problem which tools it needs, and in what order;
+- connect mass, gas volume, heat and numbers of particles through moles in a single calculation;
+- use structure and bonds to explain a boiling point or an enthalpy of reaction;
+- keep the questions *how much*, *how fast* and *how far* apart, and use the right tool for each;
+- explain why a real process may run under conditions that are best for neither its rate nor its yield;
+- check a long calculation by a second, independent route.
+
+## Words we will use carefully
+
+- **Synthesis.** In chemistry, the making of a substance from simpler ones. In the title of this unit it has its other meaning, the bringing together of separate ideas.
+- **Dimensional analysis.** Carrying the units through a calculation and canceling them, so that the units show whether the steps fit together.
+- **Order-of-magnitude estimate.** A rough calculation, good to about a power of ten, that tells you whether a detailed result is believable.
+- **Equilibrium yield.** The amount of product present at equilibrium. In this unit it is given as the percentage of molecules in the mixture that are ammonia.
+- **Conversion.** The fraction of a reactant that has reacted.
+- **Efficiency.** The useful energy that comes out, divided by the energy that goes in.
+
+## Choosing the right tool
+
+### Three kinds of question
+
+Nearly every calculation in this course belongs to one of three kinds. *How much?* is a matter of counting, with moles, balanced equations, gas laws and enthalpies. *How fast?* belongs to kinetics. *How far?* belongs to equilibrium. Behind all three stands a fourth question, *why?*, and there you nearly always turn to structure.
+
+| What the problem wants to know | Where to begin | Units |
+|---|---|---|
+| how much there is | moles, from mass, volume or pressure | [Unit 2](unit-02.qmd), [Unit 4](unit-04.qmd), [Unit 5](unit-05.qmd), [Unit 6](unit-06.qmd) |
+| how much can form | balanced equation, limiting reactant | [Unit 3](unit-03.qmd) |
+| how much heat | $q = mc\,\Delta T$, or $\Delta H$ for each mole | [Unit 7](unit-07.qmd), [Unit 8](unit-08.qmd) |
+| why it boils, dissolves or reacts as it does | electrons, bonds, shape, attractions between molecules | [Unit 9](unit-09.qmd), [Unit 10](unit-10.qmd), [Unit 11](unit-11.qmd) |
+| how soon | rate law, half-life, activation energy | [Unit 12](unit-12.qmd) |
+| how far | $Q$, $K$ and an ICE table | [Unit 13](unit-13.qmd), [Unit 14](unit-14.qmd) |
+
+### Moles in the middle
+
+The counting problems look very different from one another, but they all share a center.
+
+![Moles at the center of the course, with the conversion that links each measurable quantity](../assets/figures/unit-15/moles-in-the-middle.svg){fig-alt="Moles in the center, joined to six boxes: mass by molar mass, particles by Avogadro's number, volume of solution by molarity, gas volume by PV = nRT, heat by enthalpy of reaction, and another substance by coefficients."}
+
+Find the box that holds what you are given, and the box that holds what you want. The path runs inward to moles and then out again. If the two belong to different substances, you cross over with the coefficients on the way. To get from liters of oxygen to grams of carbon dioxide, for example, you go in by the gas law, across by the equation, and out by the molar mass. That is three steps, and you have done each of them many times.
+
+A problem that looks long is usually this same path taken twice.
+
+### Habits that catch errors
+
+The longer a calculation, the more places there are to slip. Three habits catch most mistakes.
+
+- **Carry the units.** If they do not cancel to give what you want, the setup is wrong, and careful arithmetic will not save it.
+- **Estimate first.** Before you reach for a calculator, decide whether you expect grams or tons.
+- **Get there twice.** When there is a second route to the same number, take it, even if it is a rough one. You will see this done several times below.
+
+## One reaction, every question
+
+### How much?
+
+A plant is to make one metric ton of ammonia, 1000 kg. Divide by the molar mass, and that is 5.87 × 10^4^ mol. The equation calls for half as many moles of nitrogen and one and a half times as many of hydrogen. In mass, that is 822 kg of N~2~ and 178 kg of H~2~. The two add up to 1000 kg, as they must, because no atoms are made or lost.
+
+The hydrogen weighs much less than the nitrogen but takes up three times the room. At 25 °C and 1 atm, the gas law gives it a volume of about 2150 m^3^, nearly enough to fill an Olympic swimming pool. That is for one ton, and a large plant makes more than a thousand tons a day.
+
+### How much heat?
+
+The formation enthalpies of [Unit 8](unit-08.qmd) give the heat at once, since the two elements count as zero:
+
+$$\Delta H = 2(-45.9) = -91.8\ \mathrm{kJ}.$$
+
+Bond energies offer a second route. One N≡N bond and three H–H bonds must be broken, and six N–H bonds form:
+
+$$\Delta H \approx [946 + 3(436)] - 6(390) = 2254 - 2340 = -86\ \mathrm{kJ}.$$
+
+The two agree to within about 6%, which is as well as average bond energies can be expected to do. The reaction is exothermic. For one ton of ammonia it gives off 2.7 million kilojoules, enough to turn more than a ton of boiling water into steam, and plants do use it to make steam.
+
+### Why is nitrogen so unwilling?
+
+Look at the first number in that sum. At 946 kJ/mol, the bond in N~2~ is one of the strongest there is, nearly twice as strong as the one in O~2~. The Lewis structure shows the reason: two small atoms share three pairs of electrons. Before any N–H bond can form, this triple bond has to loosen, so the reaction has a high barrier. It is also why you can live in air that is 78% nitrogen without its reacting with anything you own.
+
+Structure also tells you how to collect the product. N~2~ and H~2~ are nonpolar, and only weak dispersion forces act between their molecules. They boil at −196 °C and −253 °C. Ammonia is a low pyramid with a lone pair on nitrogen. It is polar, it forms hydrogen bonds, and it boils at −33 °C. Under high pressure it turns to liquid even near room temperature. So if you cool the mixture that leaves the reactor, ammonia runs out as a liquid, while the other two stay gases.
+
+### How far does it go?
+
+This is where the trouble starts. At 25 °C, $K_p$ is about 6 × 10^5^, and the equilibrium lies far toward ammonia. But the reaction gives off heat, and so by Le Chatelier's principle warming drives it back. At 400 °C, $K_p$ has dropped to 1.6 × 10^−4^, nearly four billion times smaller.
+
+![Ammonia in the equilibrium mixture at four pressures and a range of temperatures](../assets/figures/unit-15/ammonia-yield.svg){fig-alt="Percent ammonia at equilibrium against temperature. All curves fall as temperature rises. At 400 °C there is 0.4% at 1 atm, 4% at 10 atm, 24% at 100 atm and 42% at 300 atm. Higher pressure is better at every temperature."}
+
+Pressure pushes the other way. Four molecules of gas turn into two, so squeezing the mixture favors ammonia. At 400 °C, going from 1 atm to 300 atm raises the share of ammonia from 0.4% to 42%. If equilibrium were the whole story, the advice would be simple: keep it cold, and squeeze hard.
+
+### How fast does it get there?
+
+Now try following that advice. At room temperature almost no collision has enough energy to get over the barrier. A tank of nitrogen and hydrogen could stand for years, and you would not find enough ammonia in it to smell. An equilibrium constant of 6 × 10^5^ is a promise with no date on it.
+
+![Equilibrium yield and reaction speed for ammonia synthesis at different temperatures](../assets/figures/unit-15/rate-against-yield.svg){fig-alt="Two stacked plots against temperature, 250 to 600 °C. Top: ammonia at equilibrium falls from 74% to 8%. Bottom: speed, set to 1 at 400 °C, rises from 0.006 to 60. A shaded band marks 400 to 500 °C, the compromise."}
+
+Heat helps enormously, for the reason you met in [Unit 12](unit-12.qmd): it multiplies the number of collisions that have enough energy. In the lower plot, going from 400 °C to 500 °C makes the reaction ten times as fast. The upper plot shows what that costs. The equilibrium yield falls by half, from 35% to 17%.
+
+A catalyst helps too. Over iron, nitrogen molecules come apart on the surface of the metal, by a route with a much lower barrier. Remember what the iron does *not* do. It does not raise the curve in the upper plot at all. What it does is make 400 °C hot enough. Without it, the gas would have to be so hot that almost no ammonia could exist at equilibrium.
+
+### The compromise
+
+So a plant runs at 400 to 500 °C, which is hot enough to be fast and cool enough to leave some ammonia. It runs at 100 to 250 atm, about as high as the cost of thick steel and powerful compressors allows. And each pass over the catalyst still converts only about 15% of the gas.
+
+The last step is Le Chatelier's principle once more. Cool the gas, let the ammonia run off as a liquid, and send the rest around again with some fresh gas. Taking out the product keeps $Q$ below $K$. After many passes, nearly all of the nitrogen and hydrogen has been used.
+
+These conditions are not the best for the yield, and they are not the best for the speed. They are the best for making ammonia. Many of the processes that engineers design, and many that keep you alive, are compromises of this kind.
+
+There are costs outside the plant as well. Most of the hydrogen is made from natural gas and steam, partly by the reaction CO + H~2~O ⇌ CO~2~ + H~2~ of [Unit 13](unit-13.qmd), so a ton of ammonia usually puts more than a ton of carbon dioxide into the air. And fertilizer that the crop does not take up can be washed into streams and wells as nitrate. Chemistry can tell you how large these costs are. Whether they are worth paying is a question for everyone.
+
+## Worked example: reading a reactor from its pressure
+
+A 100 L steel vessel holds 2.80 kg of nitrogen, 0.605 kg of hydrogen and an iron catalyst. It is heated to 400 °C. At first the pressure is 221 atm. Hours later it has stopped changing, at 168 atm. How much ammonia has formed, how much heat was given off, and what is $K_p$?
+
+**Step 1: count the starting moles.** 2800 g of N~2~ is 100 mol, and 605 g of H~2~ is 300 mol, or 400 mol in all. The gas law at 673 K then predicts
+
+$$P = \frac{nRT}{V} = \frac{(400)(0.08206)(673)}{100} = 221\ \mathrm{atm},$$
+
+which matches the reading, so the vessel was loaded correctly.
+
+**Step 2: count the moles at the end.**
+
+$$n = \frac{PV}{RT} = \frac{(168)(100)}{(0.08206)(673)} = 304\ \mathrm{mol}.$$
+
+**Step 3: connect the loss to the reaction.** Each time one N~2~ reacts, four molecules become two, so the total drops by 2 for every 1 of N~2~.
+
+| Amount (mol) | N~2~ | H~2~ | NH~3~ | Total |
+|---|---|---|---|---|
+| Initial | 100 | 300 | 0 | 400 |
+| Change | −*x* | −3*x* | +2*x* | −2*x* |
+| Equilibrium | 52 | 156 | 96 | 304 |
+
+The total fell by 96 mol, so *x* = 48, and 96 mol of ammonia formed. At 17.03 g/mol, that is 1.6 kg.
+
+**Step 4: find the heat.** The equation as written went through 48 times, so about 48 × 91.8 = 4400 kJ was given off. (The enthalpy change is somewhat larger at 400 °C than at 25 °C, so treat this as an estimate.)
+
+**Step 5: find $K_p$.** Each gas has a share of the 168 atm equal to its share of the moles: 28.7 atm of N~2~, 86.2 atm of H~2~ and 53.1 atm of NH~3~.
+
+$$K_p = \frac{P_{\mathrm{NH_3}}^{\,2}}{P_{\mathrm{N_2}}\,P_{\mathrm{H_2}}^{\,3}} = \frac{(53.1)^2}{(28.7)(86.2)^3} = 1.5 \times 10^{-4}.$$
+
+**Checking the result.** The value quoted earlier for 400 °C was 1.6 × 10^−4^. And 96 out of 304 molecules is 32% ammonia, which falls between the 24% at 100 atm and the 42% at 300 atm in the figure, as it should for 168 atm. Two readings of a pressure gauge, followed through six units, have told you what happened inside a closed steel vessel.
+
+## Worked example: an hour on a bicycle
+
+A cyclist holds 200 watts at the pedals for one hour. Muscles turn about 24% of the energy they use into work, and the rest into heat. Assume that all the energy comes from glucose. How much glucose, oxygen and air does the hour take, and how much sweat must evaporate to carry the heat away?
+
+**Step 1: find the energy.** A watt is a joule per second, so the work is 200 × 3600 = 720 000 J, or 720 kJ. The energy used is 720 kJ divided by 0.24, which is 3000 kJ.
+
+**Step 2: turn energy into moles.** Burning glucose, C~6~H~12~O~6~ + 6 O~2~ → 6 CO~2~ + 6 H~2~O, releases 2803 kJ per mole. The body takes many small steps to do it, but $\Delta H$ is a state function, so the total is the same.
+
+$$n = \frac{3000\ \mathrm{kJ}}{2803\ \mathrm{kJ/mol}} = 1.07\ \mathrm{mol}, \quad \text{or}\quad 193\ \mathrm{g}.$$
+
+**Step 3: cross the equation to oxygen.** Six moles of O~2~ for each mole of glucose makes 6.42 mol. At 25 °C and 1.00 atm that is 157 L.
+
+**Step 4: find the air.** Air that you breathe in is about 21% oxygen, and air that you breathe out still has about 16%. So your body takes up only about 5% of the air as oxygen, and the hour needs 157 L divided by 0.05, or about 3100 L of air.
+
+**Step 5: get rid of the heat.** The heat is 3000 − 720 = 2280 kJ. Evaporating a gram of sweat from warm skin takes about 2.42 kJ, so 2280 kJ needs 940 g.
+
+![Energy, oxygen and water budget for a cyclist over one hour](../assets/figures/unit-15/cyclist-budget.svg){fig-alt="Flow diagram. 193 g of glucose and 6.4 mol of oxygen supply 3000 kJ. A thin branch, 720 kJ, becomes work at the pedals. A thick branch, 2280 kJ, becomes heat, removed by evaporating 0.94 kg of sweat."}
+
+**Checking the result.** 3100 L in an hour is 52 L each minute, hard breathing but far from a person's limit. And nearly a kilogram of sweat in an hour is just what you would find by weighing cyclists before and after a ride. If no sweat could evaporate, 2280 kJ would warm a 70 kg body by about 9 °C, which nobody would survive. This is why exercise in hot, humid air is dangerous, and why athletes drink.
+
+### The same reasoning in a new setting: a cloudy pool
+
+The manager of an outdoor pool adds the usual dose of chlorine every morning. By afternoon the water is cloudy. A test shows a pH of 8.2. What is wrong?
+
+*How far* comes first. Dissolved chlorine in a pool is mostly a mixture of hypochlorous acid, HClO, and its conjugate base, ClO^−^. The acid is the one that kills germs quickly.
+
+![Share of dissolved chlorine present as HClO, the effective form, at different pH](../assets/figures/unit-15/chlorine-and-ph.svg){fig-alt="Percent present as HClO against pH. The S-shaped curve falls from 96% at pH 6 to 2% at pH 9. At pH 7.5 it is 44% and at pH 8.2 it is 14%. A band marks 7.2 to 7.8, the usual range for pools."}
+
+The acid-ionization constant, 4.0 × 10^−8^, fixes the ratio of the two once you know the hydrogen ion concentration:
+
+$$\frac{[\mathrm{ClO^-}]}{[\mathrm{HClO}]} = \frac{K_\mathrm{a}}{[\mathrm{H^+}]} = \frac{4.0 \times 10^{-8}}{10^{-8.2}} = 6.3.$$
+
+Only one part in 7.3 is HClO, or 14%. At pH 7.5 it would be 44%, three times as much from the same dose.
+
+*How fast* comes next. Sunlight destroys dissolved chlorine in a first-order reaction, and in strong sun its half-life can be as short as 45 minutes. Three hours is four half-lives, so a dose added at 9:00 is down to one sixteenth, about 6%, by noon.
+
+Equilibrium explains why the chlorine works poorly, and kinetics explains why so little of it is left. They are two separate faults with two separate cures: bring the pH down to about 7.5, and add the chlorine in the evening. Curing only one of them would have left the manager puzzled.
+
+## A misreading to avoid
+
+"Look for the formula that contains the right letters." It is a tempting way to work. The problem gives a pressure, a volume and a temperature, so out comes $PV = nRT$.
+
+Try it on this one. A flask stands on a bench at 25 °C and 1.0 atm. It holds 2.0 L of 0.50 M sugar water. How many moles of sugar does it hold? The gas law has a place for every number except the 0.50 M, which ought to be a warning, and it gives 0.082 mol. But the sugar is not a gas. You need the molarity: 0.50 mol/L × 2.0 L is 1.0 mol, twelve times as much. The pressure and the temperature described the room, not the sugar.
+
+A formula is a statement about some part of the world, and it holds only there. $PV = nRT$ is about gases. $q = mc\,\Delta T$ is about something that gets warmer or cooler without melting or boiling. An equilibrium constant says nothing about time, and a rate constant says nothing about where a reaction will stop.
+
+So begin with the substance and not with the symbols. What is in the container? What is happening to it? When you can say that in a sentence, the choice of formula is usually easy.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. Each one draws on at least two units. Before you calculate, write down which.
+
+1. A camping stove burns propane, C~3~H~8~, which releases 2220 kJ per mole. Half of the heat reaches the pot. What mass of propane brings 2.0 L of water from 15 °C to 100 °C, and what volume of CO~2~ does that make at 25 °C and 1.00 atm? Expect a little under 30 g, and a little under 50 L.
+2. Use bond energies to find $\Delta H$ for 2 H~2~ + O~2~ → 2 H~2~O. Then use the formation enthalpy of NO, +90.25 kJ/mol, for N~2~ + O~2~ → 2 NO. Why does a hydrogen flame keep burning in air, while the nitrogen around it does not catch fire? One of your two values should be negative and the other positive.
+3. A gardener dissolves 5.35 g of ammonium chloride, NH~4~Cl, in enough water to make 1.00 L. Find the molarity, and then the pH, using $K_\mathrm{a}$ = 5.6 × 10^−10^ for NH~4~^+^. Expect a pH close to that of black coffee.
+4. For the ammonia reactor, decide whether each change gives ammonia *sooner*, gives *more* of it at equilibrium, or does both: (a) a better catalyst, (b) a higher pressure, (c) a higher temperature. Only one of them does both.
+5. Chlorine with a half-life of 45 minutes is added to a pool at 9:00. At what time is 10% of it left? If the pH is 7.5, what percentage of the original dose is then present as HClO? The time should be between three and four half-lives, and the percentage less than 5.
+
+## Where to read more
+
+No single section of a textbook covers a problem that crosses chapters, but each of these sections of OpenStax *Chemistry 2e*, the course's free textbook, supplies one of the pieces:
+
+- [Section 4.3, Reaction Stoichiometry](https://openstax.org/books/chemistry-2e/pages/4-3-reaction-stoichiometry), for crossing from one substance to another;
+- [Section 9.3, Stoichiometry of Gaseous Substances, Mixtures, and Reactions](https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions), for reactions between gases;
+- [Section 7.5, Strengths of Ionic and Covalent Bonds](https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds), for enthalpies from bond energies;
+- [Section 12.7, Catalysis](https://openstax.org/books/chemistry-2e/pages/12-7-catalysis), for what catalysts do;
+- [Section 13.4, Equilibrium Calculations](https://openstax.org/books/chemistry-2e/pages/13-4-equilibrium-calculations), for more practice with ICE tables.
+
+The [resources page](../resources/index.qmd) lists the course's free materials.
+
+## Where this goes next
+
+This is the last unit, so the best direction from here is back. If counting still feels slow, return to [Unit 3](unit-03.qmd) and [Unit 5](unit-05.qmd). If a formula on paper does not yet tell you anything about a boiling point, [Unit 11](unit-11.qmd) is the place. And if *how fast* and *how far* still run together, reread the two misreadings in [Unit 12](unit-12.qmd) and [Unit 14](unit-14.qmd).
+
+Beyond that, you take the tools with you. A nurse reading a blood gas report, an engineer sizing a reactor and an ecologist sampling a lake all do what you have done here. They count in moles, they follow the energy, and they ask how fast and how far.

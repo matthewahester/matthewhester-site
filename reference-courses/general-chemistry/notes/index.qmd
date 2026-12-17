@@ -1,0 +1,19 @@
+# Unit notes
+
+The units below are the teaching spine of the course:
+
+- [Matter, Measurement and Dimensional Analysis](unit-01.qmd)
+- [Atoms, Ions, Nomenclature and Molar Mass](unit-02.qmd)
+- [Stoichiometry, Limiting Reactants and Yield](unit-03.qmd)
+- [Aqueous Solutions and Reaction Classes](unit-04.qmd)
+- [Gas Laws and Gas Stoichiometry](unit-05.qmd)
+- [Gas Mixtures, Kinetic Molecular Theory and Real Gases](unit-06.qmd)
+- [Energy, Heat and Coffee-Cup Calorimetry](unit-07.qmd)
+- [Reaction Enthalpy and Hess's Law](unit-08.qmd)
+- [Quantum Model and Electronic Structure](unit-09.qmd)
+- [Periodic Trends and Chemical Bonding](unit-10.qmd)
+- [Molecular Geometry and Intermolecular Forces](unit-11.qmd)
+- [Chemical Kinetics and Catalysis](unit-12.qmd)
+- [Dynamic Chemical Equilibrium and ICE Tables](unit-13.qmd)
+- [Le Chatelier Perturbations and Acid-Base Equilibria](unit-14.qmd)
+- [Review and Cross-Unit Quantitative Synthesis](unit-15.qmd)

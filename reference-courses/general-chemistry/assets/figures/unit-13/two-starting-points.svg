@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 428" width="680" height="428" role="img" aria-labelledby="t d">
+<title id="t">Start from either side and arrive at the same mixture</title>
+<desc id="d">NO2 concentration over 30 microseconds. Starting from pure N2O4 it climbs from 0; starting from pure NO2 it falls from 0.0100 M. Both level off at 0.0042 M, where the ratio of NO2 squared to N2O4 is 0.0061.</desc>
+<rect x="0.5" y="0.5" width="679" height="427" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Start from either side and arrive at the same mixture</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">The same atoms at 25 °C, first all as N<tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86">O</tspan><tspan dy="2.86" font-size="11">4</tspan><tspan dy="-2.86"> and then all as NO</tspan><tspan dy="2.86" font-size="11">2</tspan></text>
+<line x1="92.0" y1="84.0" x2="92.0" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="92.0" y1="352.0" x2="92.0" y2="357.0" stroke="#6b6862" stroke-width="1"/>
+<text x="92.0" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">0</text>
+<line x1="183.3" y1="84.0" x2="183.3" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="183.3" y1="352.0" x2="183.3" y2="357.0" stroke="#6b6862" stroke-width="1"/>
+<text x="183.3" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">5</text>
+<line x1="274.7" y1="84.0" x2="274.7" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="274.7" y1="352.0" x2="274.7" y2="357.0" stroke="#6b6862" stroke-width="1"/>
+<text x="274.7" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">10</text>
+<line x1="366.0" y1="84.0" x2="366.0" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="366.0" y1="352.0" x2="366.0" y2="357.0" stroke="#6b6862" stroke-width="1"/>
+<text x="366.0" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">15</text>
+<line x1="457.3" y1="84.0" x2="457.3" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="457.3" y1="352.0" x2="457.3" y2="357.0" stroke="#6b6862" stroke-width="1"/>
+<text x="457.3" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">20</text>
+<line x1="548.7" y1="84.0" x2="548.7" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="548.7" y1="352.0" x2="548.7" y2="357.0" stroke="#6b6862" stroke-width="1"/>
+<text x="548.7" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">25</text>
+<line x1="640.0" y1="84.0" x2="640.0" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="640.0" y1="352.0" x2="640.0" y2="357.0" stroke="#6b6862" stroke-width="1"/>
+<text x="640.0" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">30</text>
+<line x1="92.0" y1="352.0" x2="640.0" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="87.0" y1="352.0" x2="92.0" y2="352.0" stroke="#6b6862" stroke-width="1"/>
+<text x="83.0" y="356.6" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0</text>
+<line x1="92.0" y1="303.3" x2="640.0" y2="303.3" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="87.0" y1="303.3" x2="92.0" y2="303.3" stroke="#6b6862" stroke-width="1"/>
+<text x="83.0" y="307.9" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0.002</text>
+<line x1="92.0" y1="254.5" x2="640.0" y2="254.5" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="87.0" y1="254.5" x2="92.0" y2="254.5" stroke="#6b6862" stroke-width="1"/>
+<text x="83.0" y="259.1" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0.004</text>
+<line x1="92.0" y1="205.8" x2="640.0" y2="205.8" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="87.0" y1="205.8" x2="92.0" y2="205.8" stroke="#6b6862" stroke-width="1"/>
+<text x="83.0" y="210.4" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0.006</text>
+<line x1="92.0" y1="157.1" x2="640.0" y2="157.1" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="87.0" y1="157.1" x2="92.0" y2="157.1" stroke="#6b6862" stroke-width="1"/>
+<text x="83.0" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0.008</text>
+<line x1="92.0" y1="108.4" x2="640.0" y2="108.4" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="87.0" y1="108.4" x2="92.0" y2="108.4" stroke="#6b6862" stroke-width="1"/>
+<text x="83.0" y="113.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0.010</text>
+<line x1="92.0" y1="352.0" x2="640.0" y2="352.0" stroke="#6b6862" stroke-width="1.3"/>
+<line x1="92.0" y1="84.0" x2="92.0" y2="352.0" stroke="#6b6862" stroke-width="1.3"/>
+<text x="366.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">Time (microseconds)</text>
+<text x="41.5" y="218.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 41.5 218.0)">Concentration of NO<tspan dy="2.97" font-size="11">2</tspan><tspan dy="-2.97"> (M)</tspan></text>
+<line x1="92.0" y1="250.1" x2="640.0" y2="250.1" stroke="#57544d" stroke-width="1.4" stroke-dasharray="4 4"/>
+<polyline points="92.0,108.4 95.7,116.1 99.3,123.2 103.0,129.9 106.6,136.1 110.3,141.9 113.9,147.4 117.6,152.4 121.2,157.2 124.9,161.7 128.5,165.9 132.2,169.9 135.8,173.6 139.5,177.2 143.1,180.5 146.8,183.6 150.5,186.6 154.1,189.5 157.8,192.1 161.4,194.7 165.1,197.1 168.7,199.4 172.4,201.5 176.0,203.6 179.7,205.6 183.3,207.4 187.0,209.2 190.6,210.9 194.3,212.5 197.9,214.1 201.6,215.5 205.3,216.9 208.9,218.3 212.6,219.6 216.2,220.8 219.9,221.9 223.5,223.1 227.2,224.1 230.8,225.2 234.5,226.1 238.1,227.1 241.8,228.0 245.4,228.8 249.1,229.6 252.7,230.4 256.4,231.2 260.1,231.9 263.7,232.6 267.4,233.3 271.0,233.9 274.7,234.5 278.3,235.1 282.0,235.6 285.6,236.2 289.3,236.7 292.9,237.2 296.6,237.7 300.2,238.1 303.9,238.6 307.5,239.0 311.2,239.4 314.9,239.8 318.5,240.2 322.2,240.5 325.8,240.9 329.5,241.2 333.1,241.5 336.8,241.8 340.4,242.1 344.1,242.4 347.7,242.7 351.4,242.9 355.0,243.2 358.7,243.4 362.3,243.6 366.0,243.9 369.7,244.1 373.3,244.3 377.0,244.5 380.6,244.7 384.3,244.9 387.9,245.0 391.6,245.2 395.2,245.4 398.9,245.5 402.5,245.7 406.2,245.8 409.8,246.0 413.5,246.1 417.1,246.2 420.8,246.4 424.5,246.5 428.1,246.6 431.8,246.7 435.4,246.8 439.1,246.9 442.7,247.0 446.4,247.1 450.0,247.2 453.7,247.3 457.3,247.4 461.0,247.5 464.6,247.5 468.3,247.6 471.9,247.7 475.6,247.7 479.3,247.8 482.9,247.9 486.6,247.9 490.2,248.0 493.9,248.1 497.5,248.1 501.2,248.2 504.8,248.2 508.5,248.3 512.1,248.3 515.8,248.4 519.4,248.4 523.1,248.5 526.7,248.5 530.4,248.5 534.1,248.6 537.7,248.6 541.4,248.6 545.0,248.7 548.7,248.7 552.3,248.7 556.0,248.8 559.6,248.8 563.3,248.8 566.9,248.9 570.6,248.9 574.2,248.9 577.9,248.9 581.5,249.0 585.2,249.0 588.9,249.0 592.5,249.0 596.2,249.0 599.8,249.1 603.5,249.1 607.1,249.1 610.8,249.1 614.4,249.1 618.1,249.1 621.7,249.2 625.4,249.2 629.0,249.2 632.7,249.2 636.3,249.2 640.0,249.2" fill="none" stroke="#7d5a0e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="92.0,352.0 95.7,349.6 99.3,347.2 103.0,344.8 106.6,342.5 110.3,340.1 113.9,337.9 117.6,335.6 121.2,333.4 124.9,331.2 128.5,329.0 132.2,326.9 135.8,324.8 139.5,322.8 143.1,320.8 146.8,318.8 150.5,316.9 154.1,315.0 157.8,313.1 161.4,311.3 165.1,309.5 168.7,307.7 172.4,306.0 176.0,304.4 179.7,302.7 183.3,301.1 187.0,299.6 190.6,298.0 194.3,296.5 197.9,295.1 201.6,293.7 205.3,292.3 208.9,291.0 212.6,289.7 216.2,288.4 219.9,287.1 223.5,285.9 227.2,284.8 230.8,283.6 234.5,282.5 238.1,281.4 241.8,280.4 245.4,279.4 249.1,278.4 252.7,277.4 256.4,276.5 260.1,275.6 263.7,274.7 267.4,273.9 271.0,273.1 274.7,272.3 278.3,271.5 282.0,270.7 285.6,270.0 289.3,269.3 292.9,268.6 296.6,268.0 300.2,267.3 303.9,266.7 307.5,266.1 311.2,265.6 314.9,265.0 318.5,264.5 322.2,263.9 325.8,263.4 329.5,262.9 333.1,262.5 336.8,262.0 340.4,261.6 344.1,261.2 347.7,260.7 351.4,260.3 355.0,260.0 358.7,259.6 362.3,259.2 366.0,258.9 369.7,258.6 373.3,258.2 377.0,257.9 380.6,257.6 384.3,257.3 387.9,257.1 391.6,256.8 395.2,256.5 398.9,256.3 402.5,256.0 406.2,255.8 409.8,255.6 413.5,255.4 417.1,255.2 420.8,254.9 424.5,254.8 428.1,254.6 431.8,254.4 435.4,254.2 439.1,254.0 442.7,253.9 446.4,253.7 450.0,253.6 453.7,253.4 457.3,253.3 461.0,253.1 464.6,253.0 468.3,252.9 471.9,252.8 475.6,252.7 479.3,252.5 482.9,252.4 486.6,252.3 490.2,252.2 493.9,252.1 497.5,252.0 501.2,251.9 504.8,251.9 508.5,251.8 512.1,251.7 515.8,251.6 519.4,251.5 523.1,251.5 526.7,251.4 530.4,251.3 534.1,251.3 537.7,251.2 541.4,251.1 545.0,251.1 548.7,251.0 552.3,251.0 556.0,250.9 559.6,250.9 563.3,250.8 566.9,250.8 570.6,250.7 574.2,250.7 577.9,250.7 581.5,250.6 585.2,250.6 588.9,250.5 592.5,250.5 596.2,250.5 599.8,250.4 603.5,250.4 607.1,250.4 610.8,250.3 614.4,250.3 618.1,250.3 621.7,250.3 625.4,250.2 629.0,250.2 632.7,250.2 636.3,250.2 640.0,250.1" fill="none" stroke="#2a5d7b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="92.0" cy="108.4" r="6.0" fill="#d9b25a" stroke="#7d5a0e" stroke-width="1.8"/>
+<circle cx="92.0" cy="352.0" r="6.0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1.8"/>
+<text x="110.3" y="107.4" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#7d5a0e" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">start: all NO<tspan dy="3.19" font-size="11.3">2</tspan><tspan dy="-3.19">, 0.0100 M</tspan></text>
+<text x="190.6" y="327.6" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2a5d7b" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">start: all N<tspan dy="3.19" font-size="11.3">2</tspan><tspan dy="-3.19">O</tspan><tspan dy="3.19" font-size="11.3">4</tspan><tspan dy="-3.19">, 0.0050 M</tspan></text>
+<text x="366.0" y="171.7" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19">Both end with</text>
+<text x="366.0" y="191.7" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" font-weight="bold">[NO<tspan dy="3.19" font-size="11.3">2</tspan><tspan dy="-3.19">]</tspan><tspan dy="-5.22" font-size="11.3">2</tspan><tspan dy="5.22"> / [N</tspan><tspan dy="3.19" font-size="11.3">2</tspan><tspan dy="-3.19">O</tspan><tspan dy="3.19" font-size="11.3">4</tspan><tspan dy="-3.19">] = 0.0042</tspan><tspan dy="-5.22" font-size="11.3">2</tspan><tspan dy="5.22"> / 0.0029 = 0.0061</tspan></text>
+<text x="22.0" y="416.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">The dashed line marks 0.0042 M. Neither path overshoots it.</text>
+</svg>

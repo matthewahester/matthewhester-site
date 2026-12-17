@@ -1,11 +1,11 @@
 ---
 title: "About"
-description-meta: "About Matt Hester — statistician, teacher, and researcher at UA Little Rock; director of the Math Assistance Center. Bias-robust Bayesian evidence synthesis, a public course-material portfolio, and human-governed course-building."
+description-meta: "About Matt Hester: statistician, teacher, and researcher at UA Little Rock, director of the Math Assistance Center. Bias-robust Bayesian evidence synthesis, open-source statistics course materials, and governed courseware."
 toc: false
 ---
 
-I am a statistician and teacher at the **University of Arkansas at Little
-Rock**, where I teach mathematics and statistics and direct the
+I am a statistician and teacher at the **University of Arkansas at
+Little Rock**, where I teach mathematics and statistics and direct the
 **Math Assistance Center**.
 
 ## Work
@@ -17,12 +17,12 @@ selective reporting complicate conventional summaries. My recent
 simulation-characterized evidential-audit workflow for meta-analytic
 corpora and demonstrates it with a nutrition intervention corpus.
 
-I also build public course materials and the systems behind them. The
-[Course Library](courses.qmd) collects every public course-material site I
-maintain. It also provides a public demonstration layer for
-[governed courseware](research.qmd#governed-courseware), built with a
-developing course-authoring harness for coherent, reproducible, and
-reviewable AI-assisted curriculum work.
+I also build open-source course materials and deterministic governance
+tools for AI-assisted curriculum work. The [Course Library](courses.qmd)
+pairs my live Spring 2027 open-source introductory statistics site with
+two full 15-week synthetic STEM reference courses built to stress-test
+[governed courseware](research.qmd#governed-courseware) under
+`governed-courseware-harness` (`v1.0.0` release candidate).
 
 Across both areas, I care about work that is transparent, reusable, and
 straightforward for someone else to inspect, rerun, or extend.
@@ -38,7 +38,7 @@ durable, and improved through revision.
 :::
 
 ::: {.about-split-img}
-![](assets/images/about/about-bouldering-close.jpg){fig-alt="Stylized painting of Matt Hester bouldering — pulling through a steep move on a gray rock face, with green foliage to one side and a crash pad below."}
+![](assets/images/about/about-bouldering-close.jpg){fig-alt="Stylized painting of Matt Hester bouldering, pulling through a steep move on a gray rock face with green foliage to one side and a crash pad below."}
 :::
 
 :::

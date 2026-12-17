@@ -1,62 +1,59 @@
 ---
 title: "Teaching"
-description-meta: "Teaching by Matt Hester at UA Little Rock — current mathematics and statistics courses, a concepts-first and reproducible teaching approach, and the Math Assistance Center. The complete public course collection lives in the Course Library."
+description-meta: "Teaching by Matt Hester at UA Little Rock: live open-source introductory statistics course, a concepts-first and reproducible teaching approach, and the Math Assistance Center."
 toc: false
 ---
 
-I teach mathematics and statistics at the **University of Arkansas at Little
-Rock** and direct the **Math Assistance Center**. My teaching emphasizes
-conceptual understanding, durable public course materials, reproducible work,
-and the careful use of computational and AI tools.
+I teach mathematics and statistics at the **University of Arkansas at
+Little Rock** and direct the **Math Assistance Center**. My teaching
+emphasizes conceptual understanding, open-source public course materials,
+reproducible work, and the careful use of computational and AI tools.
 
-This page covers what I am teaching now and how I teach it. The complete
-collection of public course materials, undergraduate and graduate, lives in
-the [Course Library](courses.qmd).
+This page covers what I am teaching now and how I teach it. The
+[Course Library](courses.qmd) holds the full three-course public
+showcase, pairing my live introductory statistics site with two
+full-semester synthetic STEM reference courses.
 
 ## Current courses {#current-courses}
 
-Public, durable resource sites for two of my current courses. Roster- and
-section-specific material lives in the LMS, not here.
+The live public resource site for my Spring 2027 introductory statistics
+course. All graded work, due dates, rosters, and section logistics live
+in Blackboard, not on the public website.
 
-::: {.course-hero-card-grid}
-
-::: {.course-hero-card}
-[![](assets/images/course-motifs/thumbs/intro-math-software-hero-480.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/intro-math-software-hero-480.webp 480w, assets/images/course-motifs/thumbs/intro-math-software-hero.webp 800w" sizes="(min-width: 992px) 390px, (min-width: 660px) 46vw, 90vw" fig-alt="Course identity hero for Intro to Mathematical Software — a blue-violet crystal cluster surrounded by mathematical software, workflow, simulation, and version-control graphics, with the course title."}](/math-software/)
-
-::: {.course-hero-card-caption}
-[**Intro to Mathematical Software**](/math-software/)
-
-LaTeX, R, Quarto,
-reproducible workflow, and careful AI-assisted work.
-:::
-:::
-
-::: {.course-hero-card}
-[![](assets/images/course-motifs/thumbs/intro-stats-hero-480.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/intro-stats-hero-480.webp 480w, assets/images/course-motifs/thumbs/intro-stats-hero.webp 800w" sizes="(min-width: 992px) 390px, (min-width: 660px) 46vw, 90vw" fig-alt="Course identity hero for Intro to Statistics — an amber crystal cluster surrounded by introductory statistics graphics including distributions, uncertainty, scatterplots, center and spread, and sampling distributions, with the course title."}](/intro-stats/)
+::: {.course-hero-card-featured}
+[![](assets/images/course-motifs/thumbs/intro-stats-hero-480.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/intro-stats-hero-480.webp 480w, assets/images/course-motifs/thumbs/intro-stats-hero.webp 800w" sizes="(min-width: 992px) 340px, (min-width: 660px) 42vw, 90vw" fig-alt="Course identity hero for Intro to Statistics showing an amber crystal cluster surrounded by introductory statistics graphics including distributions, uncertainty, scatterplots, center and spread, and sampling distributions, with the course title."}](/intro-stats/)
 
 ::: {.course-hero-card-caption}
+::: {.course-hero-card-meta}
+`MATH 21003` [Current offering]{.course-status .course-status-current-offering}
+:::
+
 [**Intro to Statistics**](/intro-stats/)
 
-Data, evidence, models,
-uncertainty, and simulation.
+A real, zero-cost open-source Quarto course for Spring 2027 covering
+data, study design, causal diagrams, regression, probability,
+simulation-based inference, classical testing, and meta-analysis.
+Initially built under deterministic governance and refined directly by me
+across active classroom teaching, with open readings and worked examples
+kept strictly separate from private Blackboard grading and logistics.
 :::
 :::
 
-:::
-
-Each public course site also carries its own notes, labs, and examples
-alongside curated resource collections — see the
-[Math Software resources](/math-software/resources/) and the
-[Intro Stats resources](/intro-stats/resources/).
+The site also carries curated open textbooks and free statistical tools
+in the [Intro Stats resources](/intro-stats/resources/).
 
 ## Teaching approach
 
 - **Concepts before procedures.** Students should understand *why* a method
   works before reaching for it, so the procedure becomes a tool rather than a
   ritual.
+- **Open-source statistics pedagogy.** Zero-cost public Quarto notes,
+  real examples, and transparent visual explanations keep the focus on
+  statistical reasoning rather than textbook barriers, and allow ongoing
+  revision based on real classroom feedback.
 - **Explain, verify, revise, communicate.** I ask students to justify their
   reasoning, check their results, revise their work, and communicate it
-  clearly — the habits that outlast any single course.
+  clearly, because those are the habits that outlast any single course.
 - **Reproducible artifacts matter.** Rendered documents, organized projects,
   executable code, and transparent AI-use notes (when AI is used) make student
   work durable, checkable, and honest.
@@ -67,11 +64,11 @@ As **Director of the Math Assistance Center (MAC)** at UA Little Rock, I lead
 the university's drop-in support center for lower-division mathematics and
 statistics. The role is part academic service, part leadership:
 
-- **Peer support at scale** — coordinating drop-in tutoring that meets students
+- **Peer support at scale:** coordinating drop-in tutoring that meets students
   where they are, across many courses and sections.
-- **Tutor mentoring and development** — hiring, training, and developing peer
+- **Tutor mentoring and development:** hiring, training, and developing peer
   tutors so they grow as explainers, not just answer-checkers.
-- **Instructional coordination** — aligning support with what courses actually
+- **Instructional coordination:** aligning support with what courses actually
   ask of students, in conversation with the instructors who teach them.
-- **Sustainable support workflows** — building durable, low-overhead systems so
+- **Sustainable support workflows:** building durable, low-overhead systems so
   the center keeps running smoothly from term to term.

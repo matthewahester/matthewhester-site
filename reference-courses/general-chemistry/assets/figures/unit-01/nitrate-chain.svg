@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372" width="680" height="372" role="img" aria-labelledby="t d">
+<title id="t">Every unit cancels except the two you want</title>
+<desc id="d">Chain of fractions: 12.0 cubic feet per second, to cubic centimeters, to liters (339.8 L/s), times 4.5 mg/L (1529 mg/s), times kilograms per million milligrams, times 86,400 s per day, giving 132 kg per day.</desc>
+<rect x="0.5" y="0.5" width="679" height="371" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Every unit cancels except the two you want</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Nitrate carried by a stream: 12.0 ft<tspan dy="-4.68" font-size="11">3</tspan><tspan dy="4.68"> of water per second, 4.5 mg of nitrate per liter</tspan></text>
+<rect x="24.0" y="82.0" width="92.0" height="70.0" rx="6" fill="#fdfdfc" stroke="#d8d5cc" stroke-width="1.2"/>
+<text x="70.0" y="107.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">12.0 ft<tspan dy="-5.04" font-size="11">3</tspan></text>
+<line x1="76.6" y1="108.0" x2="94.5" y2="97.0" stroke="#9a4524" stroke-width="2"/>
+<text x="70.0" y="138.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">1 s</text>
+<line x1="70.3" y1="139.0" x2="81.3" y2="128.0" stroke="#7d5a0e" stroke-width="2"/>
+<line x1="34.0" y1="117.0" x2="106.0" y2="117.0" stroke="#1c1b19" stroke-width="1.4"/>
+<text x="70.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">measured flow</text>
+<rect x="140.0" y="82.0" width="124.0" height="70.0" rx="6" fill="#fdfdfc" stroke="#d8d5cc" stroke-width="1.2"/>
+<text x="202.0" y="107.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">28,317 cm<tspan dy="-5.04" font-size="11">3</tspan></text>
+<line x1="211.0" y1="108.0" x2="239.7" y2="97.0" stroke="#2f6d49" stroke-width="2"/>
+<text x="202.0" y="138.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">1 ft<tspan dy="-5.04" font-size="11">3</tspan></text>
+<line x1="198.9" y1="139.0" x2="216.8" y2="128.0" stroke="#9a4524" stroke-width="2"/>
+<line x1="150.0" y1="117.0" x2="254.0" y2="117.0" stroke="#1c1b19" stroke-width="1.4"/>
+<text x="202.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">30.48<tspan dy="-4.68" font-size="11">3</tspan><tspan dy="4.68"> cm</tspan><tspan dy="-4.68" font-size="11">3</tspan><tspan dy="4.68"> per ft</tspan><tspan dy="-4.68" font-size="11">3</tspan></text>
+<rect x="288.0" y="82.0" width="104.0" height="70.0" rx="6" fill="#fdfdfc" stroke="#d8d5cc" stroke-width="1.2"/>
+<text x="340.0" y="107.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">1 L</text>
+<line x1="339.9" y1="108.0" x2="351.7" y2="97.0" stroke="#2a5d7b" stroke-width="2"/>
+<text x="340.0" y="138.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">1000 cm<tspan dy="-5.04" font-size="11">3</tspan></text>
+<line x1="343.1" y1="139.0" x2="371.9" y2="128.0" stroke="#2f6d49" stroke-width="2"/>
+<line x1="298.0" y1="117.0" x2="382.0" y2="117.0" stroke="#1c1b19" stroke-width="1.4"/>
+<text x="340.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">by definition</text>
+<text x="128.0" y="123.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" text-anchor="middle">×</text>
+<text x="276.0" y="123.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" text-anchor="middle">×</text>
+<text x="410.0" y="123.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" text-anchor="middle">=</text>
+<rect x="430.0" y="90.0" width="226.0" height="54.0" rx="7" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="543.0" y="113.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">339.8 L/s</text>
+<text x="543.0" y="130.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">water passing each second</text>
+<rect x="24.0" y="206.0" width="92.0" height="70.0" rx="6" fill="#fdfdfc" stroke="#d8d5cc" stroke-width="1.2"/>
+<text x="70.0" y="231.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">4.5 mg</text>
+<line x1="70.0" y1="232.0" x2="93.4" y2="221.0" stroke="#634683" stroke-width="2"/>
+<text x="70.0" y="262.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">1 L</text>
+<line x1="69.9" y1="263.0" x2="81.7" y2="252.0" stroke="#2a5d7b" stroke-width="2"/>
+<line x1="34.0" y1="241.0" x2="106.0" y2="241.0" stroke="#1c1b19" stroke-width="1.4"/>
+<text x="70.0" y="294.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">lab result</text>
+<rect x="140.0" y="206.0" width="104.0" height="70.0" rx="6" fill="#fdfdfc" stroke="#d8d5cc" stroke-width="1.2"/>
+<text x="192.0" y="231.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">1 kg</text>
+<text x="192.0" y="262.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">10<tspan dy="-5.04" font-size="11">6</tspan><tspan dy="5.04"> mg</tspan></text>
+<line x1="193.1" y1="263.0" x2="216.5" y2="252.0" stroke="#634683" stroke-width="2"/>
+<line x1="150.0" y1="241.0" x2="234.0" y2="241.0" stroke="#1c1b19" stroke-width="1.4"/>
+<text x="192.0" y="294.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">by definition</text>
+<rect x="268.0" y="206.0" width="112.0" height="70.0" rx="6" fill="#fdfdfc" stroke="#d8d5cc" stroke-width="1.2"/>
+<text x="324.0" y="231.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">86,400 s</text>
+<line x1="341.9" y1="232.0" x2="352.9" y2="221.0" stroke="#7d5a0e" stroke-width="2"/>
+<text x="324.0" y="262.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">1 day</text>
+<line x1="278.0" y1="241.0" x2="370.0" y2="241.0" stroke="#1c1b19" stroke-width="1.4"/>
+<text x="324.0" y="294.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">24 × 60 × 60</text>
+<text x="128.0" y="247.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" text-anchor="middle">×</text>
+<text x="256.0" y="247.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" text-anchor="middle">×</text>
+<text x="398.0" y="247.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" text-anchor="middle">=</text>
+<rect x="418.0" y="214.0" width="238.0" height="54.0" rx="7" fill="#f6e4da" stroke="#9a4524" stroke-width="1.4"/>
+<text x="537.0" y="237.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">132 kg/day before rounding</text>
+<text x="537.0" y="254.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">1.3 × 10<tspan dy="-4.86" font-size="11">2</tspan><tspan dy="4.86"> kg/day to 2 figures</tspan></text>
+<text x="24.0" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">A unit struck on top is canceled by the same unit struck, in the same color, on the bottom.</text>
+<text x="24.0" y="342.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">The seconds in the first row cancel the seconds in 86,400 s, which leaves kilograms per day.</text>
+</svg>

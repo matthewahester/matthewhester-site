@@ -1,0 +1,234 @@
+# Unit 14: Mechanical Waves, Sound and Standing Waves
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as the speed of sound in air are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+A leaf floats on a pond. A wave passes under it, and the leaf bobs up and down and stays about where it was. Something crossed the pond, but it was not the water. What was it? Why does pressing a guitar string against the neck raise its note? Why does the pitch of an ambulance siren drop just as it goes by? And why does a singer sound only a little quieter when you move twice as far away?
+
+This unit answers four questions. What travels when a wave travels, and what sets its speed? What happens when two waves are in the same place at once? Why do strings and pipes sound certain notes and no others? And how do loudness and pitch depend on distance and motion?
+
+### Why waves deserve a unit of their own
+
+Nearly everything you know about the world beyond your reach came to you as a wave. You hear by waves and see by waves. Doctors use sound to watch a heart beat, and geologists use the waves from earthquakes to map the inside of Earth. In each case energy and information move from place to place, and matter does not go along.
+
+In [Unit 13](unit-13.qmd) one object moved back and forth alone. Now picture a long row of such objects, each tied to the next. Move the first one and it pulls on the second, which pulls on the third. The disturbance runs down the row. That is a mechanical wave, and very little else is needed to understand it.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- tell transverse waves from longitudinal waves, and describe how a piece of the material moves in each;
+- use $v = f\lambda$, and say which of the three quantities the source sets and which the material sets;
+- find the speed of a wave on a string from its tension and its mass per length;
+- add overlapping waves;
+- find the wavelengths and frequencies of standing waves on strings and in pipes;
+- compare the intensities of sounds and express them in decibels;
+- predict the direction and the size of a Doppler shift.
+
+## Words we will use carefully
+
+- **Medium.** The material a mechanical wave moves through, such as rope, water, air or body tissue.
+- **Transverse wave.** A wave in which pieces of the medium move at right angles to the direction the wave travels.
+- **Longitudinal wave.** A wave in which pieces of the medium move back and forth along the direction the wave travels. Sound in air is longitudinal.
+- **Wavelength, $\lambda$.** The distance from one crest to the next, or from one compression to the next. The letter is the Greek lambda.
+- **Superposition.** The rule that when waves overlap, their displacements add.
+- **Standing wave.** A pattern that oscillates in place, made by two equal waves traveling in opposite directions.
+- **Node** and **antinode.** A place in a standing wave that never moves, and a place that moves the most.
+- **Harmonic.** One of the standing-wave frequencies of a string or a pipe. The lowest is the first harmonic, also called the fundamental.
+- **Intensity, $I$.** The power a wave carries through each square meter, in W/m².
+- **Doppler shift.** The change in the frequency you receive when the source or the listener is moving.
+
+## Waves carry a pattern, not material
+
+### Two ways for a wave to move
+
+![A transverse wave on a rope and a longitudinal wave in air](../assets/figures/unit-14/wave-types.svg){fig-alt="Top: a transverse wave on a rope, with wavelength and amplitude marked; a piece of rope moves up and down. Bottom: a sound wave in air, crowded at compressions and spread at rarefactions; a slice of air moves back and forth."}
+
+Flick one end of a stretched rope and a bump runs along it. Tie a ribbon to the middle of the rope and watch. The ribbon moves up and down as the bump goes by and then comes to rest where it started. The bump traveled along the rope. The rope did not.
+
+Sound works the same way, but the motion is along the line of travel. The cone of a loudspeaker moves forward and squeezes the air in front of it. The squeezed air pushes on the next layer, and so the squeeze, called a compression, rushes across the room. Between compressions the air is thinned out, in a rarefaction. Each slice of air moves back and forth by a distance far too small to see.
+
+So with any wave, ask two separate questions. How does the *wave* move? And how does a *piece of the medium* move? Keep the two apart and much of the confusion about waves disappears.
+
+### Speed, frequency and wavelength
+
+While the source completes one cycle, the wave moves ahead by one wavelength. Speed is distance divided by time, so
+
+$$v = \frac{\lambda}{T} = f\lambda.$$
+
+Three quantities appear here, but they do not have equal standing. **The source sets the frequency. The medium sets the speed.** The wavelength has no choice left, and must be $\lambda = v/f$.
+
+People hear sounds from about 20 Hz to about 20,000 Hz. In air at 20 °C sound travels at 343 m/s, so those limits correspond to wavelengths of 17 m and 1.7 cm. When a sound passes from air into water its speed becomes more than four times as large. Its frequency cannot change, because every compression that arrives at the surface must also leave it. So its wavelength becomes more than four times as long.
+
+### What sets the speed
+
+Two things decide how fast a wave moves: how strongly the medium pulls itself back into shape, and how much mass has to be moved. For a string with tension $F_T$ and mass per length $\mu$,
+
+$$v = \sqrt{\frac{F_T}{\mu}}.$$
+
+Compare that with $\omega = \sqrt{k/m}$ from Unit 13. Both are the square root of something stiff divided by something heavy. Tighten a string and its waves go faster. Use a thicker string and they go slower.
+
+Sound follows the same idea. Solids and liquids are heavier than air, which by itself would make sound slower, but they are so much stiffer that sound travels faster in them.
+
+| Medium | Speed of sound, about |
+|---|---|
+| Air at 0 °C | 331 m/s |
+| Air at 20 °C | 343 m/s |
+| Water | 1480 m/s |
+| Soft body tissue | 1540 m/s |
+| Steel | 5900 m/s |
+
+A wave cannot show details much finer than its own wavelength. That is why medical ultrasound uses frequencies of several million hertz, and the first practice problem below lets you find out how fine a detail that allows.
+
+## When two waves are in one place
+
+### Displacements add
+
+Two balls thrown at each other collide. Two pulses sent toward each other on a rope do something else.
+
+![Two pulses on a rope before, during and after they overlap](../assets/figures/unit-14/superposition.svg){fig-alt="Two pulses on a rope before, during and after they meet. Two upward pulses of 3.0 and 2.0 cm add to 5.0 cm. An upward 3.0 cm and a downward 2.0 cm pulse add to 1.0 cm. Afterward each continues unchanged."}
+
+While they overlap, the displacement of the rope at each place is the sum of the two. Then each pulse continues as though nothing had happened. This is superposition, and it holds for sound, for small water waves and for light.
+
+When displacements have the same direction they add to something larger. When they are opposite they partly cancel. Two pulses that are exact opposites leave the rope flat for an instant. Have they destroyed each other? No. At that instant the rope is flat but *moving*, and a moment later both pulses come out the other side. Headphones that cancel noise use this rule. A microphone picks up the noise, the headphones add a copy turned upside down, and the two sum to almost nothing at your ear.
+
+### Standing waves on a string
+
+Pluck a string that is fixed at both ends. Waves run along it, reflect at the ends and run back through one another. Two equal waves going in opposite directions add up to a pattern that does not travel. Each piece of string oscillates in place, some pieces widely and some not at all.
+
+![The first three standing waves on a guitar string](../assets/figures/unit-14/string-harmonics.svg){fig-alt="The first three standing waves on a 0.650 m string fixed at both ends. One loop: wavelength 1.30 m, 330 Hz. Two loops: 0.650 m, 660 Hz. Three loops: 0.433 m, 990 Hz. Nodes stay at rest; antinodes move the most."}
+
+The ends cannot move, so each end must be a node. Only patterns with a whole number of loops will fit, and each loop is half a wavelength long. If $n$ loops fit in the length $L$, then $L = n\lambda/2$, so
+
+$$\lambda_n = \frac{2L}{n}, \qquad f_n = \frac{v}{\lambda_n} = n\,\frac{v}{2L}, \qquad n = 1, 2, 3, \ldots$$
+
+These are the natural frequencies of the string. A block on a spring has one natural frequency. A string has a whole ladder of them, evenly spaced. A plucked string moves in many of these patterns at once. You hear the lowest as the pitch, and the mixture of the others gives the instrument its own sound. That is why a guitar and a piano playing the same note do not sound alike.
+
+### Pipes and their ends
+
+The air in a pipe can hold standing waves too. What matters is what the ends allow.
+
+![Standing waves in an open pipe and in a pipe closed at one end](../assets/figures/unit-14/air-columns.svg){fig-alt="Standing waves in pipes 0.500 m long. Open at both ends: the first has wavelength 2L and 343 Hz, the next L and 686 Hz. Closed at one end: the first has wavelength 4L and 172 Hz, the next 4L/3 and 515 Hz."}
+
+At a closed end the air has nowhere to go, so there must be a node. At an open end the air moves freely, and there is an antinode.
+
+A pipe that is open at both ends fits half a wavelength between its two antinodes. Its frequencies are the same ladder as for a string, $f_n = nv/(2L)$.
+
+A pipe that is closed at one end has to fit a node at one end and an antinode at the other. The shortest piece of a wave that does this is a *quarter* of a wavelength:
+
+$$f_1 = \frac{v}{4L}, \qquad\text{and then only}\quad 3f_1,\ 5f_1,\ 7f_1, \ldots$$
+
+So closing one end of a pipe halves its lowest frequency, which lowers the note by an octave, and it removes every even step from the ladder. You can try it with a drinking straw: blow across the top, then do it again with a finger over the bottom.
+
+## Loudness, distance and motion
+
+### Intensity and decibels
+
+A small source sends out energy at a steady rate, its power $P$, in all directions. At a distance $r$ that power has spread over a sphere of area $4\pi r^2$, so each square meter receives
+
+$$I = \frac{P}{4\pi r^2}.$$
+
+Move twice as far away and the intensity falls to one quarter. This is the inverse-square pattern of gravity in [Unit 7](unit-07.qmd), and for the same geometric reason.
+
+The ear copes with an enormous range. The faintest sound most people can hear has an intensity near $10^{-12}$ W/m². Sound becomes painful near 1 W/m², a million million times as much. A scale that counts powers of ten is easier to live with. The sound level in decibels (dB) is
+
+$$\beta = 10\log_{10}\!\left(\frac{I}{I_0}\right), \qquad I_0 = 10^{-12}\ \mathrm{W/m^2}.$$
+
+| Sound | Intensity (W/m²) | Level (dB) |
+|---|---|---|
+| Threshold of hearing | $10^{-12}$ | 0 |
+| Quiet room | $10^{-9}$ | 30 |
+| Conversation at 1 m | $10^{-6}$ | 60 |
+| Busy street | $10^{-4}$ | 80 |
+| Close to concert loudspeakers | $10^{-1}$ | 110 |
+
+Two rules cover most needs. Multiplying the intensity by ten adds 10 dB. Doubling it adds 3 dB. So moving twice as far from a singer, which cuts the intensity to one quarter, lowers the level by only 6 dB. To most listeners a drop of 10 dB sounds like half the loudness, so 6 dB sounds only somewhat quieter. That settles one of our opening questions. The same scale carries a warning. Hours spent at 85 dB or more can damage hearing for good, and each step of 10 dB brings ten times the intensity.
+
+### The Doppler shift
+
+![Wavefronts from a source that moves to the right](../assets/figures/unit-14/doppler-wavefronts.svg){fig-alt="Circular wavefronts from a source moving right, each centered where the source was when it sent it. Ahead, the circles crowd together: shorter wavelength, higher pitch. Behind, they spread out: longer wavelength, lower pitch."}
+
+A moving source sends out each wavefront from a new place. Ahead of it the wavefronts crowd together, and behind it they are stretched apart. The speed of the sound is the same in both directions, because the air sets it. So a listener ahead, who receives shorter waves at the same speed, receives more of them each second and hears a higher pitch. A listener behind hears a lower one.
+
+For a source moving at speed $v_s$ and a listener at rest,
+
+$$f_{\text{ahead}} = f\,\frac{v}{v - v_s}, \qquad f_{\text{behind}} = f\,\frac{v}{v + v_s},$$
+
+where $v$ is the speed of sound. Do not memorize the signs. Remember that approach raises the pitch, and choose the sign that does so.
+
+One detail is often described wrongly. As a siren comes straight toward you, its pitch is raised but *steady*. Only the loudness grows. The drop in pitch comes as it passes. Doctors use the same shift to measure the flow of blood: an ultrasound machine compares the frequency of the echo from moving blood cells with the frequency it sent out.
+
+## Worked example 1: tuning a guitar string
+
+The thinnest string of a guitar is 0.650 m long between its fixed ends, has a mass of 0.400 g for each meter of length, and is tuned to 330 Hz. Find the speed of waves on it, its tension, and the length that would sound 440 Hz.
+
+**Step 1: find the speed from the first harmonic.** One loop fills the string, so $\lambda = 2L = 1.30$ m.
+
+$$v = f\lambda = (330)(1.30) = 429\ \mathrm{m/s}.$$
+
+**Step 2: find the tension.** In SI units $\mu = 4.00\times10^{-4}$ kg/m. Squaring $v = \sqrt{F_T/\mu}$ gives
+
+$$F_T = \mu v^2 = (4.00\times10^{-4})(429)^2 = 73.6\ \mathrm{N}.$$
+
+**Step 3: find the new length.** Pressing the string against the neck shortens it and hardly changes its tension, so the speed stays at 429 m/s:
+
+$$L' = \frac{v}{2f'} = \frac{429}{2(440)} = 0.488\ \mathrm{m}.$$
+
+**Checking the result.** With the speed fixed, length and frequency are inversely proportional. The frequency went up by a factor of 440/330, or 4/3, so the length should go down to 3/4 of 0.650 m, which is 0.488 m. A guitarist would recognize the fifth fret, one quarter of the way along the string. The tension is the weight of a 7.5 kg mass, and six strings together pull hard enough that the neck needs a steel rod inside it. One more check on the ideas: the sound in the air also has a frequency of 330 Hz, but its wavelength is $343/330 = 1.04$ m and not 1.30 m. The frequency passes from string to air, and the wavelength does not.
+
+## Worked example 2: an ambulance goes by
+
+The siren of an ambulance sounds at 800 Hz. The ambulance drives at 25.0 m/s past a person standing at the side of the road. The air is at 20 °C. What frequency does the person hear as it approaches, and as it drives away?
+
+**Step 1: approaching.** The pitch must be raised, so the minus sign belongs in the denominator:
+
+$$f_{\text{ahead}} = (800)\,\frac{343}{343 - 25.0} = (800)(1.079) = 863\ \mathrm{Hz}.$$
+
+**Step 2: driving away.** The pitch must be lowered:
+
+$$f_{\text{behind}} = (800)\,\frac{343}{343 + 25.0} = (800)(0.932) = 746\ \mathrm{Hz}.$$
+
+**Checking the result.** The ambulance moves at 25.0/343, or 7.3 percent of the speed of sound, so we expect shifts of about 7 percent, which is about 58 Hz. The shifts are 63 Hz up and 54 Hz down. That is the right size, and the small difference between them is real. Check the wavelengths too. In the time of one cycle, 1/800 s, the sound moves 0.4288 m and the ambulance moves 0.0313 m. Ahead, the waves are $0.4288 - 0.0313 = 0.3975$ m long, and $343/0.3975 = 863$ Hz. What does the driver hear? The driver moves along with the siren and hears 800 Hz the whole time.
+
+### The same reasoning in a new setting: the note your ear prefers
+
+Your ear canal is a small pipe. It is open to the outside at one end and closed by the eardrum at the other, and in an adult it is about 2.5 cm long. What note does it favor?
+
+A pipe closed at one end fits a quarter of a wavelength, so $\lambda = 4L = 0.100$ m and
+
+$$f_1 = \frac{343}{0.100} = 3430\ \mathrm{Hz}.$$
+
+Sounds near this frequency make the air in the canal resonate and reach the eardrum stronger than they came in. Measurements of human hearing agree. We are most sensitive between roughly 2000 and 5000 Hz. Much of the sharpness in a baby's cry and in a smoke alarm lies in that range, and so do many of the consonants that let you tell one word from another.
+
+There is a price. Damage from loud noise usually shows up first between about 3000 and 6000 Hz. The formula for an organ pipe has told us something about medicine, and we did not need to know any anatomy except a length and which end is closed.
+
+## A misreading to avoid
+
+Look at $v = f\lambda$ and it seems clear that a higher frequency means a higher speed. So if you shake the end of a rope faster, the waves should run along it faster. They do not.
+
+Try it, or imagine it carefully. Shake faster and the crests come closer together, but each one still runs down the rope at the same speed as before. The rope's tension and its mass per length decide that speed, and shaking changes neither. In the equation $f$ went up, $\lambda$ went down, and $v$ stayed where it was.
+
+You have already heard the proof. At a concert the high notes of a flute and the low notes of a tuba leave the stage together and reach the back row together. If high notes traveled faster, music would come apart on its way across the hall.
+
+An equation that links three quantities does not say which one causes which. Ask that separately. What sets the frequency? The source. What sets the speed? The medium. Whatever is left over, the wavelength, adjusts. If the *medium* changes, as when sound enters water, then $v$ and $\lambda$ change and $f$ does not. If the *source* changes, then $f$ and $\lambda$ change and $v$ does not.
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. Before each one, say what the source sets and what the medium sets.
+
+1. A medical ultrasound probe sends out sound at 5.00 MHz into soft tissue, where the speed is 1540 m/s. Find the wavelength. It should be about 0.3 mm. An echo comes back 65.0 microseconds after the pulse was sent. How deep is the surface that reflected it? It should be about 5 cm. Remember that the sound went there and back.
+2. A violin string 0.325 m long sounds 440 Hz. Find the speed of waves on it. Its tension is then raised by 5.0 percent. Show that the new frequency is about 451 Hz. Why does the frequency not rise by 5 percent?
+3. An organ pipe that is closed at one end sounds 65.4 Hz. How long is it? It should be about 1.3 m. How long would a pipe open at both ends have to be to sound the same note?
+4. A lawn mower produces a level of 90 dB at a distance of 1.0 m. What level would you expect at 10 m? It should be 70 dB. What is the level at 1.0 m from two such mowers running side by side? It is nowhere near 180 dB.
+5. Blood moves at 0.40 m/s toward an ultrasound probe that sends out 4.0 MHz. The moving blood receives a shifted wave and then sends it back shifted again, so the shift counts twice: $\Delta f \approx 2fv_{\text{blood}}/v$. Show that it is about 2000 Hz. Why does this mean that a doctor can simply listen to it?
+
+## Where to read more
+
+These notes are the reading for this unit. For the motion of one piece of the medium, return to [Unit 13](unit-13.qmd). For the inverse-square pattern, see [Unit 7](unit-07.qmd). If you have an instrument, use it. A guitar shows the ladder of harmonics if you touch a string lightly at its middle, a third or a quarter of its length while you pluck it, because your finger forces a node there and silences the patterns that need to move at that place.
+
+## Where this goes next
+
+This was the last unit with new physics in it. [Unit 15](unit-15.qmd) stands back and looks at the whole course. You now have six ways to attack a problem, and real problems do not say which one they need. The last unit is about choosing: what to look for, which question to ask first, and how to tell that your result is right when nobody is there to tell you.

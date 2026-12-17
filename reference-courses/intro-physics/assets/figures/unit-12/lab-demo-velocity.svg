@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="t d">
+  <title id="t">The demonstration ball on the same ramp</title>
+  <desc id="d">Velocity against time for a solid ball rolling down the 10 degree ramp. Five readings from 0 to 1.46 meters per second at 1.2 seconds lie on a line of slope 1.22. A dashed line of slope 1.70 shows sliding without friction. The ratio of the slopes is 0.71.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="419" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">The demonstration ball on the same ramp</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">Demonstration readings: a solid ball released from rest at 10.0°</text>
+  <line x1="72" y1="76" x2="72" y2="362" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="153.14" y1="76" x2="153.14" y2="362" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="234.29" y1="76" x2="234.29" y2="362" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="315.43" y1="76" x2="315.43" y2="362" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="396.57" y1="76" x2="396.57" y2="362" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="477.71" y1="76" x2="477.71" y2="362" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="558.86" y1="76" x2="558.86" y2="362" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="640" y1="76" x2="640" y2="362" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="362" x2="640" y2="362" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="304.8" x2="640" y2="304.8" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="247.6" x2="640" y2="247.6" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="190.4" x2="640" y2="190.4" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="133.2" x2="640" y2="133.2" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="76" x2="640" y2="76" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="362" x2="640" y2="362" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="72" y1="76" x2="72" y2="362" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="72" y="379" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.0</text>
+  <text x="153.14" y="379" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.2</text>
+  <text x="234.29" y="379" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.4</text>
+  <text x="315.43" y="379" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.6</text>
+  <text x="396.57" y="379" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.8</text>
+  <text x="477.71" y="379" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1.0</text>
+  <text x="558.86" y="379" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1.2</text>
+  <text x="640" y="379" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1.4</text>
+  <text x="64" y="366" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0.0</text>
+  <text x="64" y="308.8" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0.5</text>
+  <text x="64" y="251.6" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">1.0</text>
+  <text x="64" y="194.4" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">1.5</text>
+  <text x="64" y="137.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">2.0</text>
+  <text x="64" y="80" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">2.5</text>
+  <text x="356" y="400" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">time (s)</text>
+  <text x="28" y="219" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 28 219)">velocity (m/s)</text>
+  <polyline points="72,362 619.71,99.18" fill="none" stroke="#55524c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+  <polyline points="72,362 619.71,174.1" fill="none" stroke="#1f6fc4" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="72" cy="362" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="72" cy="362" r="5" fill="#1f6fc4"/>
+  <circle cx="193.71" cy="319.67" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="193.71" cy="319.67" r="5" fill="#1f6fc4"/>
+  <circle cx="315.43" cy="279.63" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="315.43" cy="279.63" r="5" fill="#1f6fc4"/>
+  <circle cx="437.14" cy="236.16" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="437.14" cy="236.16" r="5" fill="#1f6fc4"/>
+  <circle cx="558.86" cy="194.98" r="6.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="558.86" cy="194.98" r="5" fill="#1f6fc4"/>
+  <text x="420.91" y="156.08" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">sliding without friction:</text>
+  <text x="420.91" y="173.08" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">slope 1.70 m/s<tspan dy="-4.68" font-size="9.88">2</tspan></text>
+  <text x="469.6" y="263.62" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">rolling ball:</text>
+  <text x="469.6" y="280.62" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">slope 1.22 m/s<tspan dy="-4.68" font-size="9.88">2</tspan></text>
+</svg>

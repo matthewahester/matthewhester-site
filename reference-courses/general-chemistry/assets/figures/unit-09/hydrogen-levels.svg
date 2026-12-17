@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 430" width="680" height="430" role="img" aria-labelledby="t d">
+<title id="t">Each line is a drop between two energy levels</title>
+<desc id="d">Left, hydrogen energy levels 2 to 6, closer together toward zero, with arrows dropping to level 2 from 3, 4, 5 and 6. Right, the matching lines: 656 nm red, 486 nm blue-green, 434 nm violet and 410 nm violet.</desc>
+<rect x="0.5" y="0.5" width="679" height="429" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Each line is a drop between two energy levels</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">The visible lines of hydrogen all end at level n = 2</text>
+<line x1="96.0" y1="96.0" x2="330.0" y2="96.0" stroke="#57544d" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="90.0" y="100.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0</text>
+<line x1="96.0" y1="346.5" x2="330.0" y2="346.5" stroke="#1c1b19" stroke-width="2.2"/>
+<text x="90.0" y="351.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">−5.45</text>
+<line x1="96.0" y1="207.3" x2="330.0" y2="207.3" stroke="#1c1b19" stroke-width="2.2"/>
+<text x="90.0" y="212.3" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">−2.42</text>
+<line x1="96.0" y1="158.6" x2="330.0" y2="158.6" stroke="#1c1b19" stroke-width="2.2"/>
+<text x="90.0" y="163.6" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">−1.36</text>
+<line x1="96.0" y1="136.1" x2="330.0" y2="136.1" stroke="#1c1b19" stroke-width="2.2"/>
+<line x1="96.0" y1="123.8" x2="330.0" y2="123.8" stroke="#1c1b19" stroke-width="2.2"/>
+<text x="90.0" y="128.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">−0.60</text>
+<text x="336.0" y="351.5" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" font-weight="bold">n = 2</text>
+<text x="336.0" y="212.3" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" font-weight="bold">n = 3</text>
+<text x="336.0" y="164.6" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" font-weight="bold">n = 4</text>
+<text x="380.0" y="139.1" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" font-weight="bold">n = 5</text>
+<text x="336.0" y="121.8" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" font-weight="bold">n = 6</text>
+<line x1="332.0" y1="136.1" x2="376.0" y2="136.1" stroke="#57544d" stroke-width="1"/>
+<line x1="132.0" y1="208.3" x2="132.0" y2="335.7" stroke="#c43d3a" stroke-width="2.8"/>
+<polygon points="132.0,344.5 126.9,333.5 137.1,333.5" fill="#c43d3a"/>
+<line x1="184.0" y1="159.6" x2="184.0" y2="335.7" stroke="#2f8fa8" stroke-width="2.8"/>
+<polygon points="184.0,344.5 178.9,333.5 189.1,333.5" fill="#2f8fa8"/>
+<line x1="236.0" y1="137.1" x2="236.0" y2="335.7" stroke="#5a50b8" stroke-width="2.8"/>
+<polygon points="236.0,344.5 230.9,333.5 241.1,333.5" fill="#5a50b8"/>
+<line x1="288.0" y1="124.8" x2="288.0" y2="335.7" stroke="#7d3fa8" stroke-width="2.8"/>
+<polygon points="288.0,344.5 282.9,333.5 293.1,333.5" fill="#7d3fa8"/>
+<text x="213.0" y="370.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">Energy of the electron (10<tspan dy="-4.86" font-size="11">−19</tspan><tspan dy="4.86"> J)</tspan></text>
+<text x="213.0" y="392.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">Level n = 1 is far below, at −21.8.</text>
+<rect x="462.0" y="92.0" width="98.0" height="268.0" rx="0" fill="#1f1e24" stroke="#1c1b19" stroke-width="1"/>
+<line x1="464.0" y1="320.7" x2="558.0" y2="320.7" stroke="#ff6a5e" stroke-width="3.4"/>
+<text x="569.0" y="324.7" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#c43d3a" font-weight="bold">656 nm</text>
+<text x="454.0" y="324.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#c43d3a" text-anchor="end">3 to 2</text>
+<line x1="464.0" y1="168.8" x2="558.0" y2="168.8" stroke="#5fd6ee" stroke-width="3.4"/>
+<text x="569.0" y="172.8" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2f8fa8" font-weight="bold">486 nm</text>
+<text x="454.0" y="172.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#2f8fa8" text-anchor="end">4 to 2</text>
+<line x1="464.0" y1="122.4" x2="558.0" y2="122.4" stroke="#8f86ff" stroke-width="3.4"/>
+<text x="569.0" y="130.4" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#5a50b8" font-weight="bold">434 nm</text>
+<line x1="464.0" y1="100.9" x2="558.0" y2="100.9" stroke="#b978ee" stroke-width="3.4"/>
+<text x="569.0" y="104.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#7d3fa8" font-weight="bold">410 nm</text>
+<text x="511.0" y="382.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">What a spectroscope shows</text>
+<text x="22.0" y="418.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">The larger the drop, the shorter the wavelength.</text>
+</svg>

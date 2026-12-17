@@ -44,6 +44,7 @@ combined at deploy time (see "Combined course-site deployment").
 ├── courses.qmd              # the Course Library (renders courses.yml)
 ├── courses.yml              # the course registry: every public course record
 ├── _listings/               # the Library's listing template
+├── reference-courses/       # vendored Quarto sources for synthetic STEM reference sites
 ├── research.qmd             # research strands + preprint + governed courseware
 ├── cv.qmd
 ├── contact.qmd
@@ -61,31 +62,20 @@ combined at deploy time (see "Combined course-site deployment").
 
 ## Course sites
 
-The hub links to and — at deploy time — assembles the public course-material
-sites, each maintained in its own public repo under
-[`matthewahester/`](https://github.com/matthewahester) and served under this
-domain:
+The hub links to and, at deploy time, assembles three full-semester public
+course sites under this domain:
 
-| Path | Repo |
-|---|---|
-| `/math-software/`         | `matthewahester/math-software` |
-| `/intro-stats/`           | `matthewahester/intro-stats` |
-| `/bayesian-statistics/`   | `matthewahester/bayesian-statistics` |
-| `/intro-probability/`     | `matthewahester/intro-probability` |
-| `/statistical-inference/` | `matthewahester/statistical-inference` |
-| `/statistical-modeling/`  | `matthewahester/statistical-modeling` |
-| `/modern-sas/`            | `matthewahester/modern-sas` |
-| `/statistical-design/`    | `matthewahester/statistical-design` |
-| `/applied-statistics/`    | `matthewahester/applied-statistics` |
-| `/nonparametrics/`        | `matthewahester/nonparametrics` |
-| `/math-stats-1/`          | `matthewahester/math-stats-1` |
-| `/math-stats-2/`          | `matthewahester/math-stats-2` |
+| Path | Source | Kind |
+|---|---|---|
+| `/intro-stats/`       | `matthewahester/intro-stats` (external repo) | Live Spring 2027 course (`MATH 21003`) |
+| `/intro-physics/`     | `reference-courses/intro-physics/` (in this repo) | Full 15-week synthetic reference (`SYN-PHYS-1410`) |
+| `/general-chemistry/` | `reference-courses/general-chemistry/` (in this repo) | Full 15-week synthetic reference (`SYN-CHEM-1402`) |
 
 `courses.yml` records what each one is and what state its public materials
-are in, and the Course Library renders it. The workflow also builds two draft
-previews that are deliberately not listed in the Library. The course repos
-have no workflows of their own — the hub workflow checks them out and renders
-them at deploy time.
+are in, and the Course Library renders it. The external `intro-stats` repo
+has no Pages workflow of its own; the hub workflow checks it out, renders
+the hub, `intro-stats`, and the two vendored reference courses under
+`reference-courses/`, and assembles them into a single Pages artifact.
 
 ## Deployment
 
@@ -96,14 +86,16 @@ GitHub Actions UI (or via
 
 A single workflow run:
 
-1. checks out the hub and every course repo the workflow names;
-2. sets up Quarto (and R only if a rendered repo ships executable `{r}`
+1. checks out the hub and `matthewahester/intro-stats`;
+2. sets up Quarto (and R/Python only if a rendered repo ships executable
    chunks);
 3. validates the course registry with `tools/validate_courses.py` and stops
    if it fails;
-4. renders the hub, checks that no course checkout reached the hub's own
-   output, then renders each course site;
-5. copies each course `_site/.` into `_site/<course>/`;
+4. renders the hub, checks that neither `course-*` nor `reference-courses`
+   reached the hub's own output, then renders `intro-stats`,
+   `reference-courses/intro-physics`, and `reference-courses/general-chemistry`;
+5. copies each course `_site/.` into `_site/intro-stats/`,
+   `_site/intro-physics/`, and `_site/general-chemistry/`;
 6. ensures the root `CNAME` and drops any nested ones;
 7. uploads one combined Pages artifact and deploys it.
 

@@ -1,0 +1,233 @@
+# Unit 14: Le Chatelier Perturbations and Acid-Base Equilibria
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The situations and readings in them are invented for teaching. Equilibrium constants, acid-ionization constants and typical pH values are ordinary reference values, rounded, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+Blow up an air mattress by mouth, and after a few minutes your head may swim and your fingers may tingle. You have not breathed in anything unusual. You have only breathed *out* more than you needed to, and lost carbon dioxide faster than your body was making it. Your blood has become slightly more basic than it was, and your nerves have noticed.
+
+How can breathing change the acidity of blood? The link is a short chain of equilibria. Take carbon dioxide away at one end, and the whole chain shifts, including the hydrogen ions at the other end. This unit asks what happens to an equilibrium when something disturbs it. It then turns to the equilibria that matter most in water, those of acids and bases, and by the end you will be able to put numbers on the mattress.
+
+### Why anyone would disturb an equilibrium
+
+The mixture that an equilibrium gives you is seldom the one you want. A factory would like more product than the equilibrium offers. A body needs the acidity of its blood held almost perfectly still while everything around it changes. If you know how an equilibrium responds to a push, you can push it the right way.
+
+It is just as useful to recognize the changes that do not push it at all. One of them, adding a catalyst, is mistaken for a push more often than any other.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- predict which way an equilibrium shifts after a change in concentration, volume or temperature, and support the prediction with $Q$ and $K$;
+- explain why temperature is the only one of these that changes $K$;
+- explain why a catalyst does not shift an equilibrium;
+- pick out the acids, the bases and the conjugate pairs in an equation;
+- convert between hydrogen ion concentration and pH;
+- calculate the pH of a strong or a weak acid in water, and check the shortcut you used.
+
+## Words we will use carefully
+
+- **Le Chatelier's principle.** When a system at equilibrium is disturbed, it changes in the direction that undoes part of the disturbance.
+- **Shift.** A net reaction in one direction that leads to a new equilibrium mixture. A shift to the right makes more product, and a shift to the left more reactant.
+- **Brønsted-Lowry acid and base.** A substance that gives away a hydrogen ion, H^+^, and one that accepts it.
+- **Conjugate pair.** An acid and the base it becomes when it loses one H^+^.
+- **pH.** A measure of acidity, defined as $-\log[\mathrm{H^+}]$.
+- **Strong acid and weak acid.** An acid that is completely ionized in water, and one that is ionized only in part.
+- **Acid-ionization constant, $K_\mathrm{a}$.** The equilibrium constant for the ionization of an acid in water.
+
+## Disturbing an equilibrium
+
+### The rule and the reason
+
+Le Chatelier's principle is a good tool for quick predictions. The reason behind it is the comparison you learned in [Unit 13](unit-13.qmd). At equilibrium $Q$ equals $K$. A disturbance changes one or the other. Then the two no longer match, and the reaction runs in whichever direction brings them together again. If you are ever unsure what the principle predicts, work out $Q$.
+
+### Adding or removing a substance
+
+Take the equilibrium CO + H~2~O ⇌ CO~2~ + H~2~ and add more steam. The concentration of H~2~O is in the denominator, so $Q$ drops below $K$, and the reaction runs forward. Some of the added steam is used up, which is the "undoing" that the principle speaks of, and more hydrogen forms. This is what the extra steam did in Unit 13.
+
+Removing a product works too. Carry the hydrogen away as it forms, and the numerator stays small. The reaction keeps running forward to replace what was lost. Industry uses this trick constantly, and so do living cells, where the product of one reaction is taken away as the starting material of the next.
+
+In both cases $K$ stays the same. And adding more of a pure solid does nothing, however much you add, because solids do not appear in $Q$.
+
+### Changing the volume
+
+Push down a piston on a mixture of gases, and every concentration rises by the same factor. Does that disturb the equilibrium? It depends on the exponents.
+
+![Concentrations in a nitrogen dioxide mixture before and after its volume is halved](../assets/figures/unit-14/volume-halved.svg){fig-alt="When the volume is halved, NO2 jumps from 0.0142 to 0.0284 M and then falls to 0.0206 M. N2O4 jumps from 0.0329 to 0.0658 M and then rises to 0.0697 M. Q goes from 0.0061 to 0.012 and back to 0.0061."}
+
+For N~2~O~4~ ⇌ 2 NO~2~, halving the volume doubles both concentrations. In $Q$ the concentration of NO~2~ is squared, so the top grows fourfold while the bottom only doubles. $Q$ becomes twice as large as $K$, and the reaction runs backward. Pairs of NO~2~ molecules join, the number of molecules falls, and so part of the rise in pressure is undone.
+
+The general rule is that squeezing a gas mixture shifts it toward the side with fewer moles of gas, and letting it expand shifts it toward the side with more. If both sides have the same number, as in CO + H~2~O ⇌ CO~2~ + H~2~, the factors cancel, and nothing happens. Nothing happens either if you pump argon into a container of fixed size. The total pressure rises, but the concentrations of the reacting gases stay as they were.
+
+### Changing the temperature
+
+Temperature is different from the others. It does not change $Q$. It changes $K$ itself.
+
+![Equilibrium constants of an endothermic and an exothermic reaction at different temperatures](../assets/figures/unit-14/temperature-and-k.svg){fig-alt="Two plots of K on log scales. For N2O4 splitting, which takes in 57 kJ, K climbs from 0.018 at 0 °C to 16 at 100 °C. For CO + H2O, which gives out heat, K falls from 27 at 600 K to 0.85 at 1100 K."}
+
+A simple way to predict the direction is to treat heat as if it were a substance in the equation. Splitting N~2~O~4~ is endothermic, so heat is on the left: heat + N~2~O~4~ ⇌ 2 NO~2~. Adding heat pushes the reaction to the right. For an exothermic reaction heat is on the right, and warming pushes the reaction back to the left.
+
+You can watch this happen. A sealed glass bulb of the gas is pale in ice water and deep brown in hot water. Move it from one to the other, and the color follows, as many times as you like.
+
+### Adding a catalyst: not a push at all
+
+A catalyst provides a route with a lower barrier. [Unit 12](unit-12.qmd) showed that route from the side of the reactants. But the same pass through the mountains also serves travelers coming the other way. The forward and the reverse reaction are sped up by exactly the same factor, so their balance point does not move.
+
+![Conversion of carbon monoxide over time, with and without a catalyst](../assets/figures/unit-14/catalyst-same-endpoint.svg){fig-alt="Percent of CO converted against time. With a catalyst the curve reaches 67% within about 10 minutes. Without one it climbs slowly and reaches the same 67% after about an hour. Both level off on the same line."}
+
+The four kinds of change are easiest to keep apart in a table.
+
+| What you do | Effect on $Q$ | Effect on $K$ | Result |
+|---|---|---|---|
+| add a reactant, or remove a product | $Q$ falls below $K$ | none | shift to the right |
+| reduce the volume of a gas mixture | changes if the moles of gas differ | none | shift to the side with fewer moles of gas |
+| raise the temperature | none at first | changes | shift in the endothermic direction |
+| add a catalyst | none | none | no shift; equilibrium is reached sooner |
+
+That last line does not make catalysts unimportant. An equilibrium that takes a hundred years to arrive is no use to anyone. But if you want a better yield at equilibrium, the catalyst cannot give it to you. You have to change one of the first three.
+
+## Acids and bases
+
+### Giving and taking a proton
+
+A hydrogen atom that loses its only electron is nothing but a proton, so H^+^ and "proton" mean the same thing in chemistry. An *acid*, in the sense of Brønsted and Lowry, gives a proton away. A *base* accepts one. When acetic acid dissolves in water,
+
+$$\mathrm{CH_3COOH} + \mathrm{H_2O} \rightleftharpoons \mathrm{CH_3COO^-} + \mathrm{H_3O^+}.$$
+
+Going to the right, acetic acid gives a proton to water. Going to the left, H~3~O^+^ gives one to the acetate ion. So there is an acid and a base on each side, and they belong together in *conjugate pairs* that differ by a single H^+^: CH~3~COOH with CH~3~COO^−^, and H~3~O^+^ with H~2~O.
+
+A proton in water is always attached to a water molecule, as H~3~O^+^. It is common to write H^+^ for short, and these notes do so from here on.
+
+Water can play the other part as well. With ammonia, NH~3~ + H~2~O ⇌ NH~4~^+^ + OH^−^, it is the water that gives up the proton. Even in pure water a few molecules pass protons to one another, and at 25 °C the product of the two ion concentrations is always
+
+$$K_\mathrm{w} = [\mathrm{H^+}]\,[\mathrm{OH^-}] = 1.0 \times 10^{-14}.$$
+
+In pure water the two are equal, at $1.0 \times 10^{-7}$ M each. Add an acid, and [H^+^] rises while [OH^−^] falls in step.
+
+### The pH scale
+
+Concentrations of H^+^ in everyday liquids run from about 1 M to less than 10^−13^ M. A logarithm turns that enormous range into a short scale:
+
+$$\mathrm{pH} = -\log[\mathrm{H^+}], \qquad [\mathrm{H^+}] = 10^{-\mathrm{pH}}.$$
+
+![The pH scale with familiar liquids and the matching concentrations of hydrogen ion](../assets/figures/unit-14/ph-scale.svg){fig-alt="pH scale from 0 to 14. Stomach acid 1.5, vinegar 2.4, coffee 5.0, rain 5.6, milk 6.6, pure water 7.0, blood 7.4, seawater 8.1, soap 10, household ammonia 11.5, drain cleaner 13.5. H+ falls from 1 to 10 to the −14 M."}
+
+Because of the minus sign, a *low* pH means a *high* concentration of H^+^. And because of the logarithm, a difference that looks small is not. Coffee at pH 5 has a hundred times the hydrogen ion concentration of pure water at pH 7. When the oceans went from pH 8.2 to 8.1 over the past two centuries, by absorbing carbon dioxide from the air, their H^+^ concentration rose by more than a quarter.
+
+On significant figures: the digits before the decimal point of a pH only locate the power of ten. If [H^+^] is known to two figures, write the pH with two *decimal places*.
+
+### Strong acids, weak acids and the acid-ionization constant
+
+Hydrochloric acid is strong. Every molecule gives up its proton, so 0.010 M HCl has [H^+^] = 0.010 M and a pH of 2.00. No equilibrium calculation is needed.
+
+Most acids are weak. They reach an equilibrium with most of their molecules still whole, and its constant has its own name:
+
+$$K_\mathrm{a} = \frac{[\mathrm{H^+}]\,[\mathrm{A^-}]}{[\mathrm{HA}]},$$
+
+where HA stands for the acid and A^−^ for its conjugate base. Water is left out, as a nearly pure liquid.
+
+| Acid | $K_\mathrm{a}$ at 25 °C | Where you meet it |
+|---|---|---|
+| hydrofluoric, HF | 6.3 × 10^−4^ | etching glass |
+| lactic | 1.4 × 10^−4^ | yogurt, hard-working muscles |
+| acetic | 1.8 × 10^−5^ | vinegar |
+| carbon dioxide in water | 4.3 × 10^−7^ | soda, blood, rain |
+| hypochlorous, HClO | 4.0 × 10^−8^ | swimming pools |
+| ammonium ion, NH~4~^+^ | 5.6 × 10^−10^ | fertilizer |
+
+The smaller the constant, the weaker the acid. [Unit 4](unit-04.qmd) warned you not to confuse *weak* with *dilute*, and now you can see how far apart they are.
+
+![Hydrochloric acid and vinegar with the same concentration of hydrogen ion](../assets/figures/unit-14/strong-and-weak.svg){fig-alt="Left: hydrochloric acid, 0.0039 M, shown as one dot, and it has given up its H+. Right: vinegar, 0.84 M acetic acid, shown as 216 dots, of which one has given up its H+. Both have 0.0039 M H+ and pH 2.4."}
+
+The two liquids in the figure have the same pH, and a pH meter could not tell them apart. But neutralizing the vinegar would take more than two hundred times as much base. The pH reports the H^+^ that is free at this moment. The rest of the vinegar's acid is held in reserve, and as base removes H^+^, the equilibrium shifts to release more. That is Le Chatelier's principle at work in a kitchen bottle.
+
+## Worked example: squeezing a brown gas
+
+A cylinder at 25 °C holds N~2~O~4~ at 0.0329 M and NO~2~ at 0.0142 M, in equilibrium, with $K_c$ = 0.0061. A piston suddenly halves the volume. Which way does the reaction run, and does the gas end up darker or lighter than it was in the beginning?
+
+**Step 1: find the concentrations just after the squeeze.** Both double, to 0.0658 M and 0.0284 M. No reaction has happened yet.
+
+**Step 2: calculate $Q$.**
+
+$$Q = \frac{[\mathrm{NO_2}]^2}{[\mathrm{N_2O_4}]} = \frac{(0.0284)^2}{0.0658} = 0.012.$$
+
+**Step 3: compare.** $Q$ is larger than $K$, so the reaction runs backward and makes N~2~O~4~. An ICE table gives the new equilibrium: 0.0697 M N~2~O~4~ and 0.0206 M NO~2~.
+
+**Checking the result.** Put the new values back: (0.0206)^2^/0.0697 = 0.0061, which is $K$ again. Now look at the brown NO~2~. It went from 0.0142 up to 0.0284, and then back down to 0.0206. Seen from the side, the gas flashes dark and then fades, but it stays darker than at the start. The shift undoes only *part* of the disturbance. Many people expect the color to end up lighter, because the reaction "shifts away from NO~2~." The shift is real. It is just smaller than the squeeze.
+
+## Worked example: how acidic is vinegar?
+
+[Unit 4](unit-04.qmd) found that a bottle of vinegar contains 0.84 M acetic acid, and stated that only about 0.004 M of it is ionized. Find that number, and the pH.
+
+**Step 1: set up the table.** The ionization is HA ⇌ H^+^ + A^−^.
+
+| Amount (M) | HA | H^+^ | A^−^ |
+|---|---|---|---|
+| Initial | 0.84 | about 0 | 0 |
+| Change | −*x* | +*x* | +*x* |
+| Equilibrium | 0.84 − *x* | *x* | *x* |
+
+**Step 2: use the shortcut.** $K_\mathrm{a}$ is tiny compared with 0.84, so take 0.84 − *x* as 0.84:
+
+$$\frac{x^2}{0.84} = 1.8 \times 10^{-5}, \qquad x = \sqrt{(1.8 \times 10^{-5})(0.84)} = 3.9 \times 10^{-3}\ \mathrm{M}.$$
+
+**Step 3: test the shortcut.** 0.0039 is 0.46% of 0.84, far below 5%, so it was safe.
+
+**Step 4: find the pH.**
+
+$$\mathrm{pH} = -\log(3.9 \times 10^{-3}) = 2.41.$$
+
+**Checking the result.** This agrees with the figure of 0.004 M that you were promised, and the pH is where the scale puts vinegar. Only one molecule in about 216 is ionized at any moment. If you had treated acetic acid as strong, you would have found pH 0.08, more acidic than the contents of your stomach. Nobody would put that on a salad.
+
+### The same reasoning in a new setting: the air mattress
+
+Back to the tingling fingers. Carbon dioxide dissolved in blood takes part in the equilibrium
+
+$$\mathrm{CO_2} + \mathrm{H_2O} \rightleftharpoons \mathrm{H^+} + \mathrm{HCO_3^-},$$
+
+with $K_\mathrm{a} = 7.9 \times 10^{-7}$ at body temperature. Blood normally holds 1.2 mM of CO~2~ and 24 mM of hydrogen carbonate.
+
+The vinegar problem began with an acid alone, and needed an ICE table. Here both the acid and its conjugate base are present in known amounts, so you can solve for H^+^ directly:
+
+$$[\mathrm{H^+}] = K_\mathrm{a} \times \frac{[\mathrm{CO_2}]}{[\mathrm{HCO_3^-}]} = (7.9 \times 10^{-7}) \times \frac{1.2}{24} = 4.0 \times 10^{-8}\ \mathrm{M},$$
+
+a pH of 7.40. Now suppose that heavy breathing lowers the CO~2~ to 0.90 mM. By Le Chatelier's principle the reaction shifts to the left to replace it, and uses up H^+^. With the new ratio, [H^+^] falls to $3.0 \times 10^{-8}$ M and the pH climbs to 7.53.
+
+A change of 0.13 sounds like nothing. But healthy blood stays between 7.35 and 7.45, and nerves start to misfire outside that range. The cure is as simple as the cause. Rest for a minute or two, let carbon dioxide build up again, and the equilibrium shifts back.
+
+## A misreading to avoid
+
+"Add a catalyst to get more product." The sentence sounds reasonable, and after an hour it may even seem true. With a catalyst there *is* more product after an hour than there would have been without one. The mistake is to think that this would still be so if you waited long enough.
+
+Look at the two curves again. They differ only on the way up. Once both are level, they are at the same height.
+
+There is also a deeper reason. Suppose that a catalyst really could shift an equilibrium. You could put it into a mixture of gases and let the reaction run one way, take it out and let the reaction run back, and collect energy on each trip, forever, from nothing. [Unit 8](unit-08.qmd) met the same impossibility when it reversed an equation.
+
+So when you are told that a change "gives more product," ask which of two things is meant. Does it arrive *sooner*, or is there more of it *in the end*? Kinetics deals with the first question, and equilibrium with the second.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. For each shift, say what happened to $Q$ or to $K$.
+
+1. Sulfur trioxide is made by 2 SO~2~(*g*) + O~2~(*g*) ⇌ 2 SO~3~(*g*), which is exothermic. Which way does the equilibrium shift if you (a) add oxygen, (b) double the volume, (c) raise the temperature, (d) add a catalyst? One of the four causes no shift.
+2. A lime kiln runs CaCO~3~(*s*) ⇌ CaO(*s*) + CO~2~(*g*), which is endothermic. Suggest two changes that would give more lime. Adding more limestone is not one of them. Why?
+3. What is the pH of 0.0030 M HCl? What is [H^+^] in rain with a pH of 5.60? Expect about 2.5 for the first, and a few millionths of a mole per liter for the second.
+4. Find the pH of 0.10 M lactic acid. Test the shortcut, which just passes the 5% rule here. The pH should be between 2 and 3.
+5. Name the acid, the base and the two conjugate pairs in NH~3~ + H~2~O ⇌ NH~4~^+^ + OH^−^. The members of each pair should differ by exactly one H^+^.
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 13.3, Shifting Equilibria](https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle), for Le Chatelier's principle;
+- [Section 14.1, Brønsted-Lowry Acids and Bases](https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases), for proton transfer and conjugate pairs;
+- [Section 14.2, pH and pOH](https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh), for the pH scale;
+- [Section 14.3, Relative Strengths of Acids and Bases](https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases), for more calculations with acid-ionization constants.
+
+The [resources page](../resources/index.qmd) lists the course's free materials.
+
+## Where this goes next
+
+You now have all the tools of the course: counting by moles, gas laws, enthalpy, structure and bonding, rates, and equilibrium. So far you have mostly been told which one to pick up. Real problems do not come labeled by chapter. [Unit 15](unit-15.qmd) takes one reaction, the one that feeds about half the people on Earth, and asks it every question you know how to ask.

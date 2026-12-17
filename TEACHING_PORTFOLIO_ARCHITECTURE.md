@@ -7,7 +7,11 @@ Scope: matthewhester.com teaching portfolio, Course Library, and course records
 _Approved control document. Local planning only; not rendered into `_site/`._
 _Saved: 2026-07-26. Revised: 2026-07-26 (unified Course Library model);
 2026-08-18 (an In-development collection may be a linked course site; the two
-graduate mathematical-statistics sites promoted under section 7)._
+graduate mathematical-statistics sites promoted under section 7);
+2026-12-16 (added `Synthetic reference` status for full-semester
+`governed-courseware-harness` demonstration sites and streamlined the public
+Library to three flagship courses: live `Intro to Statistics` plus the two
+synthetic STEM reference sites)._
 
 ## 1. Purpose
 
@@ -204,6 +208,11 @@ Status describes the public materials, not the course's existence:
   academic term and last substantive review date.
 - **Maintained public reference** — a durable resource collection not
   currently representing a scheduled section. May show a review date.
+- **Synthetic reference** — a full synthetic demonstration course site
+  built with `governed-courseware-harness` to test multi-discipline
+  structure, visuals, and source-license governance. Must state plainly on
+  the site and in the Library that no real institution, offering,
+  instructor, or students stand behind it.
 - **In development** — materials are still being assembled. Must carry a clear
   statement that dates, policies, assessments, and materials remain
   provisional.

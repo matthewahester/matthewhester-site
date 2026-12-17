@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 408" width="680" height="408" role="img" aria-labelledby="t d">
+<title id="t">Electrons pass from zinc to copper ions</title>
+<desc id="d">Left: at a zinc strip, a zinc atom enters the solution as a 2+ ion, leaving two electrons that a copper 2+ ion takes up to become copper metal. Right: zinc rises from oxidation number 0 to +2 while copper falls from +2 to 0.</desc>
+<rect x="0.5" y="0.5" width="679" height="407" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Electrons pass from zinc to copper ions</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">A strip of zinc standing in copper(II) sulfate solution</text>
+<rect x="22.0" y="78.0" width="318.0" height="250.0" rx="4" fill="#e3edf6" stroke="#7ba6c0" stroke-width="1.4"/>
+<rect x="22.0" y="78.0" width="96.0" height="250.0" rx="0" fill="#d9d7d2" stroke="#8f8b80" stroke-width="1.4"/>
+<text x="70.0" y="100.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" font-weight="bold">zinc strip</text>
+<text x="232.0" y="100.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#2a5d7b" text-anchor="middle" font-weight="bold">blue Cu<tspan dy="-4.86" font-size="11">2+</tspan><tspan dy="4.86"> solution</tspan></text>
+<circle cx="46.0" cy="134.0" r="19.0" fill="#f1efea" stroke="#57544d" stroke-width="1.4"/>
+<text x="46.0" y="139.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">Zn</text>
+<circle cx="93.0" cy="134.0" r="19.0" fill="#f1efea" stroke="#57544d" stroke-width="1.4"/>
+<text x="93.0" y="139.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">Zn</text>
+<circle cx="46.0" cy="186.0" r="19.0" fill="#f1efea" stroke="#57544d" stroke-width="1.4"/>
+<text x="46.0" y="191.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">Zn</text>
+<circle cx="46.0" cy="238.0" r="19.0" fill="#f1efea" stroke="#57544d" stroke-width="1.4"/>
+<text x="46.0" y="243.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">Zn</text>
+<circle cx="93.0" cy="238.0" r="19.0" fill="#f1efea" stroke="#57544d" stroke-width="1.4"/>
+<text x="93.0" y="243.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">Zn</text>
+<circle cx="46.0" cy="290.0" r="19.0" fill="#f1efea" stroke="#57544d" stroke-width="1.4"/>
+<text x="46.0" y="295.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">Zn</text>
+<circle cx="93.0" cy="290.0" r="19.0" fill="#f1efea" stroke="#57544d" stroke-width="1.4"/>
+<text x="93.0" y="295.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">Zn</text>
+<circle cx="93.0" cy="186.0" r="19.0" fill="#f3f1ec" stroke="#6b6862" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="114.0" y1="186.0" x2="182.1" y2="177.0" stroke="#9a4524" stroke-width="2.2"/>
+<polygon points="190.0,176.0 180.7,181.9 179.5,172.7" fill="#9a4524"/>
+<circle cx="214.0" cy="172.0" r="22.0" fill="#f6e4da" stroke="#9a4524" stroke-width="1.4"/>
+<text x="214.0" y="177.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">Zn<tspan dy="-5.04" font-size="11">2+</tspan></text>
+<circle cx="138.0" cy="290.0" r="19.0" fill="#cf8560" stroke="#9a4524" stroke-width="1.4"/>
+<text x="138.0" y="295.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">Cu</text>
+<circle cx="266.0" cy="254.0" r="22.0" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="266.0" y="259.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">Cu<tspan dy="-5.04" font-size="11">2+</tspan></text>
+<line x1="244.0" y1="262.0" x2="168.7" y2="282.0" stroke="#2a5d7b" stroke-width="2.2"/>
+<polygon points="161.0,284.0 169.5,277.0 171.8,285.9" fill="#2a5d7b"/>
+<polyline points="98.0,208.0 100.1,210.0 102.2,212.1 104.3,214.2 106.2,216.3 108.2,218.5 110.1,220.8 111.9,223.0 113.7,225.3 115.4,227.7 117.1,230.1 118.7,232.5 120.2,235.0 121.8,237.5 123.2,240.1 124.6,242.7 126.0,245.3 127.3,248.0 128.6,250.8 129.8,253.5 130.9,256.3 132.0,259.2" fill="none" stroke="#7d5a0e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="135.0,268.0 128.4,260.6 136.3,258.2" fill="#7d5a0e"/>
+<text x="142.0" y="236.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#7d5a0e" font-weight="bold">2 electrons</text>
+<circle cx="300.0" cy="136.0" r="22.0" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="300.0" y="141.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle">Cu<tspan dy="-5.04" font-size="11">2+</tspan></text>
+<text x="22.0" y="350.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">The blue color fades as Cu<tspan dy="-4.68" font-size="11">2+</tspan><tspan dy="4.68"> is used up, and</tspan></text>
+<text x="22.0" y="368.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">copper metal collects on the strip. Sulfate ions,</text>
+<text x="22.0" y="386.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">not drawn, are spectators.</text>
+<line x1="424.0" y1="280.4" x2="652.0" y2="280.4" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="419.0" y1="280.4" x2="424.0" y2="280.4" stroke="#6b6862" stroke-width="1"/>
+<text x="415.0" y="285.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0</text>
+<line x1="424.0" y1="201.9" x2="652.0" y2="201.9" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="419.0" y1="201.9" x2="424.0" y2="201.9" stroke="#6b6862" stroke-width="1"/>
+<text x="415.0" y="206.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">+1</text>
+<line x1="424.0" y1="123.4" x2="652.0" y2="123.4" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="419.0" y1="123.4" x2="424.0" y2="123.4" stroke="#6b6862" stroke-width="1"/>
+<text x="415.0" y="128.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">+2</text>
+<line x1="424.0" y1="92.0" x2="424.0" y2="300.0" stroke="#6b6862" stroke-width="1.3"/>
+<text x="391.2" y="196.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 391.2 196.0)">Oxidation number</text>
+<line x1="471.9" y1="266.4" x2="471.9" y2="148.0" stroke="#9a4524" stroke-width="3"/>
+<polygon points="471.9,138.4 477.4,150.4 466.4,150.4" fill="#9a4524"/>
+<circle cx="471.9" cy="280.4" r="12.0" fill="#f6e4da" stroke="#9a4524" stroke-width="1.5"/>
+<circle cx="471.9" cy="123.4" r="12.0" fill="#f6e4da" stroke="#9a4524" stroke-width="1.5"/>
+<line x1="592.7" y1="137.4" x2="592.7" y2="255.8" stroke="#2a5d7b" stroke-width="3"/>
+<polygon points="592.7,265.4 587.2,253.4 598.2,253.4" fill="#2a5d7b"/>
+<circle cx="592.7" cy="280.4" r="12.0" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.5"/>
+<circle cx="592.7" cy="123.4" r="12.0" fill="#dce8f0" stroke="#2a5d7b" stroke-width="1.5"/>
+<text x="471.9" y="284.9" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Zn</text>
+<text x="471.9" y="127.9" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Zn</text>
+<text x="592.7" y="284.9" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Cu</text>
+<text x="592.7" y="127.9" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1c1b19" text-anchor="middle">Cu</text>
+<text x="483.9" y="199.9" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#9a4524" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">oxidized:</text>
+<text x="483.9" y="216.9" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#9a4524" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">loses 2 e<tspan dy="-4.86" font-size="11">−</tspan></text>
+<text x="604.7" y="199.9" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#2a5d7b" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">reduced:</text>
+<text x="604.7" y="216.9" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#2a5d7b" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">gains 2 e<tspan dy="-4.86" font-size="11">−</tspan></text>
+<text x="516.0" y="342.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#9a4524" text-anchor="middle" font-weight="bold">Zn → Zn<tspan dy="-5.40" font-size="11.7">2+</tspan><tspan dy="5.40"> + 2 e</tspan><tspan dy="-5.40" font-size="11.7">−</tspan></text>
+<text x="516.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#2a5d7b" text-anchor="middle" font-weight="bold">Cu<tspan dy="-5.40" font-size="11.7">2+</tspan><tspan dy="5.40"> + 2 e</tspan><tspan dy="-5.40" font-size="11.7">−</tspan><tspan dy="5.40"> → Cu</tspan></text>
+</svg>

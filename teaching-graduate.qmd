@@ -1,27 +1,24 @@
 ---
 title: "Graduate Course Sites → Course Library"
 pagetitle: "Graduate Course Sites → Course Library"
-description-meta: "The graduate course collection now lives in the Course Library, alongside the undergraduate course sites."
+description-meta: "This page redirects to the Course Library."
 toc: false
 format:
   html:
     include-in-header:
       text: |
-        <meta http-equiv="refresh" content="0; url=courses.html#category=Graduate">
+        <meta http-equiv="refresh" content="0; url=courses.html">
         <link rel="canonical" href="courses.html">
 ---
 
-The graduate collection has moved. Undergraduate and graduate courses now sit
-together in one inventory, so you are being redirected to the **graduate
-records** in the [Course Library](courses.qmd).
+This page has moved. You are being redirected to the
+[Course Library](courses.qmd).
 
-If you are not redirected, open the [Course
-Library](courses.qmd) and choose the **Graduate** category.
+If you are not redirected, open the [Course Library](courses.qmd)
+directly.
 
 <!-- Compatibility route. teaching-graduate.html was the separate graduate
-     destination in the first graduate tranche; the unified Course Library
-     replaced it. TEACHING_PORTFOLIO_ARCHITECTURE.md section 10 keeps this URL
-     working and forbids it becoming a second catalog, so this stub carries no
-     course records of its own. The refresh target uses Quarto's listing
-     deep-link hash (#category=Graduate), which quarto-listing.js reads on
-     load to pre-apply the filter. -->
+     destination before the unified Course Library. It remains a valid
+     redirect stub with no course records of its own, pointing cleanly to
+     courses.html now that the Course Library focuses on the three
+     flagship public course sites. -->

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Pulling the arms in</title>
+  <desc id="d">A skater seen from above, first with arms out and then with arms in, and bars comparing the two. With the arms in, the rotational inertia is one third as large, the angular velocity three times as large, the angular momentum unchanged and the kinetic energy three times as large.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="419" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Pulling the arms in</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">Rotational inertia falls from 3.60 to 1.20 kg·m²</text>
+  <rect x="34" y="144" width="152" height="12" rx="6" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.6"/>
+  <circle cx="110" cy="150" r="22" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.8"/>
+  <circle cx="110" cy="150" r="4" fill="#1c1b19"/>
+  <text x="206" y="128" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">arms out</text>
+  <text x="206" y="147" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">1.00 turn each second</text>
+  <polyline points="103.75,114.55 101.95,114.91 100.18,115.37 98.43,115.91 96.71,116.54 95.02,117.26 93.38,118.07 91.77,118.95 90.22,119.92 88.71,120.97 87.26,122.09 85.87,123.28 84.54,124.54 83.28,125.87 82.09,127.26 80.97,128.71 79.92,130.22 78.95,131.77 78.07,133.38 77.26,135.02 76.54,136.71 75.91,138.43 75.37,140.18 74.91,141.95 74.55,143.75" fill="none" stroke="#c4571f" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="74.55,143.75 71.85,132.06 81.08,133.68" fill="#c4571f"/>
+  <rect x="76" y="302" width="68" height="12" rx="6" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.6"/>
+  <circle cx="110" cy="308" r="22" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.8"/>
+  <circle cx="110" cy="308" r="4" fill="#1c1b19"/>
+  <text x="206" y="286" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">arms in</text>
+  <text x="206" y="305" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">3.00 turns each second</text>
+  <polyline points="103.75,272.55 101.91,272.92 100.09,273.39 98.3,273.95 96.54,274.61 94.82,275.36 93.14,276.19 91.51,277.11 89.92,278.12 88.39,279.2 86.92,280.37 85.51,281.61 84.17,282.92 82.9,284.3 81.7,285.75 80.58,287.25 79.54,288.81 78.58,290.43 77.71,292.09 76.92,293.79 76.23,295.53 75.62,297.31 75.11,299.12 74.7,300.95 74.38,302.8 74.16,304.66 74.03,306.53 74,308.41 74.07,310.28 74.24,312.15 74.51,314.01 74.87,315.85 75.32,317.67 75.87,319.47 76.52,321.23 77.25,322.95 78.08,324.64 78.99,326.28 79.98,327.87 81.06,329.41 82.21,330.89 83.44,332.31 84.75,333.66 86.12,334.94 87.55,336.15 89.05,337.28 90.61,338.33 92.21,339.3 93.87,340.18 95.57,340.98 97.3,341.69 99.08,342.3 100.88,342.83 102.71,343.25 104.55,343.59 106.42,343.82 108.29,343.96 110.16,344 112.04,343.94 113.91,343.79 115.77,343.53 117.61,343.19 119.44,342.74 121.23,342.2 123,341.57 124.73,340.85 126.42,340.04 128.07,339.14 129.67,338.15 131.21,337.09 132.7,335.94 134.13,334.72 135.48,333.43 136.78,332.06 137.99,330.64 139.13,329.15 140.2,327.6 141.18,326" fill="none" stroke="#c4571f" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="141.18,326 139.71,337.91 131.59,333.22" fill="#c4571f"/>
+  <line x1="400" y1="350" x2="656" y2="350" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="400" y1="274" x2="656" y2="274" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="400" y1="198" x2="656" y2="198" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="400" y1="122" x2="656" y2="122" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="400" y1="350" x2="656" y2="350" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="400" y1="84" x2="400" y2="350" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="392" y="354" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="392" y="278" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">1</text>
+  <text x="392" y="202" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">2</text>
+  <text x="392" y="126" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">3</text>
+  <text x="370" y="217" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 370 217)">arms in ÷ arms out</text>
+  <rect x="413" y="324.67" width="38" height="25.33" rx="2" fill="#00876c" class="ok"/>
+  <text x="432" y="316.67" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#1c1b19" font-weight="bold">⅓</text>
+  <text x="432" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#1c1b19">rotational</text>
+  <text x="432" y="384" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#1c1b19">inertia</text>
+  <rect x="477" y="122" width="38" height="228" rx="2" fill="#1f6fc4" class="ok"/>
+  <text x="496" y="114" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#1c1b19" font-weight="bold">3</text>
+  <text x="496" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#1c1b19">angular</text>
+  <text x="496" y="384" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#1c1b19">velocity</text>
+  <rect x="541" y="274" width="38" height="76" rx="2" fill="#55524c" class="ok"/>
+  <text x="560" y="266" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#1c1b19" font-weight="bold">1</text>
+  <text x="560" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#1c1b19">angular</text>
+  <text x="560" y="384" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#1c1b19">momentum</text>
+  <rect x="605" y="122" width="38" height="228" rx="2" fill="#c4571f" class="ok"/>
+  <text x="624" y="114" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" fill="#1c1b19" font-weight="bold">3</text>
+  <text x="624" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#1c1b19">kinetic</text>
+  <text x="624" y="384" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#1c1b19">energy</text>
+</svg>

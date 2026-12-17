@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" role="img" aria-labelledby="t d">
+  <title id="t">The cart on its track, and the part of gravity that speeds it up</title>
+  <desc id="d">A track tilted at angle theta with a motion sensor at its top and a cart rolling down. A downward arrow g at the cart has a part g sine theta pointing down along the track.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="329" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">The cart on its track, and the part of gravity that speeds it up</text>
+  <polygon points="85.45,142.2 590,268 85.45,268" fill="#ecebe7"/>
+  <line x1="85.45" y1="142.2" x2="590" y2="268" stroke="#55524c" stroke-width="3"/>
+  <line x1="75.45" y1="268" x2="630" y2="268" stroke="#55524c" stroke-width="1.8"/>
+  <line x1="85.45" y1="142.2" x2="85.45" y2="268" stroke="#55524c" stroke-width="1.4"/>
+  <rect x="91.45" y="104.2" width="34" height="24" rx="3" fill="#55524c" transform="rotate(14 91.45 128.2)"/>
+  <text x="87.45" y="94.2" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">motion sensor</text>
+  <circle cx="308.61" cy="189.6" r="7" fill="#fdfcfa" stroke="#55524c" stroke-width="2"/>
+  <circle cx="351.3" cy="200.24" r="7" fill="#fdfcfa" stroke="#55524c" stroke-width="2"/>
+  <rect x="292.02" y="166.68" width="72" height="22" rx="3" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.4" transform="rotate(14 328.02 202.68)"/>
+  <text x="356.07" y="154.42" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">cart</text>
+  <line x1="334.07" y1="178.42" x2="334.07" y2="280.82" stroke="#1f6fc4" stroke-width="3"/>
+  <polygon points="334.07,290.42 329.38,279.38 338.76,279.38" fill="#1f6fc4"/>
+  <line x1="372.88" y1="188.1" x2="433.43" y2="203.2" stroke="#c4571f" stroke-width="3.2"/>
+  <polygon points="442.74,205.52 430.89,207.4 433.16,198.3" fill="#c4571f"/>
+  <text x="450.5" y="201.45" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19"><tspan font-style="italic">g</tspan> sin θ, along the track</text>
+  <text x="324.07" y="282.42" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" fill="#1c1b19"><tspan font-style="italic">g</tspan></text>
+  <polyline points="473.56,238.97 472.29,244.69 471.29,250.47 470.57,256.29 470.14,262.14 470,268" fill="none" stroke="#55524c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="460" y="257" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" fill="#1c1b19">θ</text>
+  <text x="40" y="308" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">The tilt is drawn larger than the real one, and the arrows are not to one scale.</text>
+</svg>

@@ -1,0 +1,212 @@
+# Unit 10: Periodic Trends and Chemical Bonding
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The situations in them are invented for teaching. Radii, ionization energies, electronegativities and bond lengths are ordinary reference values, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+Sodium is a metal soft enough to cut with a butter knife, and it has to be stored under oil because it reacts violently with water. Magnesium, its neighbor in the periodic table, is made into laptop cases. Aluminum, one place further on, gets wrapped around sandwiches. Each has just one more proton and one more electron than the one before. At the far end of the same row sits chlorine, a choking green gas. Put the two ends of the row together, sodium and chlorine, and the product is something you sprinkle on your eggs.
+
+Why do neighbors differ so much? And what exactly happens when atoms from the two ends of a row meet? This unit traces both questions back to one thing: how strongly an atom holds its outermost electrons.
+
+### Why one idea goes so far
+
+[Unit 9](unit-09.qmd) showed how the electrons of an atom are arranged. Inner shells are full and stay as they are. Whatever happens between atoms happens to the electrons on the outside, so the pull that the nucleus has on those few electrons decides how big the atom is, how easily it loses an electron, and what kind of bond it will form. Learn to judge that pull, and you can predict a great deal from an element's place in the table.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- estimate the effective nuclear charge felt by a valence electron, and use it to explain trends;
+- predict how atomic radius, ionic radius, ionization energy and electronegativity change across a row and down a group;
+- decide whether a bond is ionic, polar covalent or nonpolar covalent, and say why the boundaries are not sharp;
+- compare the attraction between ions using their charges and sizes;
+- draw Lewis structures, and use formal charges to choose between them;
+- recognize when a molecule needs several resonance structures, and say what they mean together.
+
+## Words we will use carefully
+
+- **Core and valence electrons.** The electrons in full inner shells, and those in the outermost shell.
+- **Effective nuclear charge, $Z_\mathrm{eff}$.** The net positive charge that an electron feels once the repulsion of the other electrons has been allowed for.
+- **Ionization energy.** The energy needed to remove an electron from an atom or ion in the gas phase.
+- **Electronegativity.** How strongly an atom attracts the electrons it shares in a bond.
+- **Ionic bond and covalent bond.** The attraction between ions of opposite charge, and the attraction of two nuclei for electrons shared between them.
+- **Lewis structure.** A drawing of a molecule in which a line stands for a shared pair of electrons and dots stand for unshared ones.
+- **Lone pair.** A pair of valence electrons that is not shared.
+- **Formal charge.** The charge an atom would have if every bond were shared exactly equally.
+- **Resonance.** The description of one real molecule by two or more Lewis structures taken together.
+
+## The pull on the outer electrons
+
+### Effective nuclear charge
+
+Sodium's outer electron is attracted by 11 protons. Between it and the nucleus, however, are 10 core electrons, and they push it away. The two effects nearly cancel, and the electron feels something close to the pull of a single proton. As a rough guide,
+
+$$Z_\mathrm{eff} \approx (\text{number of protons}) - (\text{number of core electrons}).$$
+
+For sodium this is 11 − 10 = +1, for magnesium 12 − 10 = +2, and for chlorine 17 − 10 = +7. The true values differ somewhat, since the screening is not perfect, but the trend is right. Moving across a row adds protons while the core stays the same, so the valence electrons are held more and more tightly.
+
+### The sizes of atoms and ions
+
+![Radii of the atoms of Period 3, and of five ions that have ten electrons each](../assets/figures/unit-10/sizes-to-scale.svg){fig-alt="Top row, atoms shrink from sodium, 166 pm, through Mg 141, Al 121, Si 111, P 107 and S 105 to chlorine, 102 pm. Bottom row, ions with ten electrons shrink from oxide, 140 pm, through F− 133, Na+ 102 and Mg2+ 72 to Al3+, 54 pm."}
+
+Across a row, atoms shrink. That surprises many people, because each atom has more electrons than the last. But the new electrons go into the same shell, and the growing nuclear charge draws the whole shell inward. Down a group, atoms grow, because each step begins a new shell farther out: lithium is 128 pm, sodium 166 pm, potassium 203 pm.
+
+When an atom becomes an ion, its size changes a good deal. A sodium atom that loses its one outer electron loses its whole outer shell, so Na^+^ is much smaller than Na. A chlorine atom that gains an electron has more repulsion among the same number of protons, so Cl^−^ is much larger than Cl. The lower row of the figure is the cleanest test of the idea. All five ions have ten electrons. Only the nucleus differs, and the more protons it has, the smaller the ion.
+
+### Ionization energy
+
+The energy needed to take an electron away measures how well it was held.
+
+![First ionization energies of the elements from hydrogen to calcium](../assets/figures/unit-10/ionization-energies.svg){fig-alt="Ionization energy against atomic number, 1 to 20. Peaks at the noble gases: helium 2372, neon 2081, argon 1521 kJ per mole. Low points at lithium 520, sodium 496 and potassium 419. Small dips at boron, oxygen, aluminum and sulfur."}
+
+Across a row the ionization energy rises, as the effective nuclear charge does. Down a group it falls, because the outer electron is farther from the nucleus. Potassium, at 419 kJ/mol, gives up an electron more easily than sodium does, and its reaction with water is even more violent.
+
+The small dips are useful evidence. Boron's outermost electron is in a 2p orbital, which lies a little higher than beryllium's 2s, so it comes off more easily. Oxygen is the first element in its row with two electrons in one p orbital. They repel each other, and one of them leaves more easily than nitrogen's unpaired electrons do. The graph, measured without any theory, shows the subshells and the pairing from Unit 9.
+
+Electrons can also be removed one after another. For magnesium the first takes 738 kJ/mol, the second 1451 and the third 7733. The first two are valence electrons. The third has to come out of the neon core, and the cost jumps more than fivefold. That is why magnesium forms Mg^2+^ and never Mg^3+^ in ordinary chemistry.
+
+### Electronegativity
+
+Ionization energy describes an atom on its own. In a molecule you need a measure of how strongly each atom pulls on electrons that are *shared*. This is electronegativity, given on a scale with no units that runs up to 3.98 for fluorine.
+
+| Group 1 | Group 2 | Group 13 | Group 14 | Group 15 | Group 16 | Group 17 |
+|---|---|---|---|---|---|---|
+| H 2.20 | | | | | | |
+| Li 0.98 | Be 1.57 | B 2.04 | C 2.55 | N 3.04 | O 3.44 | F 3.98 |
+| Na 0.93 | Mg 1.31 | Al 1.61 | Si 1.90 | P 2.19 | S 2.58 | Cl 3.16 |
+| K 0.82 | Ca 1.00 | | | | | Br 2.96 |
+
+It rises across a row and falls down a group, for the same reasons as before. Fluorine, small and with a high effective nuclear charge, pulls hardest of all. Oxygen comes second, and much of biology depends on that.
+
+## Two ways to make a bond
+
+### Transfer: ionic bonding
+
+When sodium meets chlorine, the difference in electronegativity is so great that the electron passes over completely. What is left is Na^+^ and Cl^−^, attracted to each other.
+
+The transfer itself does not pay. Removing sodium's electron costs 496 kJ/mol, and chlorine gives back only 349 kJ/mol when it accepts one. What pays is the crystal. Each ion surrounds itself with ions of opposite charge, and when a mole of Na^+^ and Cl^−^ settles into this arrangement, about 790 kJ is released. This *lattice energy* holds the solid together. It is larger for ions with higher charges and for smaller ions, which can come closer:
+
+$$\text{attraction} \propto \frac{Q_1 Q_2}{d},$$
+
+where $Q_1$ and $Q_2$ are the sizes of the charges and $d$ is the distance between the centers of the ions.
+
+The same picture explains how ionic solids behave. They have high melting points, since every ion is held on all sides. They are brittle, because a blow that shifts one layer by a single place brings like charges face to face, and the crystal splits. And they conduct electricity only when melted or dissolved, when the ions are free to move.
+
+### Sharing: covalent bonding
+
+Two hydrogen atoms have the same electronegativity, so neither can take the other's electron. Instead both nuclei attract the same pair. The energy is lowest when the nuclei are 74 pm apart. Any closer, and they repel each other too strongly. To pull them apart from there takes 436 kJ/mol, the bond energy you used in [Unit 8](unit-08.qmd).
+
+Between equal sharing and outright transfer lies a whole range.
+
+![Bonds arranged by difference in electronegativity, from nonpolar covalent to ionic](../assets/figures/unit-10/bond-character.svg){fig-alt="Scale of electronegativity difference from 0 to 3.3. Cl–Cl 0, C–H 0.35, H–Cl 0.96, O–H 1.24, H–F 1.78, Na–Cl 2.23, K–F 3.16. Sketches show an even electron cloud, a lopsided cloud and two separate ions."}
+
+In a *polar covalent* bond the pair is shared but spends more of its time near the more electronegative atom. That atom carries a small negative charge, written δ−, and the other a small positive charge, δ+. In water, for example, the oxygen is δ− and the hydrogens are δ+.
+
+This also settles a question left over from Unit 8: why is a bond between carbon and oxygen so strong? Two or three shared pairs bind more strongly than one, and they draw the atoms closer together. Unequal sharing then adds an attraction between δ+ and δ−. The C=O bonds in carbon dioxide have both advantages.
+
+## Drawing molecules
+
+### Lewis structures
+
+Atoms other than the metals tend to share electrons until each has eight in its outer shell, the arrangement of a noble gas. This is the *octet rule*. Hydrogen needs only two. The rule explains the usual number of bonds: carbon has four valence electrons and forms four bonds, nitrogen has five and forms three, and oxygen has six and forms two.
+
+To draw a molecule or ion, work through five steps. Carbon dioxide will serve as the example.
+
+1. *Count the valence electrons.* Carbon has 4 and each oxygen 6, so there are 16. For an ion, add one for each negative charge and take one away for each positive charge.
+2. *Join the atoms with single bonds.* The less electronegative atom usually goes in the middle, and hydrogen never does: O–C–O. This uses 4 electrons.
+3. *Complete the octets of the outer atoms.* The remaining 12 electrons go to the oxygens as three lone pairs each.
+4. *Put any electrons left over on the central atom.* Here there are none.
+5. *If the central atom is short of eight, share more.* Carbon has only four so far. Turn one lone pair on each oxygen into a second bond: O=C=O, with two lone pairs on each oxygen. Now every atom has eight.
+
+The octet rule has exceptions. Boron is often content with six electrons, as in BF~3~. Atoms from the third row on can hold more than eight, as sulfur does in SF~6~. And a molecule with an odd number of electrons, such as NO, cannot give every atom an octet at all.
+
+### Formal charge
+
+Sometimes several drawings satisfy the octet rule, and you need a way to choose. Give each atom the electrons it would own if every bond were split evenly, and compare with the number it started with:
+
+$$\text{formal charge} = (\text{valence electrons}) - (\text{dots}) - (\text{lines}).$$
+
+Count every dot beside the atom and every line that touches it. The best structure has formal charges as close to zero as possible, and puts any negative charge on the more electronegative atom. Formal charges always add up to the charge of the whole molecule or ion, which gives you a check. They are a bookkeeping device. The real charges on the atoms are usually smaller.
+
+### When one drawing is not enough
+
+For the carbonate ion, the steps above give a structure with one double bond and two single ones. But which oxygen gets the double bond? There is nothing to choose between them.
+
+![Resonance structures of the carbonate ion, compared with its measured bond length](../assets/figures/unit-10/carbonate-resonance.svg){fig-alt="Three drawings of carbonate with the double bond on a different oxygen in each, joined by two-headed arrows. Below, a scale of bond length: C=O about 120 pm, all three bonds in carbonate 129 pm, C–O 143 pm."}
+
+A double bond is shorter than a single bond, so any one of these drawings predicts one short bond and two long ones. Measurements on crystals such as limestone find three equal bonds, with a length in between. The real ion is described by all three drawings together. Chemists call the drawings *resonance structures* and write a two-headed arrow between them. Spreading electrons over several positions lowers the energy, so ions and molecules with resonance are often more stable than you would expect.
+
+## Worked example: a brick for a furnace
+
+Furnaces for melting steel are lined with bricks of magnesia, MgO. Sodium fluoride, NaF, has the same crystal arrangement, and its ions also have ten electrons each, yet it melts at about 990 °C, far below the temperature of molten steel. Compare the attractions in the two solids.
+
+**Step 1: find the distance between neighboring ions**, by adding the radii from the size figure:
+
+$$d(\mathrm{NaF}) = 102 + 133 = 235\ \mathrm{pm}, \qquad d(\mathrm{MgO}) = 72 + 140 = 212\ \mathrm{pm}.$$
+
+**Step 2: compare the products of the charges.** For NaF, 1 × 1 = 1. For MgO, 2 × 2 = 4.
+
+**Step 3: put both into the attraction.**
+
+$$\frac{\text{attraction in MgO}}{\text{attraction in NaF}} = \frac{4/212}{1/235} = 4.4.$$
+
+**Checking the result.** The measured lattice energies are about 3800 and 920 kJ/mol, a ratio of 4.1, so the simple estimate is close. Almost all of the difference comes from the charges. The smaller distance adds only about 10%. Magnesia melts at about 2800 °C, well above the 1600 °C of molten steel, and this is why it can line the furnace.
+
+## Worked example: which drawing of laughing gas?
+
+Nitrous oxide, N~2~O, is the gas a dentist may offer a nervous patient. Its atoms are joined in the order N, N, O. Which Lewis structure describes it best?
+
+**Step 1: count the valence electrons.** Two nitrogens and one oxygen give 2(5) + 6 = 16.
+
+**Step 2: find every structure with complete octets.** With 16 electrons and three atoms in a row there must be four shared pairs in all. They can be divided in three ways.
+
+![Three Lewis structures for nitrous oxide, with the formal charge on each atom](../assets/figures/unit-10/nitrous-oxide-candidates.svg){fig-alt="Three drawings of N, N, O in a row. Triple then single bond: formal charges 0, +1, −1, the best. Two double bonds: −1, +1, 0, also contributes. Single then triple bond: −2, +1, +1, unlikely."}
+
+**Step 3: work out the formal charges.** For the first structure, the left nitrogen has 2 dots and 3 lines, so 5 − 2 − 3 = 0. The middle nitrogen has 4 lines, so 5 − 0 − 4 = +1. The oxygen has 6 dots and 1 line, so 6 − 6 − 1 = −1. The other two are done in the same way.
+
+**Step 4: choose.** The third structure has a charge of −2 and puts a positive charge on oxygen, so it can be set aside. The first two both have small charges. The first is better, because its negative charge is on oxygen, the more electronegative element.
+
+**Checking the result.** In each drawing the formal charges add to zero, as they must for a neutral molecule. Measurement supports the choice too. The two nitrogen atoms are 113 pm apart, between a typical triple bond (110 pm) and a typical double bond (125 pm), and much nearer to the triple. So the real molecule is a blend in which the first drawing has the greater share.
+
+### The same reasoning in a new setting: an element that counts its own electrons
+
+In the worked example you counted valence electrons using the periodic table. Suppose that you did not know the element. A sample from Period 3 gives these ionization energies, in kJ/mol: 578, 1817, 2745, 11,577. What is it?
+
+This time the data do the counting. From the first value to the second, and from the second to the third, the energy rises by a modest factor, as expected when each electron leaves a more positive ion. From the third to the fourth it jumps more than fourfold. The fourth electron must have come from a full inner shell, so the atom had *three* valence electrons. In Period 3 that is aluminum.
+
+The same numbers predict its chemistry. Aluminum will lose three electrons and stop, giving Al^3+^, so its oxide must be Al~2~O~3~. You have gone from four measurements to a chemical formula without ever seeing the substance.
+
+## A misreading to avoid
+
+The two-headed arrow between resonance structures leads many people to picture a molecule that switches back and forth, with the double bond hopping from one oxygen to the next, too quickly for anyone to see.
+
+Nothing is hopping. If it were, a fast enough measurement would catch a carbonate ion with one short bond and two long ones. No measurement ever has. All three bonds have the same length, all the time.
+
+Think of a mule. It is the offspring of a horse and a donkey, and you might describe it to a child by showing pictures of both. But a mule is never a horse for one moment and a donkey the next. It is always a mule. The pictures are what we happen to have. In the same way, the carbonate ion is always itself, and the three drawings are our attempt to describe it with symbols made for pairs of electrons that stay in one place. The weakness is in the drawings and not in the ion.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. For the trends, give a reason in terms of effective nuclear charge or shells. "Because it is further to the right" is only a place in a table.
+
+1. The ions S^2−^, Cl^−^, K^+^ and Ca^2+^ all have 18 electrons. Put them in order of size, and say what decides the order.
+2. In each pair, which atom has the higher first ionization energy: Mg or Ca; Al or P; N or O? One of the three goes against the simple trend. Explain that one.
+3. Draw a Lewis structure for formaldehyde, CH~2~O, with carbon in the middle. You should use 12 electrons, and every formal charge should come out as zero.
+4. Ozone, O~3~, has its atoms in a bent row. Draw two resonance structures with 18 electrons, and find the formal charges. Both bonds are measured to be 128 pm long, while O–O is typically 148 pm and O=O is 121 pm. Does that fit your drawings?
+5. Another element from Period 3 has ionization energies of 787, 1577, 3232, 4356 and 16,091 kJ/mol. Which is it, and what would you expect the formula of its oxide to be?
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 6.5, Periodic Variations in Element Properties](https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties), for trends in size and ionization energy;
+- [Section 7.1, Ionic Bonding](https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding), and [Section 7.2, Covalent Bonding](https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding), for the two kinds of bond;
+- [Section 7.3, Lewis Symbols and Structures](https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures), for more practice with drawings;
+- [Section 7.4, Formal Charges and Resonance](https://openstax.org/books/chemistry-2e/pages/7-4-formal-charges-and-resonance), for choosing between structures.
+
+The [resources page](../resources/index.qmd) lists the course's free materials.
+
+## Where this goes next
+
+A Lewis structure shows which atoms are joined, but it is flat, and real molecules are not. [Unit 11](unit-11.qmd) turns the drawings into shapes. From the shapes it works out which molecules have a positive and a negative side, and from that it explains why water is a liquid, why oil will not mix with it, and why some vitamins stay in your body for months while others are gone by tomorrow.

@@ -1,0 +1,219 @@
+# Unit 9: Potential Energy, Conservation of Energy and Power
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as the free-fall acceleration are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+A sled starts from rest at the top of a hill and is moving fast at the bottom. Nobody pushed it. Where did its kinetic energy come from? On the way down some of it went missing. Where did that go? And if two people climb the same flight of stairs, one running and one walking, did they do the same thing or not?
+
+This unit answers four questions. How can energy be stored, so that work done now comes back later? When does the total energy of a system stay fixed, and how can that shorten a problem? What happens to the total when friction acts? And what does it mean to do the same work faster?
+
+### Why energy is worth keeping track of
+
+Unit 8 gave you a tool for getting from the start of a motion to its end without the middle. It had one inconvenience: you still had to find the work done by every force. For gravity and for springs there is a shortcut. The work they do depends only on where the object starts and where it ends, so it can be worked out once and stored in a formula. Then a problem becomes a comparison between two moments, before and after, with the same total on both sides.
+
+The idea also reaches beyond this course. Energy keeps its total through every change that anyone has ever measured, in chemical reactions, in living cells, in weather and in stars. Biologists use it to follow food through an ecosystem, and engineers use it to find where a machine wastes fuel. What you learn here on a hill is the same bookkeeping.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- calculate gravitational potential energy from height, and spring potential energy from stretch;
+- explain why the zero of potential energy can be chosen freely;
+- use conservation of energy to connect speeds, heights and stretches;
+- read kinetic energy and turning points from an energy graph;
+- include the energy that friction turns into thermal energy, and find an average friction force from it;
+- calculate power as energy divided by time, or as force times velocity.
+
+## Words we will use carefully
+
+- **Potential energy, $U$.** Energy stored in the arrangement of a system, such as the height of an object above the ground or the stretch of a spring.
+- **Gravitational potential energy.** For an object near Earth's surface, $U = mgy$, with $y$ measured up from a level you choose.
+- **Spring potential energy.** $U = \tfrac12 kx^2$, where $x$ is the stretch or compression from the relaxed length.
+- **Conservative force.** A force whose work depends only on the starting and ending positions and not on the path. Gravity and spring forces are conservative. Friction is not.
+- **Mechanical energy, $E$.** The sum of kinetic and potential energy, $E = K + U$.
+- **Thermal energy.** The energy of the random motion of molecules. Friction turns mechanical energy into thermal energy, and the surfaces become slightly warmer.
+- **Conservation of energy.** Energy can change form and move from place to place, but the total never changes.
+- **Power, $P$.** The rate at which energy is transferred, in watts. One watt (W) is one joule per second.
+
+## Energy that can be stored
+
+### Gravity gives the work back
+
+Lift a 2.0 kg book 1.5 m at a steady speed. Your hand does $mgh = (2.0)(9.80)(1.5) = 29$ J of work, and the book ends at rest. Its kinetic energy has not changed. But let the book go, and gravity does 29 J of work on it as it falls. The work you did was not lost. It was stored in the arrangement of the book and Earth, and the fall collected it.
+
+We call that stored energy gravitational potential energy:
+
+$$U = mgy.$$
+
+It depends only on height. Carry the book up by a ladder, a ramp or a spiral staircase, and gravity's work is the same each time, because a sideways step is at a right angle to the weight and costs nothing. A force whose work does not depend on the path is called conservative, and only conservative forces have a potential energy.
+
+### You choose the zero
+
+The height $y$ has to be measured from somewhere. Should it be the floor, the table or sea level? It makes no difference, as long as you do not change your mind halfway through. Only changes in potential energy ever enter a result. If the book falls 1.5 m, its potential energy drops by 29 J whether you call the floor zero or the roof.
+
+A potential energy can therefore be negative. A bucket 3 m down a well has $U = mg(-3\ \mathrm{m})$ if the ground is your zero. That only means it has less potential energy than it would at ground level. Choose the zero that makes the numbers easiest, often the lowest place in the problem, and write the choice down.
+
+### Springs store energy too
+
+Unit 8 found the work needed to stretch a spring by $x$ from its relaxed length: $\tfrac12 kx^2$. The spring gives all of it back when it returns, so that work is stored as potential energy,
+
+$$U = \tfrac12 kx^2.$$
+
+This formula has already put the zero at the relaxed length, because $x$ in Hooke's law is measured from there. Stretch and compression both give positive values, since the square removes the sign.
+
+Friction has no potential energy. Push a box across a floor and back again, and friction has taken energy on both trips. There is no arrangement to return to that gives it back.
+
+## Conservation of energy
+
+### When only gravity and springs do work
+
+Put the new idea into the work-energy theorem. The net work equals the change in kinetic energy. If only gravity and springs do work, that work equals the *drop* in potential energy. So whatever $U$ loses, $K$ gains, and
+
+$$K_1 + U_1 = K_2 + U_2.$$
+
+Choose any two moments, write the energies at each, and set the totals equal. A sled on a hill with no friction, starting from rest at height $h$, has $mgh = \tfrac12 mv^2$ at the bottom, so $v = \sqrt{2gh}$. The mass has canceled, and so has the shape of the hill. A straight slope, a gentle curve or a slope with a dip in it gives the same final speed, although the trips take different times.
+
+Compare that with finding the answer from forces. On a curved hill the normal force and the acceleration change at every moment. The energy method never needs them.
+
+### Reading an energy graph
+
+If you plot the potential energy of an object against its position, the graph shows a great deal at a glance.
+
+![Potential energy along a smooth track, with two values of the total energy](../assets/figures/unit-09/energy-turning-points.svg){fig-alt="Potential energy against position, two valleys with a hill between. With 75 J in total a cart crosses the hill and turns back high on both walls. With 40 J it is trapped in the first valley."}
+
+The curve is the potential energy of a cart on a smooth track. Its total energy does not change, so it is a level line. The gap between the line and the curve is the kinetic energy. Where the gap is wide the cart moves fast. Where it closes, the kinetic energy is zero, and the cart stops for an instant and turns back. Those places are called turning points.
+
+Follow the cart with 75 J. It is moving fastest over the bottom of the second valley, where the gap is widest. It slows as it climbs over the hill, because some kinetic energy becomes potential energy, but it still has 20 J left at the top. A cart with only 40 J cannot cross the hill at all, because the top would need 55 J. It rolls back and forth in the first valley. The graph tells you that without a single calculation.
+
+Chemists draw the same picture for a reaction, where the hill is the activation energy. The horizontal axis is different, and the reasoning is the same.
+
+### When friction takes a share
+
+Real hills have friction. Friction does negative work on a sliding object, and mechanical energy decreases. The energy has not disappeared. It has gone into the surfaces as thermal energy, $E_{\text{th}}$, so the full account is
+
+$$K_1 + U_1 = K_2 + U_2 + E_{\text{th}}.$$
+
+If the friction force $f$ is steady over a path of length $d$, then $E_{\text{th}} = fd$. Here $d$ is the length of the path and not the displacement, so for friction the route does matter. A longer path costs more.
+
+![Energy of a sled at three places on a hill, with friction counted](../assets/figures/unit-09/energy-bars-hill.svg){fig-alt="Stacked bars for a 60.0 kg sled on a 12.0 m hill. Top: 7.06 kJ potential. Halfway: 3.53 potential, 2.54 kinetic, 0.99 thermal. Bottom: 5.07 kinetic, 1.99 thermal. All bars total 7.06 kJ."}
+
+In the figure every bar has the same height. The colors change as the sled comes down: potential energy turns into kinetic energy, and a growing part turns into thermal energy. A chart like this is worth sketching before you write an equation, because it forces you to say where the energy is at each moment.
+
+### A checklist for energy problems
+
+Most energy problems yield to the same five questions, asked in order.
+
+1. **Which two moments?** Pick one where you know the most and one that contains what you want. They need not be the first and the last.
+2. **What is in the system?** If Earth and the spring are in it, use potential energies for them, and do not also count the work of gravity or of the spring. Counting the same thing twice is the classic slip.
+3. **Where is zero height?** Write it down.
+4. **Which forms of energy are present at each moment?** Make a small table, or sketch bars. Cross out the ones that are zero.
+5. **Does anything put energy in or take it out?** Friction, a push, a motor. If so, include it. If not, set the two totals equal.
+
+Only then write an equation. It will usually have one unknown, and it will often be shorter than the list that led to it.
+
+When should you use forces instead? If the question asks about a time, a direction or an acceleration, energy will not tell you. It relates speeds to positions, and nothing else.
+
+## Power
+
+### Doing the same work faster
+
+Two people of mass 70.0 kg climb the same 12.0 m of stairs. Each gains $mgh = 8.23$ kJ of potential energy. One runs and takes 12.0 s, and the other walks and takes 30.0 s. Their energy is the same. Their *power* is not:
+
+$$P = \frac{\Delta E}{\Delta t}.$$
+
+![Energy against time for a fast climb and a slow one](../assets/figures/unit-09/power-slope.svg){fig-alt="Energy gained against time for the same 12.0 m climb. Running reaches 8.23 kJ in 12 s, a slope of 686 W; walking reaches the same 8.23 kJ in 30 s, a slope of 274 W."}
+
+On a graph of energy against time, power is the slope. The runner delivers 686 W and the walker 274 W. A horsepower is 746 W, so the runner comes close to one horsepower, and nobody keeps that up for long.
+
+Your electricity bill charges for energy, not for power. A kilowatt-hour is 1000 W for 3600 s, or $3.6\times10^6$ J. It is a unit of energy, although its name contains a unit of power.
+
+### Power, force and velocity
+
+When a force acts along the motion of an object, its work in a short time is $F\,\Delta x$. Divide by $\Delta t$ and the power is
+
+$$P = Fv.$$
+
+A car that must push against 600 N of air and rolling resistance to hold 30.0 m/s needs $P = (600)(30.0) = 18.0$ kW at the wheels, even though its kinetic energy is not changing. All of that energy ends up warming the air and the road. Since air resistance itself grows with the square of the speed, the power needed to overcome it grows with the cube. Driving a little slower saves more than you might guess.
+
+## Worked example 1: a sled, a hill and the missing energy
+
+A sled and rider with a total mass of 60.0 kg start from rest at the top of a 12.0 m high hill. The path down is 40.0 m long. At the bottom they are moving at 13.0 m/s. How much energy did friction take, and what was the average friction force?
+
+**Step 1: choose the moments and the zero.** Before: at rest at the top. After: at the bottom. Let $U = 0$ at the bottom.
+
+**Step 2: write the energy at each moment.**
+
+$$\text{top: } K = 0,\quad U = (60.0)(9.80)(12.0) = 7056\ \mathrm{J}$$
+
+$$\text{bottom: } K = \tfrac12(60.0)(13.0)^2 = 5070\ \mathrm{J},\quad U = 0$$
+
+**Step 3: balance the account.**
+
+$$7056 = 5070 + E_{\text{th}}, \qquad E_{\text{th}} = 1986\ \mathrm{J}.$$
+
+That is 28 percent of the energy the sled started with.
+
+**Step 4: find the friction force.** $fd = 1986$ J over a path of 40.0 m gives $f = 49.7$ N.
+
+**Checking the result.** Without friction the speed would have been $\sqrt{2(9.80)(12.0)} = 15.3$ m/s. The measured speed is lower, as it must be. If the numbers had given a speed above 15.3 m/s, energy would have appeared from nowhere, and you would know that someone had pushed the sled or that a measurement was wrong. The friction force is about 8 percent of the weight of 588 N, a believable value for a sled on packed snow. Notice that you did not need to know the shape of the hill, only its height and the length of the path.
+
+## Worked example 2: a spring launches a ball
+
+A spring with $k = 800$ N/m stands upright. A ball of mass 0.200 kg is pressed down onto it until the spring is compressed by 0.150 m, and then released. How fast is the ball moving as it leaves the spring, and how high does it rise above its starting place? Ignore friction and the mass of the spring.
+
+**Step 1: choose the moments and the zero.** Let $y = 0$ at the compressed position. Moment 1 is the release. Moment 2 is when the spring reaches its relaxed length, 0.150 m higher, where the ball leaves it. Moment 3 is the top of the flight.
+
+**Step 2: list the energies.** There are three kinds this time.
+
+| Moment | $K$ | Gravitational $U$ | Spring $U$ |
+|---|---|---|---|
+| 1, release | 0 | 0 | $\tfrac12(800)(0.150)^2 = 9.00$ J |
+| 2, leaving | $\tfrac12 mv^2$ | $(0.200)(9.80)(0.150) = 0.294$ J | 0 |
+| 3, top | 0 | $mgh$ | 0 |
+
+**Step 3: compare moments 1 and 2.**
+
+$$9.00 = \tfrac12(0.200)v^2 + 0.294, \qquad v = \sqrt{\frac{2(8.706)}{0.200}} = 9.33\ \mathrm{m/s}.$$
+
+**Step 4: compare moments 1 and 3.**
+
+$$9.00 = (0.200)(9.80)h, \qquad h = 4.59\ \mathrm{m}.$$
+
+**Checking the result.** Start from moment 2 and use free fall. A ball leaving at 9.33 m/s rises $(9.33)^2/(2 \times 9.80) = 4.44$ m above the place where it left the spring. Adding the 0.150 m gives 4.59 m, which agrees. The total is the same at all three moments, so you may compare any two of them. Step 4 did not need the result of step 3, and an early mistake there would not have spoiled it.
+
+### The same reasoning in a new setting: climbing stairs on a granola bar
+
+A person of mass 70.0 kg climbs one flight of stairs, 3.20 m high, in 4.0 s. The gain in potential energy is $(70.0)(9.80)(3.20) = 2195$ J, so the useful power is $2195/4.0 = 549$ W.
+
+Muscles are not perfect engines. Only about a quarter of the chemical energy they use becomes mechanical work, and the rest becomes thermal energy, which is why climbing makes you warm. So the body used about $2195/0.25 = 8800$ J for that flight.
+
+Now turn it around. A granola bar labeled 230 kilocalories holds about $(230)(4184) = 9.6\times10^5$ J of food energy. A quarter of that is $2.4\times10^5$ J of climbing, enough for about 110 flights of stairs. Nothing in this example slides or bounces, and yet it is the same account: energy in, energy out, and a share that becomes thermal. It is also a fair warning about how little food it takes to replace the energy of a short workout.
+
+## A misreading to avoid
+
+People say that a battery "uses up" energy, that a sled "loses" its energy, or that a car "burns" it. If energy is conserved, how can it run out?
+
+It cannot. What runs out is energy in a *useful form*. When the sled stops on the flat snow at the bottom of the hill, its 5070 J of kinetic energy is still there, as a tiny rise in the temperature of the snow and the runners. But it is now spread among countless molecules moving at random, and there is no way to gather it up and push the sled back to the top. The amount is unchanged. The usefulness has gone.
+
+So when an account does not balance, do not write "energy was lost" and stop. Ask where it went. Thermal energy is the usual place, but it may also be sound, a bent fender, or the motion of something you left out of the system. The equation $K_1 + U_1 = K_2 + U_2$ is a special case that holds when no such channel is open. Conservation of energy is the general law, and it never fails. If it seems to, something has been left off the list.
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. For each one, name your two moments and your zero before you write any numbers.
+
+1. A pendulum bob is pulled aside until it is 0.20 m above its lowest place, then released from rest. How fast does it move at the bottom? It should be just under 2 m/s. Why did you not need the mass or the length of the string?
+2. A roller coaster car starts from rest at a height of 30.0 m and later crosses a hill 18.0 m high. Find its speed at the top of that hill, ignoring friction. It should be a little over 15 m/s. Would the real car be faster or slower?
+3. A block of mass 2.00 kg slides at 3.00 m/s across a smooth floor into a spring with $k = 450$ N/m. How far does it compress the spring before stopping for an instant? It should be about 20 cm. What happens next?
+4. A skier of mass 70.0 kg starts from rest 25.0 m above the finish line and crosses it at 18.0 m/s. What fraction of the original energy became thermal energy? It should be about one third. List two places where that energy went.
+5. An elevator with a total mass of 1200 kg rises at a steady 2.50 m/s. What power must the cable deliver? Its kinetic energy is not changing, so where is the energy going? How does a counterweight, as in [Unit 6](unit-06.qmd), reduce the power the motor needs?
+
+## Where to read more
+
+These notes are the reading for this unit. The companion lab, [Lab 3: Spring Stretch and Energy Conservation](../labs/unit-09.qmd), lets you find a spring constant and then follow the energy of a cart on that spring as it moves back and forth, including the share that friction takes. If the formula $\tfrac12 kx^2$ still looks arbitrary, return to the triangle in [Unit 8](unit-08.qmd).
+
+## Where this goes next
+
+Energy is one quantity that stays fixed while things change. [Unit 10](unit-10.qmd) introduces a second, momentum. The two behave differently. In a collision between cars, a large part of the kinetic energy turns into bent metal and thermal energy, but the total momentum comes through unchanged. Knowing which quantity is conserved in which situation, and which is only conserved sometimes, will let you solve problems that neither one could solve alone.

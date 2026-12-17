@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="t d">
+  <title id="t">The demonstration cart: two energies and their total</title>
+  <desc id="d">Energy against time over one cycle for the demonstration cart. Spring energy starts at 75 millijoules, falls to near zero at a quarter cycle and rises again; kinetic energy does the opposite. Their total falls slowly from 75 to 68 millijoules.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="419" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">The demonstration cart: two energies and their total</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">Demonstration readings: a 0.400 kg cart on a spring of constant 15.0 N/m</text>
+  <line x1="76" y1="82" x2="76" y2="358" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="164.8" y1="82" x2="164.8" y2="358" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="253.6" y1="82" x2="253.6" y2="358" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="342.4" y1="82" x2="342.4" y2="358" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="431.2" y1="82" x2="431.2" y2="358" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="520" y1="82" x2="520" y2="358" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="358" x2="520" y2="358" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="302.8" x2="520" y2="302.8" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="247.6" x2="520" y2="247.6" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="192.4" x2="520" y2="192.4" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="137.2" x2="520" y2="137.2" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="82" x2="520" y2="82" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="76" y1="358" x2="520" y2="358" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="76" y1="82" x2="76" y2="358" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="76" y="375" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.0</text>
+  <text x="164.8" y="375" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.2</text>
+  <text x="253.6" y="375" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.4</text>
+  <text x="342.4" y="375" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.6</text>
+  <text x="431.2" y="375" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.8</text>
+  <text x="520" y="375" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1.0</text>
+  <text x="68" y="362" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="68" y="306.8" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">20</text>
+  <text x="68" y="251.6" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">40</text>
+  <text x="68" y="196.4" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">60</text>
+  <text x="68" y="141.2" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">80</text>
+  <text x="68" y="86" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">100</text>
+  <text x="298" y="396" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">time (s)</text>
+  <text x="30" y="220" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 30 220)">energy (mJ)</text>
+  <polyline points="76,151 80.93,152.18 85.87,155.24 90.8,160.14 95.73,166.78 100.67,175.03 105.6,184.74 110.53,195.73 115.47,207.8 120.4,220.72 125.33,234.25 130.27,248.16 135.2,262.17 140.13,276.03 145.07,289.5 150,302.31 154.93,314.25 159.87,325.09 164.8,334.64 169.73,342.72 174.67,349.2 179.6,353.95 184.53,356.9 189.47,357.99 194.4,357.22 199.33,354.6 204.27,350.19 209.2,344.07 214.13,336.36 219.07,327.22 224,316.81 228.93,305.33 233.87,293 238.8,280.05 243.73,266.72 248.67,253.26 253.6,239.92 258.53,226.96 263.47,214.6 268.4,203.08 273.33,192.62 278.27,183.4 283.2,175.59 288.13,169.35 293.07,164.77 298,161.95 302.93,160.94 307.87,161.75 312.8,164.36 317.73,168.73 322.67,174.77 327.6,182.37 332.53,191.38 337.47,201.65 342.4,212.98 347.33,225.15 352.27,237.96 357.2,251.15 362.13,264.48 367.07,277.72 372,290.62 376.93,302.95 381.87,314.47 386.8,324.98 391.73,334.29 396.67,342.24 401.6,348.68 406.53,353.49 411.47,356.59 416.4,357.94 421.33,357.51 426.27,355.32 431.2,351.4 436.13,345.85 441.07,338.77 446,330.28 450.93,320.57 455.87,309.8 460.8,298.19 465.73,285.94 470.67,273.3 475.6,260.49 480.53,247.76 485.47,235.34 490.4,223.46 495.33,212.34 500.27,202.2 505.2,193.2 510.13,185.53 515.07,179.32 520,174.69" fill="none" stroke="#1f6fc4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="76,358 80.93,357.04 85.87,354.2 90.8,349.52 95.73,343.11 100.67,335.07 105.6,325.58 110.53,314.81 115.47,302.96 120.4,290.26 125.33,276.94 130.27,263.26 135.2,249.46 140.13,235.82 145.07,222.57 150,209.97 154.93,198.25 159.87,187.63 164.8,178.3 169.73,170.43 174.67,164.17 179.6,159.64 184.53,156.9 189.47,156.02 194.4,157.01 199.33,159.85 204.27,164.47 209.2,170.81 214.13,178.73 219.07,188.09 224,198.71 228.93,210.4 233.87,222.95 238.8,236.11 243.73,249.66 248.67,263.33 253.6,276.88 258.53,290.06 263.47,302.62 268.4,314.35 273.33,325.03 278.27,334.46 283.2,342.48 288.13,348.93 293.07,353.72 298,356.75 302.93,357.97 307.87,357.38 312.8,354.97 317.73,350.81 322.67,344.98 327.6,337.59 332.53,328.78 337.47,318.73 342.4,307.61 347.33,295.64 352.27,283.05 357.2,270.06 362.13,256.93 367.07,243.9 372,231.21 376.93,219.09 381.87,207.78 386.8,197.47 391.73,188.37 396.67,180.63 401.6,174.4 406.53,169.79 411.47,166.89 416.4,165.75 421.33,166.38 426.27,168.78 431.2,172.9 436.13,178.66 441.07,185.95 446,194.63 450.93,204.55 455.87,215.52 460.8,227.34 465.73,239.79 470.67,252.63 475.6,265.64 480.53,278.58 485.47,291.2 490.4,303.28 495.33,314.6 500.27,324.95 505.2,334.14 510.13,342.01 515.07,348.42 520,353.26" fill="none" stroke="#c4571f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="76,151 120.4,152.73 164.8,153.59 209.2,154.45 253.6,158.73 298,162.07 342.4,162.92 386.8,162.72 431.2,167.52 475.6,168.13 520,170.42" fill="none" stroke="#1c1b19" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="76" cy="151" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="76" cy="151" r="4" fill="#1f6fc4"/>
+  <circle cx="120.4" cy="218.81" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="120.4" cy="218.81" r="4" fill="#1f6fc4"/>
+  <circle cx="164.8" cy="335.46" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="164.8" cy="335.46" r="4" fill="#1f6fc4"/>
+  <circle cx="209.2" cy="344.01" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="209.2" cy="344.01" r="4" fill="#1f6fc4"/>
+  <circle cx="253.6" cy="238.44" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="253.6" cy="238.44" r="4" fill="#1f6fc4"/>
+  <circle cx="298" cy="163.23" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="298" cy="163.23" r="4" fill="#1f6fc4"/>
+  <circle cx="342.4" cy="211.94" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="342.4" cy="211.94" r="4" fill="#1f6fc4"/>
+  <circle cx="386.8" cy="324.88" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="386.8" cy="324.88" r="4" fill="#1f6fc4"/>
+  <circle cx="431.2" cy="351.29" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="431.2" cy="351.29" r="4" fill="#1f6fc4"/>
+  <circle cx="475.6" cy="262.28" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="475.6" cy="262.28" r="4" fill="#1f6fc4"/>
+  <circle cx="520" cy="175.09" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="520" cy="175.09" r="4" fill="#1f6fc4"/>
+  <circle cx="76" cy="358" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="76" cy="358" r="4" fill="#c4571f"/>
+  <circle cx="120.4" cy="291.92" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="120.4" cy="291.92" r="4" fill="#c4571f"/>
+  <circle cx="164.8" cy="176.13" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="164.8" cy="176.13" r="4" fill="#c4571f"/>
+  <circle cx="209.2" cy="168.45" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="209.2" cy="168.45" r="4" fill="#c4571f"/>
+  <circle cx="253.6" cy="278.29" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="253.6" cy="278.29" r="4" fill="#c4571f"/>
+  <circle cx="298" cy="356.83" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="298" cy="356.83" r="4" fill="#c4571f"/>
+  <circle cx="342.4" cy="308.98" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="342.4" cy="308.98" r="4" fill="#c4571f"/>
+  <circle cx="386.8" cy="195.84" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="386.8" cy="195.84" r="4" fill="#c4571f"/>
+  <circle cx="431.2" cy="174.22" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="431.2" cy="174.22" r="4" fill="#c4571f"/>
+  <circle cx="475.6" cy="263.85" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="475.6" cy="263.85" r="4" fill="#c4571f"/>
+  <circle cx="520" cy="353.33" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="520" cy="353.33" r="4" fill="#c4571f"/>
+  <circle cx="76" cy="151" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="76" cy="151" r="4" fill="#1c1b19"/>
+  <circle cx="120.4" cy="152.73" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="120.4" cy="152.73" r="4" fill="#1c1b19"/>
+  <circle cx="164.8" cy="153.59" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="164.8" cy="153.59" r="4" fill="#1c1b19"/>
+  <circle cx="209.2" cy="154.45" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="209.2" cy="154.45" r="4" fill="#1c1b19"/>
+  <circle cx="253.6" cy="158.73" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="253.6" cy="158.73" r="4" fill="#1c1b19"/>
+  <circle cx="298" cy="162.07" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="298" cy="162.07" r="4" fill="#1c1b19"/>
+  <circle cx="342.4" cy="162.92" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="342.4" cy="162.92" r="4" fill="#1c1b19"/>
+  <circle cx="386.8" cy="162.72" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="386.8" cy="162.72" r="4" fill="#1c1b19"/>
+  <circle cx="431.2" cy="167.52" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="431.2" cy="167.52" r="4" fill="#1c1b19"/>
+  <circle cx="475.6" cy="168.13" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="475.6" cy="168.13" r="4" fill="#1c1b19"/>
+  <circle cx="520" cy="170.42" r="5.6" fill="#fdfcfa" class="ok"/>
+  <circle cx="520" cy="170.42" r="4" fill="#1c1b19"/>
+  <text x="536" y="166.8" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">total</text>
+  <line x1="540" y1="206" x2="562" y2="206" stroke="#1f6fc4" stroke-width="2.8"/>
+  <text x="570" y="210" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">spring energy</text>
+  <line x1="540" y1="234" x2="562" y2="234" stroke="#c4571f" stroke-width="2.8"/>
+  <text x="570" y="238" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">kinetic energy</text>
+  <line x1="540" y1="262" x2="562" y2="262" stroke="#1c1b19" stroke-width="2.8"/>
+  <text x="570" y="266" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">their total</text>
+</svg>

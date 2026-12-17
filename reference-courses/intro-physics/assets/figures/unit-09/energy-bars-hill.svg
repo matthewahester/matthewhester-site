@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="t d">
+  <title id="t">The total stays the same when friction is counted</title>
+  <desc id="d">Stacked energy bars for a 60.0 kilogram sled on a 12.0 meter hill. At the top all 7.06 kilojoules is gravitational potential energy. Halfway down it is 3.53 potential, 2.54 kinetic and 0.99 thermal. At the bottom it is 5.07 kinetic and 1.99 thermal. Every bar has the same height.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="419" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">The total stays the same when friction is counted</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">A 60.0 kg sled on a 12.0 m hill</text>
+  <line x1="78" y1="356" x2="470" y2="356" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="78" y1="286" x2="470" y2="286" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="78" y1="216" x2="470" y2="216" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="78" y1="146" x2="470" y2="146" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="78" y1="76" x2="470" y2="76" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="78" y1="356" x2="470" y2="356" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="78" y1="76" x2="78" y2="356" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="70" y="360" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="70" y="290" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">2</text>
+  <text x="70" y="220" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">4</text>
+  <text x="70" y="150" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">6</text>
+  <text x="70" y="80" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">8</text>
+  <text x="36" y="216" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 36 216)">energy (kJ)</text>
+  <line x1="78" y1="109.04" x2="470" y2="109.04" stroke="#55524c" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <rect x="99.33" y="110.04" width="88" height="244.96" rx="0" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.6" class="ok"/>
+  <text x="143.33" y="237.52" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">7.06 kJ</text>
+  <text x="143.33" y="376" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">top, 12.0 m</text>
+  <rect x="230" y="233.52" width="88" height="121.48" rx="0" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.6" class="ok"/>
+  <text x="274" y="299.26" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">3.53 kJ</text>
+  <rect x="230" y="144.79" width="88" height="86.72" rx="0" fill="#f7e2d6" stroke="#c4571f" stroke-width="1.6" class="ok"/>
+  <text x="274" y="193.16" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">2.54 kJ</text>
+  <rect x="230" y="110.04" width="88" height="32.76" rx="0" fill="#d6ece7" stroke="#00876c" stroke-width="1.6" class="ok"/>
+  <text x="274" y="131.42" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">0.99 kJ</text>
+  <text x="274" y="376" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">halfway, 6.0 m</text>
+  <rect x="360.67" y="179.55" width="88" height="175.45" rx="0" fill="#f7e2d6" stroke="#c4571f" stroke-width="1.6" class="ok"/>
+  <text x="404.67" y="272.27" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">5.07 kJ</text>
+  <rect x="360.67" y="110.04" width="88" height="67.51" rx="0" fill="#d6ece7" stroke="#00876c" stroke-width="1.6" class="ok"/>
+  <text x="404.67" y="148.79" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">1.99 kJ</text>
+  <text x="404.67" y="376" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">bottom</text>
+  <text x="486" y="113.04" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">total, 7.06 kJ</text>
+  <rect x="488" y="154" width="16" height="16" rx="2" fill="#d6ece7" stroke="#00876c" stroke-width="1.6"/>
+  <text x="514" y="167" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">thermal energy</text>
+  <text x="514" y="184" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">warmed by friction</text>
+  <rect x="488" y="210" width="16" height="16" rx="2" fill="#f7e2d6" stroke="#c4571f" stroke-width="1.6"/>
+  <text x="514" y="223" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">kinetic energy</text>
+  <text x="514" y="240" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">because it moves</text>
+  <rect x="488" y="266" width="16" height="16" rx="2" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.6"/>
+  <text x="514" y="279" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">potential energy</text>
+  <text x="514" y="296" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">because it is high</text>
+</svg>

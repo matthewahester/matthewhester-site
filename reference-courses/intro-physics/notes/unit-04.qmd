@@ -1,0 +1,243 @@
+# Unit 4: Two-Dimensional Motion and Projectiles
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as the free-fall acceleration are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+A goalkeeper kicks a ball that climbs, curves over and drops near the halfway line. A drone flying level releases a medical kit that must land inside a marked circle. A kayaker points at a dock across the river and comes ashore well downstream of it. All three moved in two directions at once, and all three can be worked out with the equations you already have.
+
+This unit answers four questions. How do you handle a motion that goes sideways and up and down together? What decides how far and how high a launched object travels? Which launch angle sends it farthest? And when two motions combine, such as a kayak's and a river's, how do you find the result?
+
+### Why two dimensions are easier than they look
+
+The curved path of a ball looks as though it should need new mathematics. It does not. The path can be taken apart into two straight-line motions, one horizontal and one vertical, that ignore each other completely and share only a clock. Each is a Unit 3 problem. You solve them side by side and put the results together with the component rules from Unit 1.
+
+Taking a hard problem apart into easy ones that do not interfere is one of the most powerful moves in science. You will use it again for forces on a ramp, where the directions are chosen along the slope and into it.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- split a launch velocity into horizontal and vertical components;
+- write separate horizontal and vertical equations for a projectile, linked by the time;
+- find the time of flight, the peak height and the range, including when launch and landing are at different heights;
+- describe the velocity and the acceleration of a projectile at any place on its path;
+- explain why 45° gives the greatest range on level ground, and why two different angles can share a range;
+- add velocities measured relative to different things, and choose a heading that cancels a current or a wind.
+
+## Words we will use carefully
+
+- **Projectile.** An object moving under gravity alone after it has been launched. A thrown ball is a projectile from the moment it leaves the hand until it touches something.
+- **Trajectory.** The path a projectile follows through space. It is not a position-time graph, because both axes are distances.
+- **Launch angle, $\theta$.** The angle of the initial velocity above the horizontal.
+- **Time of flight.** How long the projectile is in the air. The vertical motion sets it.
+- **Range, $R$.** The horizontal distance traveled, usually between launch and landing at the same height.
+- **Peak height.** The greatest height above the launch, reached when the vertical velocity is zero.
+- **Reference frame.** The thing you measure motion relative to, such as the ground, the water or a moving train.
+- **Relative velocity.** The velocity of one thing as measured from another. The velocity of a kayak relative to the water differs from its velocity relative to the bank.
+
+## Two motions that share a clock
+
+### Dropped and launched together
+
+Hold two balls at the same height. At the same instant, drop one and flick the other straight out sideways. Which lands first?
+
+![A dropped ball and a horizontally launched ball share every height](../assets/figures/unit-04/dropped-and-launched.svg){fig-alt="Positions every 0.10 s of a dropped ball and of a ball launched sideways at 3.0 m/s. Dashed lines show both at the same height at each time, while the launched ball moves 0.30 m sideways in each interval."}
+
+They land together. The figure shows why. At every tick of the clock the two balls are at the same height, as the dashed lines show. The launched ball also moves sideways, 0.30 m in each tenth of a second, always the same amount. Its sideways motion does not hold it up, and its fall does not slow its sideways motion.
+
+This is a fact about nature, not a trick of arithmetic. Gravity pulls straight down, so it changes only the vertical velocity. With air resistance ignored, nothing pushes sideways, so the horizontal velocity never changes.
+
+### Two columns of equations
+
+Let $x$ be horizontal and $y$ vertical with up positive. If the launch velocity is $v_0$ at angle $\theta$, its components are
+
+$$v_{0x} = v_0\cos\theta, \qquad v_{0y} = v_0\sin\theta.$$
+
+Then each direction gets its own column.
+
+| | Horizontal | Vertical |
+|---|---|---|
+| acceleration | $0$ | $-g$ |
+| velocity | $v_x = v_{0x}$ | $v_y = v_{0y} - gt$ |
+| position | $x = x_0 + v_{0x}t$ | $y = y_0 + v_{0y}t - \tfrac12 g t^2$ |
+| without time | not needed | $v_y^2 = v_{0y}^2 - 2g(y - y_0)$ |
+
+Only one symbol appears in both columns: $t$. It is the bridge between them. In most problems one column gives you the time, and you carry it across to the other. A horizontal velocity must never be put into a vertical equation, and $g$ has no place in the horizontal column. Keeping two physical columns on your page is a good defense against both mistakes.
+
+## Projectiles
+
+### The velocity along the path
+
+The figure follows a ball launched at 20.0 m/s, 40.0° above level ground. Its components at launch are $v_{0x} = 15.3$ m/s and $v_{0y} = 12.9$ m/s.
+
+![The path of a ball launched at 20.0 m/s and 40.0°, with velocity components](../assets/figures/unit-04/projectile-velocity.svg){fig-alt="Arc rising to 8.43 m at 1.31 s and landing 40.2 m away. Horizontal velocity arrows are 15.3 m/s everywhere; vertical arrows shrink from 12.9 m/s up to zero at the top, then grow to 12.9 m/s down."}
+
+The horizontal arrow has the same length at every place. The vertical arrow shrinks on the way up, vanishes at the top and grows again on the way down. Put the two together at any moment and you have the velocity, which always points along the path.
+
+Three facts follow, and each corrects a common guess.
+
+- At the top the velocity is not zero. It is 15.3 m/s, all of it horizontal. Only the vertical component is zero there.
+- The acceleration is the same everywhere on the path: 9.80 m/s² straight down, at launch, at the top and just before landing.
+- The speed is smallest at the top, and it is the same at any two places that share a height.
+
+### Peak height, time of flight and range
+
+The top comes when $v_y = 0$. From the vertical velocity equation the time to reach it is
+
+$$t_{\text{top}} = \frac{v_0\sin\theta}{g},$$
+
+which is $12.86/9.80 = 1.31$ s for the ball in the figure. The equation without time gives the peak height above the launch,
+
+$$h = \frac{(v_0\sin\theta)^2}{2g},$$
+
+which is 8.43 m. Neither formula contains the horizontal velocity, as you should expect.
+
+If the ball lands at the height it was launched from, the fall takes as long as the rise, so the time of flight is twice $t_{\text{top}}$, or 2.62 s. During all that time it moves sideways at a steady $v_0\cos\theta$, so the range is
+
+$$R = (v_0\cos\theta)\left(\frac{2v_0\sin\theta}{g}\right) = \frac{v_0^2\,\sin 2\theta}{g}.$$
+
+The last step uses the identity $2\sin\theta\cos\theta = \sin 2\theta$. For this ball $R = (20.0)^2 \sin 80.0^\circ / 9.80 = 40.2$ m.
+
+Use that range formula with care. It assumes that launch and landing are at the same height. If they are not, go back to the two columns, which always work. Learning the method is worth more than learning the formula.
+
+### Which angle goes farthest?
+
+The figure keeps the launch speed at 20.0 m/s and changes only the angle.
+
+![Trajectories at one launch speed and five launch angles](../assets/figures/unit-04/range-and-angle.svg){fig-alt="Paths at 20.0 m/s for five angles on level ground: 15° and 75° land at 20.4 m, 30° and 60° land at 35.3 m, and 45° lands farthest at 40.8 m. Steeper launches rise higher."}
+
+The range depends on $\sin 2\theta$, which is largest when $2\theta = 90^\circ$. So 45° gives the greatest range, 40.8 m here. The reason is a compromise. A steep launch stays in the air a long time but makes little progress sideways. A shallow launch moves sideways quickly but comes down soon. Range needs both.
+
+Angles equally far above and below 45°, such as 30° and 60°, share the same range. They add to 90°, so the horizontal component of one is the vertical component of the other, and the product of the two is unchanged. The paths are very different, though. The 60° ball rises three times as high and stays in the air 1.7 times as long. A quarterback who wants to beat a defender picks the lower path. A goalkeeper who wants teammates to arrive in time picks the higher one.
+
+The 45° rule belongs to level ground with no air. A shot leaves the athlete's hand about 2 m above the ground, and its best angle is then a few degrees below 45°.
+
+### How far to trust a model without air
+
+Every result in this unit ignores the air, and you should know when that is fair. The test is to compare the air's push with the object's weight. A 7.3 kg shot moving at 14 m/s feels a push of roughly 0.7 N and weighs about 72 N, so the air changes its flight by roughly one percent. Ignoring it is reasonable, and any error in the measured launch speed matters more.
+
+A baseball is another story. Hit at 45 m/s and 35° above the horizontal, it would travel about 190 m without air. Real balls hit that way land near 120 m. The air's push at that speed is about as large as the ball's weight, so leaving it out is no small adjustment. Golf balls, badminton shuttlecocks and falling leaves are worse still, and spin adds sideways and upward pushes of its own.
+
+That does not make the simple model useless. For an object with no lift from spin or shape, it gives an upper limit on the range. It also shows which quantities matter and how, and it is the starting place for a better model. The honest habit is to say what you left out and to judge whether it is small.
+
+### A procedure for projectile problems
+
+1. Sketch the path. Mark the origin, the positive directions, the launch and the place you are asked about.
+2. Split the launch velocity into components.
+3. Make two columns and list what you know in each.
+4. Find the time from whichever column has enough information. Usually it is the vertical one.
+5. Carry the time across and finish in the other column.
+6. If you need a velocity, find both components, then rebuild its size and direction.
+
+## Relative velocity
+
+### Velocities add like any other vectors
+
+A kayaker can paddle at 1.60 m/s in still water. The river flows at 0.90 m/s. What does someone standing on the bank see?
+
+Every velocity is measured relative to something. Give each one two labels: what is moving, and what it is measured against. The kayak's velocity relative to the ground is its velocity relative to the water plus the water's velocity relative to the ground:
+
+$$\vec{v}_{\text{kayak, ground}} = \vec{v}_{\text{kayak, water}} + \vec{v}_{\text{water, ground}}.$$
+
+Read the labels on the right from left to right: kayak, water; water, ground. The inner label appears twice and drops out, leaving kayak, ground. If your labels do not chain together like that, the sum is set up wrongly.
+
+![A kayak crossing a river, pointed straight across and pointed upstream](../assets/figures/unit-04/kayak-crossing.svg){fig-alt="Left: 1.60 m/s straight across plus a 0.90 m/s current gives 1.84 m/s at 29.4° downstream. Right: pointing 34.2° upstream cancels the current and leaves 1.32 m/s straight across."}
+
+On the left the kayak points straight across. The current adds a sideways component, and the kayak moves at 1.84 m/s along a slanting line. On the right the kayaker points partly upstream. The upstream component of the paddling cancels the current, and the kayak moves straight across, more slowly.
+
+### The same motion in two frames
+
+A train moves at a steady 30 m/s along a straight track. A passenger drops a ball. To the passenger it falls straight down. To someone on the platform, the ball was already moving forward at 30 m/s when it was released, and it follows a long curved path. They disagree about the path and about the velocity. They agree about the acceleration, 9.80 m/s² downward, and about the time the fall takes.
+
+Neither is mistaken. Each is describing the motion from a frame that is perfectly good. This is the dropped and launched pair again, seen from two places: add a steady sideways velocity to a dropped ball and you get a launched one. It is also why you can pour a drink in a smoothly cruising airplane. No experiment inside the cabin can tell you that the cabin is moving at a steady velocity. Unit 5 begins from that fact.
+
+## Worked example 1: a rescue line thrown to a ledge
+
+A rescuer throws a weighted bag, trailing a light line, toward a ledge. The bag leaves the hand 1.50 m above the ground at 18.0 m/s, 52.0° above the horizontal, and lands on the ledge, which is 6.00 m above the ground, on its way down. How long is it in the air, how far away is the landing place, and how fast is the bag moving when it lands? Ignore the air and the line.
+
+**Step 1: split the launch velocity.**
+
+$$v_{0x} = 18.0\cos 52.0^\circ = 11.08\ \mathrm{m/s}, \qquad v_{0y} = 18.0\sin 52.0^\circ = 14.18\ \mathrm{m/s}.$$
+
+**Step 2: find the vertical velocity at the ledge.** The bag ends $6.00 - 1.50 = 4.50$ m above where it started:
+
+$$v_y^2 = (14.18)^2 - 2(9.80)(4.50) = 201.2 - 88.2 = 113.0\ \mathrm{m^2/s^2}.$$
+
+So $v_y = \pm 10.63$ m/s. The bag is on its way down, so $v_y = -10.63$ m/s. The positive root describes the moment it passed that height on the way up.
+
+**Step 3: find the time from the vertical column.**
+
+$$t = \frac{v_{0y} - v_y}{g} = \frac{14.18 - (-10.63)}{9.80} = 2.53\ \mathrm{s}.$$
+
+**Step 4: carry the time to the horizontal column.**
+
+$$x = v_{0x}t = (11.08)(2.532) = 28.1\ \mathrm{m}.$$
+
+**Step 5: rebuild the landing velocity.**
+
+$$v = \sqrt{(11.08)^2 + (10.63)^2} = 15.4\ \mathrm{m/s}, \qquad \tan^{-1}\!\left(\frac{10.63}{11.08}\right) = 43.8^\circ\ \text{below the horizontal}.$$
+
+**Checking the result.** The bag lands higher than it started, so it should be moving more slowly than at launch, and 15.4 is less than 18.0 m/s. The landing angle is shallower than the launch angle for the same reason: the vertical part has not recovered its full size. The range formula would have given 32.1 m, which is wrong here because the two heights differ. The bag is stopped short by the ledge, so the true distance must be smaller, and it is.
+
+## Worked example 2: getting a kayak across a river
+
+The river in the figure is 48.0 m wide. Compare the two ways of crossing: pointing straight at the far bank, and aiming upstream so as to land directly opposite.
+
+**Step 1: pointing straight across.** The component of velocity across the river is the full 1.60 m/s, so
+
+$$t = \frac{48.0\ \mathrm{m}}{1.60\ \mathrm{m/s}} = 30.0\ \mathrm{s}.$$
+
+Meanwhile the current carries the kayak downstream by $(0.90)(30.0) = 27.0$ m.
+
+**Step 2: the velocity an observer on the bank sees.**
+
+$$v = \sqrt{(1.60)^2 + (0.90)^2} = 1.84\ \mathrm{m/s}, \qquad \tan^{-1}\!\left(\frac{0.90}{1.60}\right) = 29.4^\circ\ \text{downstream of straight across}.$$
+
+**Step 3: aiming upstream.** Let $\phi$ be the angle upstream of straight across. To land directly opposite, the upstream part of the paddling must equal the current:
+
+$$1.60\sin\phi = 0.90, \qquad \phi = 34.2^\circ.$$
+
+**Step 4: the time for that crossing.** What is left to carry the kayak across is $1.60\cos 34.2^\circ = 1.323$ m/s, so $t = 48.0/1.323 = 36.3$ s.
+
+**Checking the result.** Aiming upstream takes longer, because some of the paddling is spent on holding position. That fits the figure, where the arrow across is shorter. The fastest crossing is always the one that points straight across, even though the kayak drifts, since the current has no component across the river and so can neither help nor hinder. There is also a limit hidden in step 3. If the river flowed faster than 1.60 m/s, $\sin\phi$ would have to be greater than 1. No angle does that, and no heading would land the kayak directly opposite.
+
+### The same reasoning in a new setting: a drone drops a medical kit
+
+A drone flies level at 8.0 m/s, 20.0 m above the ground, and must land a medical kit inside a marked circle. How far before the circle should it let go?
+
+When released, the kit is already moving forward at 8.0 m/s, just as the drone is. This is a horizontal launch, so $v_{0y} = 0$. From the vertical column,
+
+$$t = \sqrt{\frac{2(20.0)}{9.80}} = 2.02\ \mathrm{s},$$
+
+and from the horizontal column, $x = (8.0)(2.02) = 16.2$ m. The drone should release the kit 16.2 m before the circle. At landing the vertical velocity is $(9.80)(2.02) = 19.8$ m/s, so the kit arrives at $\sqrt{(8.0)^2 + (19.8)^2} = 21.4$ m/s, 68° below the horizontal. That is fast enough to need padding or a small parachute.
+
+Now look from the drone. If it keeps flying at 8.0 m/s, its camera sees the kit fall straight down and land directly below, because the two share the same horizontal velocity. The two halves of this unit, projectiles and relative velocity, are one idea seen from two places.
+
+## A misreading to avoid
+
+Ask people to draw the path of a ball that rolls off a table and many draw it going straight out for a while, then turning and dropping. Cartoons draw it that way too. Behind the drawing is the idea that the ball carries a forward push that must run out before gravity can take over.
+
+There is no such push. Once the ball has left the table nothing pushes it forward, and nothing needs to. Its forward motion simply continues, because nothing is acting to change it. Gravity acts from the first instant, so the path begins to curve down from the edge of the table, gently at first because the vertical velocity is still small. Look again at the dropped and launched pair. During the first tenth of a second the launched ball falls 4.9 cm, exactly as much as the dropped one.
+
+The same belief appears in another form: "at the top of its path the ball stops for a moment." The vertical part does. The horizontal part does not. If the ball truly stopped, it would fall straight down from the top, and no throw would ever look like an arc.
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. Make two columns every time.
+
+1. A marble rolls off a table 1.15 m high and lands 1.60 m from the table's base. How long was it in the air, and how fast was it moving when it left the table? The time should be about half a second.
+2. A long jumper leaves the ground at 8.5 m/s, 20° above the horizontal. Treat the jumper as a single particle that lands at the height it left. How far is the jump? Real jumps at this speed are longer. Suggest a reason, thinking about how a jumper's body is held at takeoff and at landing.
+3. A dart is thrown horizontally at 15.0 m/s toward a board 2.37 m away. How far does it drop on the way? The result should be about the width of a hand. Where should the player aim?
+4. A pilot wants to travel due north. The airplane moves at 62.0 m/s relative to the air, and a wind of 14.0 m/s blows from west to east. In what direction should the pilot point the airplane, and what is its speed over the ground? The speed should be a little less than 62 m/s. Say why.
+5. A ball launched at 20.0 m/s must land 30.0 m away on level ground. Find both launch angles that work, and the time of flight for each. They should add to 90°. If someone is running to catch the ball, which angle helps them more?
+
+## Where to read more
+
+These notes are the reading for this unit. If the two-column method is not yet automatic, rework the rescue-line example with the ledge 1.50 m above the ground, the same height as the hand, and compare your result with the range formula. For components and inverse tangents, return to [Unit 1](unit-01.qmd). For the vertical column, return to the free-fall section of [Unit 3](unit-03.qmd), which is the same physics with the sideways motion removed.
+
+## Where this goes next
+
+For three units we have described motion without asking what causes it. [Unit 5](unit-05.qmd) asks. The fact that a projectile keeps its horizontal velocity turns out to be one case of a general law: without a net force, velocity does not change. The steady downward acceleration comes from a force as well. You will learn to find every force on an object and draw them in one diagram, and component tables like the ones in this unit will turn that diagram into equations.

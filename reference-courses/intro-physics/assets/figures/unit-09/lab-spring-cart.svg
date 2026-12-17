@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="t d">
+  <title id="t">One swing of the cart: where the energy is</title>
+  <desc id="d">Three views of a cart on a spring. At the largest stretch, 0.12 meters, the cart is at rest and all the energy is in the spring. At the center the spring is relaxed, the cart moves fastest and all the energy is kinetic. At the largest compression the cart is at rest again and the energy is back in the spring.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="419" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">One swing of the cart: where the energy is</text>
+  <line x1="270" y1="70" x2="270" y2="356" stroke="#8a8780" stroke-width="1.2" stroke-dasharray="5 5"/>
+  <text x="270" y="376" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#55524c">center: the spring is relaxed, position 0</text>
+  <line x1="60" y1="82" x2="60" y2="138" stroke="#55524c" stroke-width="5"/>
+  <line x1="60" y1="138" x2="432" y2="138" stroke="#55524c" stroke-width="1.8"/>
+  <polyline points="63,112 71,112 77.22,121 89.67,103 102.12,121 114.58,103 127.03,121 139.47,103 151.93,121 164.38,103 176.82,121 189.28,103 201.72,121 214.18,103 226.62,121 239.07,103 251.53,121 263.98,103 276.43,121 288.88,103 301.32,121 313.77,103 320,112 328,112" fill="none" stroke="#55524c" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="328" y="96" width="68" height="30" rx="3" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.8"/>
+  <circle cx="342" cy="131" r="6" fill="#fdfcfa" stroke="#55524c" stroke-width="2"/>
+  <circle cx="382" cy="131" r="6" fill="#fdfcfa" stroke="#55524c" stroke-width="2"/>
+  <text x="452" y="108" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">largest stretch: at rest</text>
+  <text x="452" y="126" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">all spring energy</text>
+  <line x1="60" y1="182" x2="60" y2="238" stroke="#55524c" stroke-width="5"/>
+  <line x1="60" y1="238" x2="432" y2="238" stroke="#55524c" stroke-width="1.8"/>
+  <polyline points="63,212 71,212 74.92,221 82.78,203 90.62,221 98.47,203 106.33,221 114.17,203 122.03,221 129.88,203 137.72,221 145.57,203 153.43,221 161.28,203 169.12,221 176.97,203 184.82,221 192.68,203 200.53,221 208.38,203 216.22,221 224.07,203 228,212 236,212" fill="none" stroke="#55524c" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="236" y="196" width="68" height="30" rx="3" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.8"/>
+  <circle cx="250" cy="231" r="6" fill="#fdfcfa" stroke="#55524c" stroke-width="2"/>
+  <circle cx="290" cy="231" r="6" fill="#fdfcfa" stroke="#55524c" stroke-width="2"/>
+  <line x1="264" y1="184" x2="202.8" y2="184" stroke="#1f6fc4" stroke-width="3"/>
+  <polygon points="194,184 204.13,179.7 204.13,188.3" fill="#1f6fc4"/>
+  <text x="452" y="208" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">passing the center: fastest</text>
+  <text x="452" y="226" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">all kinetic energy</text>
+  <line x1="60" y1="282" x2="60" y2="338" stroke="#55524c" stroke-width="5"/>
+  <line x1="60" y1="338" x2="432" y2="338" stroke="#55524c" stroke-width="1.8"/>
+  <polyline points="63,312 71,312 72.62,321 75.88,303 79.12,321 82.38,303 85.62,321 88.88,303 92.12,321 95.38,303 98.62,321 101.88,303 105.12,321 108.38,303 111.62,321 114.88,303 118.12,321 121.38,303 124.62,321 127.88,303 131.12,321 134.38,303 136,312 144,312" fill="none" stroke="#55524c" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="144" y="296" width="68" height="30" rx="3" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.8"/>
+  <circle cx="158" cy="331" r="6" fill="#fdfcfa" stroke="#55524c" stroke-width="2"/>
+  <circle cx="198" cy="331" r="6" fill="#fdfcfa" stroke="#55524c" stroke-width="2"/>
+  <text x="452" y="308" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">largest compression: at rest</text>
+  <text x="452" y="326" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">all spring energy</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" role="img" aria-labelledby="t d">
+  <title id="t">Adding two displacements tip to tail</title>
+  <desc id="d">A hiker walks 3.20 kilometers at 30 degrees north of east, then 2.50 kilometers at 110 degrees. Drawn tip to tail, the two arrows end 1.92 kilometers east and 3.95 kilometers north of the start, a resultant of 4.39 kilometers at 64.1 degrees.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="439" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Adding two displacements tip to tail</text>
+  <line x1="85.71" y1="62" x2="85.71" y2="376" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="164.25" y1="62" x2="164.25" y2="376" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="242.8" y1="62" x2="242.8" y2="376" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="321.34" y1="62" x2="321.34" y2="376" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="70" y1="376" x2="358" y2="376" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="70" y1="297.5" x2="358" y2="297.5" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="70" y1="219" x2="358" y2="219" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="70" y1="140.5" x2="358" y2="140.5" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="70" y1="62" x2="358" y2="62" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="70" y1="376" x2="358" y2="376" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="70" y1="62" x2="70" y2="376" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="85.71" y="393" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0</text>
+  <text x="164.25" y="393" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">1</text>
+  <text x="242.8" y="393" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">2</text>
+  <text x="321.34" y="393" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">3</text>
+  <text x="62" y="380" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="62" y="301.5" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">1</text>
+  <text x="62" y="223" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">2</text>
+  <text x="62" y="144.5" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">3</text>
+  <text x="62" y="66" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">4</text>
+  <text x="214" y="414" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">east (km)</text>
+  <text x="34" y="219" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 34 219)">north (km)</text>
+  <line x1="85.71" y1="376" x2="294.37" y2="255.6" stroke="#1f6fc4" stroke-width="3.2"/>
+  <polygon points="303.38,250.4 295.55,260.78 290.48,251.98" fill="#1f6fc4"/>
+  <line x1="303.38" y1="250.4" x2="239.78" y2="75.76" stroke="#00876c" stroke-width="3.2"/>
+  <polygon points="236.22,65.99 245.09,75.49 235.54,78.97" fill="#00876c"/>
+  <line x1="85.71" y1="376" x2="231.33" y2="76.06" stroke="#1c1b19" stroke-width="3.4"/>
+  <polygon points="236.22,65.99 235.51,79.97 225.67,75.19" fill="#1c1b19"/>
+  <circle cx="85.71" cy="376" r="6.1" fill="#fdfcfa" class="ok"/>
+  <circle cx="85.71" cy="376" r="4.5" fill="#1c1b19"/>
+  <text x="223.16" y="327.33" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke"><tspan font-style="italic">A</tspan>, 3.20 km</text>
+  <text x="286" y="144.42" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke"><tspan font-style="italic">B</tspan>, 2.50 km</text>
+  <text x="148.54" y="191.53" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke"><tspan font-style="italic">R</tspan>, 4.39 km</text>
+  <polyline points="129.71,376 129.66,373.91 129.51,371.82 129.26,369.74 128.91,367.67 128.47,365.63 127.93,363.6 127.29,361.61 126.56,359.65 125.73,357.72 124.82,355.84 123.81,354" fill="none" stroke="#55524c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="138.71" y="366" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1c1b19" stroke="#fdfcfa" stroke-width="4" stroke-linejoin="round" paint-order="stroke">30.0°</text>
+  <text x="396" y="92" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">The same sum with components</text>
+  <text x="514" y="122" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">east (km)</text>
+  <text x="614" y="122" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">north (km)</text>
+  <line x1="396" y1="130" x2="618" y2="130" stroke="#8a8780" stroke-width="1.2"/>
+  <text x="396" y="152" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19"><tspan font-style="italic">A</tspan></text>
+  <text x="514" y="152" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" fill="#1c1b19">+2.771</text>
+  <text x="614" y="152" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" fill="#1c1b19">+1.600</text>
+  <text x="396" y="178" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19"><tspan font-style="italic">B</tspan></text>
+  <text x="514" y="178" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" fill="#1c1b19">−0.855</text>
+  <text x="614" y="178" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" fill="#1c1b19">+2.349</text>
+  <line x1="396" y1="190" x2="618" y2="190" stroke="#8a8780" stroke-width="1.2"/>
+  <text x="396" y="212" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold"><tspan font-style="italic">R</tspan></text>
+  <text x="514" y="212" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" fill="#1c1b19" font-weight="bold">+1.916</text>
+  <text x="614" y="212" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" fill="#1c1b19" font-weight="bold">+3.949</text>
+  <text x="396" y="250" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">Add each column separately.</text>
+  <text x="396" y="270" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">East parts partly cancel because</text>
+  <text x="396" y="290" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19"><tspan font-style="italic">B</tspan> points a little west of north.</text>
+  <text x="396" y="326" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">Length: 4.39 km</text>
+  <text x="396" y="346" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">Direction: 64.1° north of east</text>
+</svg>

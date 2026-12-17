@@ -1,0 +1,27 @@
+# Syllabus summary
+
+## Course identity
+
+Introductory Physics I: Mechanics (SYN-PHYS-1410) — 4 credits.
+
+## Purpose
+
+Students learn to read motion graphs, construct free-body diagrams, track forces, work, energy, linear and angular momentum, and analyze oscillations and mechanical waves using real quantitative models rather than formula hunting.
+
+## Outcomes overview
+
+- Measure physical quantities with appropriate units and uncertainty, resolve vectors into components, and describe 1D and 2D motion using graphs and constant-acceleration equations.
+- Draw clean free-body diagrams and apply Newton's three laws to blocks, friction, inclined planes, connected systems, and uniform circular motion.
+- Analyze mechanical systems and collisions using work, kinetic and potential energy, conservation of energy with dissipative losses, impulse, and linear momentum.
+- Model rotational motion, torque, static equilibrium, and angular momentum for rigid bodies.
+- Analyze simple harmonic motion (springs and pendulums) and mechanical/sound waves, and interpret experimental data tables and plots.
+
+## Materials and access
+
+All course materials are provided on this site at no cost. Open sources in support:
+
+- none recorded
+
+## Logistics
+
+This is a draft site. Your section's meeting days and times are in its syllabus and in your course's learning management system. The LMS remains authoritative for section logistics and graded details.

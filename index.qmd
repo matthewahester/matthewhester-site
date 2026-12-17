@@ -2,7 +2,7 @@
 title: "Matt Hester"
 subtitle: "Statistician · Teacher · Researcher"
 pagetitle: "Matt Hester"
-description-meta: "Matt Hester — statistician, teacher, and researcher at UA Little Rock. Bias-robust Bayesian evidence synthesis, public course materials, and human-governed systems for building reproducible courses."
+description-meta: "Matt Hester: statistician, teacher, and researcher at UA Little Rock. Bias-robust Bayesian evidence synthesis, open-source statistics course materials, and governed courseware."
 toc: false
 ---
 
@@ -10,20 +10,13 @@ toc: false
      above (driven by the YAML `title:` and `subtitle:`). The hero-split
      below holds the portrait and the intro prose, with no heading of its
      own. Quarto moves the first level-1 heading of a page into the title
-     block however it is written (Markdown or raw HTML, seen in renders on
-     2026-11-13), so the name cannot be placed inside the hero in markup.
-     styles.css places the portrait beside the title block instead.
-
-     Hero markup order is portrait, then text. On a wide screen the
-     stylesheet sets the portrait in a right-hand column that starts level
-     with the name. On a narrow one the same order reads name, portrait,
-     paragraph with no reordering.
+     block however it is written, so styles.css places the portrait beside
+     the title block on wide screens.
 
      Card-image policy: the three section links (Teaching / Research /
-     Governed courseware) are text-only blocks under a rule. The two course cards
-     carry the full course hero artwork (which already contains the course
-     title) with a small caption below, via `.course-hero-card`. Hero images
-     live under `assets/images/course-motifs/`. -->
+     Governed courseware) are text-only blocks under a rule. Intro to
+     Statistics carries its course poster artwork; the two synthetic
+     reference courses use text-only ruled blocks with no placeholder art. -->
 
 ::: {.hero-split}
 
@@ -35,8 +28,8 @@ toc: false
 I am a statistician and teacher at the **University of Arkansas at
 Little Rock**, where I teach mathematics and statistics and direct the
 **Math Assistance Center**. My work spans bias-robust Bayesian evidence
-synthesis, statistics education, and human-governed systems for building
-durable, reproducible course materials.
+synthesis, open-source statistics education, and deterministic
+human-governed systems for building reproducible course materials.
 
 This site brings together my research, teaching, and public
 course-material portfolio.
@@ -48,48 +41,82 @@ course-material portfolio.
 
 ::: {.feature-card}
 ## [Teaching](teaching.qmd)
-Current courses, my teaching approach, and the Math Assistance Center.
+Current teaching, open-source statistics pedagogy, and the Math Assistance Center.
 :::
 
 ::: {.feature-card}
 ## [Research](research.qmd)
 Bias-robust Bayesian evidence synthesis, replication and reanalysis in
-education research, and human-governed AI infrastructure.
+education research, and governed courseware infrastructure.
 :::
 
 ::: {.feature-card}
 ## [Governed courseware](research.qmd#governed-courseware)
-A developing, human-governed course-authoring harness for coherent,
-reproducible, and reviewable AI-assisted curriculum work.
+`governed-courseware-harness` (`v1.0.0` release candidate), a
+model-agnostic deterministic Python governance harness for reproducible,
+instructor-approved course materials.
 :::
 
 :::
 
 ## Featured course sites
 
-These are the two featured current-course sites. The
-[Course Library](courses.qmd) collects the full public course-material
-portfolio; roster- and section-specific material lives in the LMS, not
-here.
+This site currently features three full-semester public courses: one live
+open-source statistics course taught at UA Little Rock and two synthetic
+STEM reference courses built to stress-test `governed-courseware-harness`.
+The [Course Library](courses.qmd) holds the full catalog; graded work and
+section logistics stay in the LMS, never on these public sites.
 
-::: {.course-hero-card-grid}
-
-::: {.course-hero-card}
-[![](assets/images/course-motifs/thumbs/intro-math-software-hero-480.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/intro-math-software-hero-480.webp 480w, assets/images/course-motifs/thumbs/intro-math-software-hero.webp 800w" sizes="(min-width: 992px) 390px, (min-width: 660px) 46vw, 90vw" fig-alt="Course identity hero for Intro to Mathematical Software — a blue-violet crystal cluster surrounded by mathematical software, workflow, simulation, and version-control graphics, with the course title."}](/math-software/)
-
-::: {.course-hero-card-caption}
-[**Intro to Mathematical Software**](/math-software/) — LaTeX, R, Quarto,
-reproducible workflow, and careful AI-assisted work.
-:::
-:::
-
-::: {.course-hero-card}
-[![](assets/images/course-motifs/thumbs/intro-stats-hero-480.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/intro-stats-hero-480.webp 480w, assets/images/course-motifs/thumbs/intro-stats-hero.webp 800w" sizes="(min-width: 992px) 390px, (min-width: 660px) 46vw, 90vw" fig-alt="Course identity hero for Intro to Statistics — an amber crystal cluster surrounded by introductory statistics graphics including distributions, uncertainty, scatterplots, center and spread, and sampling distributions, with the course title."}](/intro-stats/)
+::: {.course-hero-card-featured}
+[![](assets/images/course-motifs/thumbs/intro-stats-hero-480.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/intro-stats-hero-480.webp 480w, assets/images/course-motifs/thumbs/intro-stats-hero.webp 800w" sizes="(min-width: 992px) 340px, (min-width: 660px) 42vw, 90vw" fig-alt="Course identity hero for Intro to Statistics showing an amber crystal cluster surrounded by introductory statistics graphics including distributions, uncertainty, scatterplots, center and spread, and sampling distributions, with the course title."}](/intro-stats/)
 
 ::: {.course-hero-card-caption}
-[**Intro to Statistics**](/intro-stats/) — data, evidence, models,
-uncertainty, and simulation.
+::: {.course-hero-card-meta}
+`MATH 21003` [Current offering]{.course-status .course-status-current-offering}
 :::
+
+[**Intro to Statistics**](/intro-stats/)
+
+Live Spring 2027 open-source Quarto course at UA Little Rock, covering
+data, causal diagrams, models, uncertainty, and simulation at zero
+textbook cost. Initially drafted under deterministic harness governance
+and iteratively refined directly through active classroom teaching, with
+all graded work and LMS logistics strictly separated in Blackboard.
+:::
+:::
+
+::: {.reference-course-grid}
+
+::: {.reference-course-card}
+::: {.course-hero-card-meta}
+`SYN-PHYS-1410` [Synthetic reference]{.course-status .course-status-synthetic-reference}
+:::
+
+### [Introductory Physics I: Mechanics](/intro-physics/)
+
+Full 15-week algebra and trigonometry mechanics synthetic demonstration
+course built with `governed-courseware-harness`: 15 weekly units, 5
+ungraded companion CSV practice labs (67,148 words), 67 SVG figures,
+and 11 CSV datasets at zero textbook cost. No real university,
+instructor, or graded LMS data stands behind it.
+
+[Open the reference site](/intro-physics/)
+:::
+
+::: {.reference-course-card}
+::: {.course-hero-card-meta}
+`SYN-CHEM-1402` [Synthetic reference]{.course-status .course-status-synthetic-reference}
+:::
+
+### [General Chemistry I](/general-chemistry/)
+
+Full 15-week lecture synthetic demonstration course built with
+`governed-courseware-harness`: 15 weekly units (56,630 words), 75 SVG
+figures, and 58 live-verified OpenStax *Chemistry 2e* section links under
+`CC BY-NC-SA 4.0`. No real university, instructor, or graded LMS data
+stands behind it.
+
+[Open the reference site](/general-chemistry/)
 :::
 
 :::

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 486" width="680" height="486" role="img" aria-labelledby="t d">
+  <title id="t">Three stages, and what stays the same in each</title>
+  <desc id="d">A 2.00 kilogram block slides down a smooth ramp 1.25 meters high, sticks to a 3.00 kilogram block at rest, and the pair slides 0.800 meters on a rough floor. Below, mechanical energy stays at 24.5 joules on the ramp, drops to 9.80 in the collision and falls to zero with friction. Momentum grows on the ramp, stays at 9.90 kilogram meters per second through the collision and falls to zero with friction.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="485" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Three stages, and what stays the same in each</text>
+  <polygon points="74,176 74,96 106,96 108.53,96.05 111.07,96.22 113.6,96.49 116.13,96.87 118.67,97.36 121.2,97.96 123.73,98.66 126.27,99.46 128.8,100.36 131.33,101.36 133.87,102.45 136.4,103.64 138.93,104.91 141.47,106.27 144,107.72 146.53,109.23 149.07,110.83 151.6,112.49 154.13,114.21 156.67,116 159.2,117.84 161.73,119.73 164.27,121.67 166.8,123.64 169.33,125.65 171.87,127.68 174.4,129.74 176.93,131.82 179.47,133.91 182,136 184.53,138.09 187.07,140.18 189.6,142.26 192.13,144.32 194.67,146.35 197.2,148.36 199.73,150.33 202.27,152.27 204.8,154.16 207.33,156 209.87,157.79 212.4,159.51 214.93,161.17 217.47,162.77 220,164.28 222.53,165.73 225.07,167.09 227.6,168.36 230.13,169.55 232.67,170.64 235.2,171.64 237.73,172.54 240.27,173.34 242.8,174.04 245.33,174.64 247.87,175.13 250.4,175.51 252.93,175.78 255.47,175.95 258,176 258,176" fill="#ecebe7" stroke="#55524c" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="258" y1="176" x2="648" y2="176" stroke="#55524c" stroke-width="1.8"/>
+  <line x1="366" y1="176" x2="358" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="376" y1="176" x2="368" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="386" y1="176" x2="378" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="396" y1="176" x2="388" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="406" y1="176" x2="398" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="416" y1="176" x2="408" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="426" y1="176" x2="418" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="436" y1="176" x2="428" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="446" y1="176" x2="438" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="456" y1="176" x2="448" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="466" y1="176" x2="458" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="476" y1="176" x2="468" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="486" y1="176" x2="478" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="496" y1="176" x2="488" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="506" y1="176" x2="498" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="516" y1="176" x2="508" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="526" y1="176" x2="518" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="536" y1="176" x2="528" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="546" y1="176" x2="538" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="556" y1="176" x2="548" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="566" y1="176" x2="558" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="576" y1="176" x2="568" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="586" y1="176" x2="578" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="596" y1="176" x2="588" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="606" y1="176" x2="598" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="616" y1="176" x2="608" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="626" y1="176" x2="618" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="636" y1="176" x2="628" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <line x1="646" y1="176" x2="638" y2="184" stroke="#55524c" stroke-width="1" class="g"/>
+  <rect x="76" y="75" width="28" height="20" rx="2" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.8"/>
+  <text x="112" y="80" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">2.00 kg</text>
+  <line x1="62" y1="102.4" x2="62" y2="169.6" stroke="#55524c" stroke-width="1.3"/>
+  <polygon points="62,176 58.87,168.64 65.13,168.64" fill="#55524c"/>
+  <polygon points="62,96 65.13,103.36 58.87,103.36" fill="#55524c"/>
+  <text x="81" y="146" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">1.25 m</text>
+  <rect x="296" y="148" width="38" height="27" rx="2" fill="#f7e2d6" stroke="#c4571f" stroke-width="1.8"/>
+  <text x="315" y="139" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">3.00 kg, at rest</text>
+  <rect x="500" y="155" width="28" height="20" rx="2" fill="#fdfcfa" stroke="#1f6fc4" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="528" y="148" width="38" height="27" rx="2" fill="#fdfcfa" stroke="#c4571f" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="533" y="139" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">both at rest</text>
+  <line x1="362.4" y1="193" x2="559.6" y2="193" stroke="#55524c" stroke-width="1.3"/>
+  <polygon points="566,193 558.64,196.13 558.64,189.87" fill="#55524c"/>
+  <polygon points="356,193 363.36,189.87 363.36,196.13" fill="#55524c"/>
+  <text x="461" y="209" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">rough floor, 0.800 m</text>
+  <text x="174" y="233" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">1. slide down</text>
+  <text x="315" y="233" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">2. collide</text>
+  <text x="461" y="233" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">3. friction</text>
+  <line x1="274" y1="242" x2="274" y2="440" stroke="#55524c" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="356" y1="242" x2="356" y2="440" stroke="#55524c" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="74" y1="330" x2="648" y2="330" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="74" y1="250" x2="74" y2="330" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="66" y="334" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="66" y="307.87" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">9.80</text>
+  <text x="66" y="268.67" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">24.5</text>
+  <text x="32" y="290" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 32 290)">energy (J)</text>
+  <rect x="75" y="264.67" width="199" height="65.33" rx="0" fill="#dce9f8" class="ok"/>
+  <polyline points="74,264.67 274,264.67" fill="none" stroke="#1f6fc4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="274,264.67 356,303.87 566,330 648,330" fill="none" stroke="#1f6fc4" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="174" y="300.67" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">conserved</text>
+  <text x="422" y="294" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">friction takes 9.80 J</text>
+  <line x1="74" y1="440" x2="648" y2="440" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="74" y1="360" x2="74" y2="440" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="66" y="444" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="66" y="378" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">9.90</text>
+  <text x="361" y="464" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">place along the track</text>
+  <text x="32" y="400" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 32 400)">momentum</text>
+  <rect x="275" y="374" width="80" height="66" rx="0" fill="#d6ece7" class="ok"/>
+  <polyline points="74,440 75.67,440 77.33,440 79,440 80.67,440 82.33,440 84,440 85.67,440 87.33,440 89,440 90.67,440 92.33,440 94,440 95.67,440 97.33,440 99,440 100.67,440 102.33,440 104,440 105.67,440 107.33,439.09 109,437.95 110.67,436.82 112.33,435.68 114,434.55 115.67,433.42 117.33,432.29 119,431.16 120.67,430.04 122.33,428.91 124,427.79 125.67,426.68 127.33,425.57 129,424.46 130.67,423.36 132.33,422.26 134,421.17 135.67,420.08 137.33,419 139,417.93 140.67,416.86 142.33,415.8 144,414.74 145.67,413.7 147.33,412.66 149,411.63 150.67,410.61 152.33,409.59 154,408.59 155.67,407.59 157.33,406.61 159,405.63 160.67,404.67 162.33,403.71 164,402.77 165.67,401.84 167.33,400.91 169,400 170.67,399.11 172.33,398.22 174,397.35 175.67,396.49 177.33,395.64 179,394.8 180.67,393.98 182.33,393.17 184,392.38 185.67,391.6 187.33,390.83 189,390.08 190.67,389.35 192.33,388.63 194,387.92 195.67,387.23 197.33,386.55 199,385.9 200.67,385.25 202.33,384.63 204,384.02 205.67,383.42 207.33,382.85 209,382.29 210.67,381.74 212.33,381.22 214,380.71 215.67,380.22 217.33,379.75 219,379.29 220.67,378.85 222.33,378.44 224,378.04 225.67,377.65 227.33,377.29 229,376.94 230.67,376.62 232.33,376.31 234,376.02 235.67,375.75 237.33,375.5 239,375.27 240.67,375.06 242.33,374.87 244,374.69 245.67,374.54 247.33,374.4 249,374.29 250.67,374.19 252.33,374.12 254,374.06 255.67,374.02 257.33,374 259,374 260.67,374 262.33,374 264,374 265.67,374 267.33,374 269,374 270.67,374 272.33,374 274,374" fill="none" stroke="#00876c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="274,374 356,374" fill="none" stroke="#00876c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="356,374 357.75,374.28 359.5,374.55 361.25,374.83 363,375.11 364.75,375.39 366.5,375.67 368.25,375.95 370,376.24 371.75,376.52 373.5,376.81 375.25,377.1 377,377.39 378.75,377.68 380.5,377.97 382.25,378.26 384,378.56 385.75,378.85 387.5,379.15 389.25,379.45 391,379.75 392.75,380.05 394.5,380.36 396.25,380.66 398,380.97 399.75,381.28 401.5,381.59 403.25,381.9 405,382.21 406.75,382.53 408.5,382.84 410.25,383.16 412,383.48 413.75,383.8 415.5,384.13 417.25,384.45 419,384.78 420.75,385.11 422.5,385.44 424.25,385.78 426,386.11 427.75,386.45 429.5,386.79 431.25,387.13 433,387.48 434.75,387.82 436.5,388.17 438.25,388.52 440,388.88 441.75,389.23 443.5,389.59 445.25,389.95 447,390.32 448.75,390.68 450.5,391.05 452.25,391.43 454,391.8 455.75,392.18 457.5,392.56 459.25,392.94 461,393.33 462.75,393.72 464.5,394.12 466.25,394.51 468,394.91 469.75,395.32 471.5,395.73 473.25,396.14 475,396.55 476.75,396.97 478.5,397.4 480.25,397.83 482,398.26 483.75,398.7 485.5,399.14 487.25,399.58 489,400.04 490.75,400.49 492.5,400.95 494.25,401.42 496,401.89 497.75,402.37 499.5,402.86 501.25,403.35 503,403.85 504.75,404.36 506.5,404.87 508.25,405.39 510,405.92 511.75,406.45 513.5,407 515.25,407.55 517,408.12 518.75,408.69 520.5,409.28 522.25,409.88 524,410.48 525.75,411.11 527.5,411.74 529.25,412.39 531,413.06 532.75,413.74 534.5,414.44 536.25,415.16 538,415.9 539.75,416.67 541.5,417.46 543.25,418.28 545,419.13 546.75,420.02 548.5,420.95 550.25,421.93 552,422.96 553.75,424.06 555.5,425.24 557.25,426.53 559,427.95 560.75,429.56 562.5,431.48 564.25,433.98 566,440 648,440" fill="none" stroke="#00876c" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="315" y="412" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">conserved</text>
+  <text x="506" y="377.33" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">friction acts from outside</text>
+  <text x="74" y="464" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#55524c">Momentum is in kg·m/s.</text>
+</svg>

@@ -1,0 +1,240 @@
+# Unit 13: Oscillations and Simple Harmonic Motion
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as the free-fall acceleration are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+A child on a swing goes back and forth at nearly the same rate whether the swing is going high or low. A plucked guitar string keeps the same note as it fades. A car bounces two or three times after a bump, and the bounces take equal times even as they shrink. Why do such different things keep such regular time?
+
+This unit answers four questions. What kind of force makes an object move back and forth like this? What sets the time for one cycle, and what, surprisingly, has no effect on it? Where is the energy at each moment? And why does such a motion sometimes die away, and sometimes grow very large in response to small pushes?
+
+### Why one motion turns up everywhere
+
+Move almost anything a little way from its resting place and let go. If the force that brings it back grows in proportion to how far you moved it, the motion that follows is always of the same kind. It is called simple harmonic motion.
+
+That condition sounds special, but nearly every solid object meets it when the disturbance is small. Strings, bridges, eardrums, tree branches and the atoms in a molecule all push back harder the farther they are moved. Learn the motion once, and you can describe all of them. The same description leads directly to waves and sound, which are many such motions linked together.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- recognize a restoring force that is proportional to displacement, and explain why it leads to simple harmonic motion;
+- read amplitude, period and frequency from a graph, and sketch the matching graphs of velocity and acceleration;
+- calculate the period of a mass on a spring and of a simple pendulum;
+- say what the period does not depend on, and when that stops being true;
+- find the speed of an oscillating object at any position from its energy;
+- describe damping and resonance, with an everyday example of each.
+
+## Words we will use carefully
+
+- **Equilibrium position.** The place where the net force on the object is zero. Left at rest there, it stays there.
+- **Restoring force.** A force that always points back toward the equilibrium position.
+- **Amplitude, $A$.** The largest distance from the equilibrium position. It is measured from the center, not from one end to the other.
+- **Period, $T$.** The time for one full cycle: from one end, across to the other, and back again.
+- **Frequency, $f$.** The number of cycles each second, $f = 1/T$. One cycle per second is one hertz (Hz).
+- **Angular frequency, $\omega$.** The frequency counted in radians, $\omega = 2\pi f = 2\pi/T$, in rad/s.
+- **Simple harmonic motion.** The motion caused by a restoring force that is proportional to the distance from equilibrium.
+- **Damping.** The gradual loss of mechanical energy from an oscillation to friction or drag.
+- **Natural frequency.** The frequency at which an object oscillates when it is moved from equilibrium and left alone.
+- **Resonance.** The large oscillation that builds up when an object is pushed at, or very near, its natural frequency.
+
+## Motion that repeats itself
+
+### A force that points back
+
+Fasten a block to a spring on a smooth table. Unit 8 gave Hooke's law, $F = kx$, for the force needed to stretch a spring by $x$ from its relaxed length. The spring pulls back on the block with the opposite force, $F = -kx$. The minus sign carries the meaning. When the block is to the right, the force points left. When the block is to the left, the force points right. Whichever side the block is on, it is pulled toward the center.
+
+So why does it not simply stop there? At the center the force is zero, but the block arrives moving at its greatest speed, and by the first law it keeps going. On the far side the force grows again in the opposite direction, slows the block, stops it and sends it back. The whole cycle then repeats.
+
+Put Hooke's law into the second law and divide by the mass:
+
+$$a = -\frac{k}{m}\,x.$$
+
+The acceleration is proportional to the distance from the center, and it points the other way. That sentence is the definition of simple harmonic motion. If you can show that some object obeys a rule of this form, you already know how it moves, whatever it is made of.
+
+Notice what it rules out. The acceleration changes from moment to moment, so the constant-acceleration equations of Unit 3 do not apply anywhere in this unit. Using them here is a common mistake.
+
+### Three graphs of one motion
+
+![Position, velocity and acceleration of a block on a spring](../assets/figures/unit-13/shm-graphs.svg){fig-alt="Position, velocity and acceleration against time for a block on a spring. At the center the speed is greatest, 0.8 m/s, and the acceleration zero; at the far end the velocity is zero and the acceleration 6.4 m/s²."}
+
+The figure follows a 0.250 kg block on a spring with $k = 16.0$ N/m, pulled 0.100 m to one side and released. On the top graph you can read the amplitude, 0.100 m, and the period, which is the time from one crest to the next, 0.785 s.
+
+Now follow the two dotted lines down. As the block passes the center, its position is zero, the position graph is steepest, and so the speed is greatest. The spring is relaxed at that moment, and the acceleration is zero. At the far end the opposite holds. The block is at rest for an instant, and its acceleration is greatest, because the spring is compressed the most. It is the same lesson as the ball at the top of its flight in Unit 3: zero velocity does not mean zero acceleration.
+
+Compare the top graph with the bottom one. They have the same shape, upside down. That is the minus sign in $a = -(k/m)x$, drawn as a picture.
+
+### A circle in disguise
+
+On the left of the figure, a dot goes around a circle at a steady rate. Look at it from the side, so that you can see only its height. The height rises and falls exactly as the block's position does. This is not an accident, and it gives us the formulas of this unit almost for nothing, because we already understand circles from [Unit 7](unit-07.qmd) and [Unit 11](unit-11.qmd).
+
+The circle has radius $A$ and the dot has angular velocity $\omega$. Start the clock when the dot is at the top, which matches a block released from its far end. After a time $t$ the dot has turned through the angle $\omega t$, so its height is
+
+$$x = A\cos(\omega t).$$
+
+The dot's speed is $\omega A$. As it passes the side of the circle, all of that speed is vertical, so the greatest speed of the block is $v_{\max} = \omega A$. The dot's centripetal acceleration is $\omega^2 A$. At the top of the circle all of that is vertical, so the greatest acceleration of the block is $a_{\max} = \omega^2 A$.
+
+The second law gives the greatest acceleration too. At the far end the spring pulls with $kA$, so $a_{\max} = kA/m$. Set the two equal and the amplitude cancels:
+
+$$\omega = \sqrt{\frac{k}{m}}, \qquad T = \frac{2\pi}{\omega} = 2\pi\sqrt{\frac{m}{k}}.$$
+
+Read what this says. A stiffer spring makes the period shorter. A larger mass makes it longer. Both act through a square root, so to double the period you need four times the mass. And the amplitude does not appear at all. A large oscillation and a small one take the same time.
+
+### When the spring hangs down
+
+Hang the block from the same spring and gravity stretches it until $kx = mg$. The block now has a new equilibrium position, lower by $mg/k$, which is 0.153 m here. Pull it farther down, let go, and it oscillates about that new center with the same period as before.
+
+Why does gravity not change the period? Because the weight is the same at every height. It moves the center and does nothing else. The *change* in force as the block moves away from its new center still comes from the spring alone, and it is still $-kx$ if you measure $x$ from the place where the block hangs at rest.
+
+## Pendulums and small angles
+
+### A pendulum is almost a spring
+
+Pull a pendulum bob aside and part of its weight pulls it back along the arc. For an angle $\theta$ from the vertical that part is $mg\sin\theta$, so
+
+$$F = -mg\sin\theta.$$
+
+This is a restoring force, but it is proportional to the *sine* of the angle and not to the angle itself. Strictly speaking, then, a pendulum is not a simple harmonic oscillator. But look at how little that matters when the angle is small and measured in radians.
+
+| Angle | In radians | Sine | The sine is smaller by |
+|---|---|---|---|
+| 5° | 0.0873 | 0.0872 | 0.1% |
+| 10° | 0.1745 | 0.1736 | 0.5% |
+| 30° | 0.5236 | 0.5000 | 4.5% |
+| 60° | 1.0472 | 0.8660 | 17% |
+
+For small swings we may replace $\sin\theta$ with $\theta$. The distance of the bob along the arc is $s = L\theta$, so $\theta = s/L$ and
+
+$$F \approx -\left(\frac{mg}{L}\right)s.$$
+
+That is Hooke's law, with $mg/L$ in the place of $k$. Put it into the formula for the period:
+
+$$T = 2\pi\sqrt{\frac{m}{mg/L}} = 2\pi\sqrt{\frac{L}{g}}.$$
+
+The mass has canceled. A heavy bob is pulled harder and is harder to accelerate, in the same proportion, which is the argument of free fall once again. Back in [Unit 1](unit-01.qmd) the dimensions alone told us that the time had to go as $\sqrt{L/g}$, with some pure number missing. The missing number is $2\pi$.
+
+### Where the formula stops
+
+The formula belongs to small swings. In the table, the sine falls farther behind the angle as the angle grows. The real force is then weaker than the formula assumes, so a wide swing should take a little *longer* than $2\pi\sqrt{L/g}$.
+
+How much longer? From what angle does it matter? Those are questions for measurement, and [Lab 5](../labs/unit-13.qmd) lets you find out. It is a good example of something that is true of every formula in this course. Each comes with conditions, and knowing the conditions is part of knowing the formula.
+
+## Energy in an oscillation
+
+### Back and forth between two stores
+
+![Spring energy, kinetic energy and their total at each position](../assets/figures/unit-13/shm-energy.svg){fig-alt="Spring energy against position is a parabola reaching the level total of 80 mJ at 0.10 m on each side. The gap is the kinetic energy: 80.0 mJ at the center, 0.800 m/s, and 51.2 mJ at 0.060 m, 0.640 m/s."}
+
+This is the kind of energy graph you met in [Unit 9](unit-09.qmd), now for the simplest valley there is. The curve is the spring's energy, $\tfrac12 kx^2$. The level line is the total, and it is fixed by the amplitude. At either end the block is at rest and all the energy is in the spring, so
+
+$$E = \tfrac12 kA^2.$$
+
+At the center the spring is relaxed and all the energy is kinetic. In between, the gap between the curve and the line is the kinetic energy:
+
+$$\tfrac12 mv^2 + \tfrac12 kx^2 = \tfrac12 kA^2, \qquad\text{so}\qquad v = \omega\sqrt{A^2 - x^2}.$$
+
+Two facts follow. First, the energy depends on the *square* of the amplitude. Double the amplitude and the oscillation holds four times the energy, although it still takes the same time. Second, the block is slow near the ends and fast near the center, and so it spends most of its time near the ends. If you take a photograph of a child on a swing at a random moment, you are more likely to catch the swing near one end than in the middle.
+
+## Damping and resonance
+
+### Motion that dies away
+
+Left alone, every real oscillation fades. Friction and air take a share of the energy in each cycle, and the amplitude shrinks.
+
+![An oscillation that fades, and the response to a steady push](../assets/figures/unit-13/damping-resonance.svg){fig-alt="Left: a fading oscillation with peaks of 10.0, 8.0, 6.4 and 5.1 cm. Right: steady amplitude against driving frequency, with a tall narrow peak at 1.27 Hz for light damping and a low broad one for heavier damping."}
+
+Look at the peaks in the left graph: 10.0, 8.0, 6.4, 5.1 cm. Each is four fifths of the one before. The oscillation does not lose the same *amount* in each cycle. It loses the same *fraction*. You may know that pattern from medicine, where many drugs leave the blood in the same way, or from radioactive decay. Meanwhile the period hardly changes, and that is why a fading guitar string holds its pitch.
+
+Often we want damping. The shock absorbers of a car let the body settle after a bounce or two. A door closer is damped so strongly that the door swings shut without ever passing the closed position. An eardrum must also stop quickly, or each sound would blur into the next.
+
+### Pushing in time
+
+Give a swing a small push once in each cycle, always at the same stage of its motion, and every push adds energy. The amplitude grows until the energy you add in each cycle equals the energy that damping removes. Push at some other rate and many of your pushes will meet the swing coming toward you. They take energy away again, and not much happens.
+
+The right graph shows this for our block. It is tallest where the driving frequency matches the natural frequency, 1.27 Hz. That is resonance. With light damping the peak is tall and narrow. With heavier damping it is low and broad.
+
+Resonance is useful in musical instruments, and in your inner ear, where different places along one membrane respond most strongly to different frequencies. That is how you can tell a high note from a low one. It can also be a nuisance or a danger. When London's Millennium Bridge opened in 2000, the footsteps of the crowd pushed it from side to side near one of its natural frequencies, and it swayed so much that it had to be closed. The cure was not to make the bridge stronger. Engineers added dampers.
+
+## Worked example 1: a block on a spring
+
+A 0.250 kg block on a smooth table is fastened to a spring with $k = 16.0$ N/m. It is pulled 0.100 m aside and released from rest. Find the period, the greatest speed, the greatest acceleration, and the speed when the block is 0.060 m from the center.
+
+**Step 1: find the angular frequency.** Everything else follows from it.
+
+$$\omega = \sqrt{\frac{k}{m}} = \sqrt{\frac{16.0}{0.250}} = 8.00\ \mathrm{rad/s}.$$
+
+**Step 2: find the period.**
+
+$$T = \frac{2\pi}{8.00} = 0.785\ \mathrm{s}, \qquad f = \frac{1}{T} = 1.27\ \mathrm{Hz}.$$
+
+**Step 3: find the greatest values.**
+
+$$v_{\max} = \omega A = (8.00)(0.100) = 0.800\ \mathrm{m/s}, \qquad a_{\max} = \omega^2 A = (64.0)(0.100) = 6.40\ \mathrm{m/s^2}.$$
+
+**Step 4: find the speed at 0.060 m.**
+
+$$v = \omega\sqrt{A^2 - x^2} = (8.00)\sqrt{0.0100 - 0.0036} = (8.00)(0.0800) = 0.640\ \mathrm{m/s}.$$
+
+**Checking the result.** Use forces for the acceleration: at the end the spring pulls with $(16.0)(0.100) = 1.60$ N, and $1.60/0.250 = 6.40$ m/s². Use energy for the speed: the total is $\tfrac12(16.0)(0.100)^2 = 0.0800$ J, the spring holds $\tfrac12(16.0)(0.060)^2 = 0.0288$ J, and the remaining 0.0512 J gives $v = \sqrt{2(0.0512)/0.250} = 0.640$ m/s. Both agree.
+
+What if the block had been pulled 0.200 m instead? The greatest speed and the greatest acceleration would double, and the energy would be four times as large. The period would still be 0.785 s.
+
+## Worked example 2: a clock goes up a mountain
+
+A pendulum clock is built so that one full swing takes exactly 2.00 s where $g = 9.80$ m/s². How long is its pendulum? The clock is then carried to a high mountain town in the tropics, where $g = 9.78$ m/s². How much time does it gain or lose in one day?
+
+**Step 1: solve the formula for the length.** Squaring $T = 2\pi\sqrt{L/g}$ gives
+
+$$L = \frac{gT^2}{4\pi^2} = \frac{(9.80)(2.00)^2}{4\pi^2} = 0.993\ \mathrm{m}.$$
+
+**Step 2: compare the two periods with a ratio.** The length does not change, so it cancels:
+
+$$\frac{T_{\text{new}}}{T_{\text{old}}} = \sqrt{\frac{9.80}{9.78}} = 1.00102.$$
+
+**Step 3: turn that into time lost.** Each swing takes longer, but the clock still counts it as 2.00 s. A day has 86,400 s, and the clock shows only $86{,}400/1.00102 = 86{,}312$ s. It loses 88 s, about a minute and a half each day.
+
+**Checking the result.** Is the direction right? Weaker gravity pulls the bob back more gently, so the swings are slower and the clock falls behind. Is the size right? The value of $g$ fell by about 0.2 percent. The square root halves a small percentage, which gives 0.1 percent, and 0.1 percent of a day is 86 s. The estimate and the calculation agree.
+
+Two things make gravity weaker in that town. It is high up, and it is closer to the equator. The second effect showed up in 1672, when the astronomer Jean Richer took a pendulum clock from Paris to Cayenne, near the equator, and found that it ran slow by more than two minutes a day. It was early evidence that gravity is not equally strong everywhere on Earth.
+
+### The same reasoning in a new setting: weighing an astronaut
+
+Astronauts lose muscle and bone during long flights, so their doctors need to follow their body mass. But in orbit a bathroom scale reads zero, as [Unit 7](unit-07.qmd) explained. How can you measure a mass without weight?
+
+Fasten a chair to a spring and time it. Suppose the spring has $k = 600$ N/m. The empty chair has a period of 0.900 s. With an astronaut strapped in, the period is 2.20 s. Solve the formula for the mass, $m = kT^2/4\pi^2$, and use it twice:
+
+$$m_{\text{chair}} = \frac{(600)(0.900)^2}{4\pi^2} = 12.3\ \mathrm{kg}, \qquad m_{\text{both}} = \frac{(600)(2.20)^2}{4\pi^2} = 73.6\ \mathrm{kg}.$$
+
+The astronaut's mass is the difference, which is 61.2 kg if you keep the extra digits until the end.
+
+Gravity appears nowhere in this calculation. The chair measures mass by how slowly it responds to a force, which is exactly how we defined mass in [Unit 5](unit-05.qmd). Instruments of this kind have flown on space stations since the 1970s.
+
+## A misreading to avoid
+
+A wide swing covers more distance than a narrow one, so surely it takes more time. It sounds obvious. For a mass on a spring it is false, and for a pendulum it is very nearly false.
+
+What the argument leaves out is the force. Pull the block twice as far and it has twice the distance to cover. But the spring also pulls twice as hard, so at every stage the acceleration is doubled and the speed is doubled. Twice the distance at twice the speed takes the same time.
+
+This balance is special. It works only because the force is proportional to the distance. It is not a property of every motion that goes back and forth. A rubber ball bouncing on the floor feels the same weight however high it goes, and its high bounces really do take longer than its low ones. A pendulum swung very wide is a little slow, because its restoring force does not quite keep up with the distance.
+
+So check the force before you trust the rule. Does the pull double when the displacement doubles? If so, the period does not depend on the amplitude. That one fact made good clocks possible, because a clock has to keep time even as its swing grows or shrinks a little.
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. Find $\omega$ first whenever there is a spring.
+
+1. The cart in Lab 3 had a mass of 0.500 kg and its spring had $k = 20.0$ N/m. Predict its period and compare it with the one you measured there. It should be just under 1 s. How much mass would you have to *add* to the cart to double the period? It is more than you may think.
+2. When an 80 kg person gets into a 1200 kg car, the body of the car sinks by 1.2 cm. Find the spring constant of the suspension as a whole, and then the frequency at which the loaded car bounces. It should be a little over 1 Hz.
+3. A playground swing has ropes 2.50 m long. Predict its period. It should be just over 3 s. Does it change if a heavier child sits down? Does it change if the child stands up on the seat? Those two questions have different results.
+4. The tip of a tuning fork moves in simple harmonic motion at 440 Hz with an amplitude of 0.50 mm. Find its greatest speed, which should be between 1 and 2 m/s, and its greatest acceleration, which should be several hundred times $g$. How can something that moves half a millimeter have such an enormous acceleration?
+5. An oscillation loses 10 percent of its amplitude in every cycle. What fraction of its *energy* is left after one cycle? After how many full cycles has the energy fallen below half of its first value? It should take four.
+
+## Where to read more
+
+These notes are the reading for this unit. The companion lab, [Lab 5: Pendulum Period and Small-Angle Limits](../labs/unit-13.qmd), tests the pendulum formula against timings for different lengths, masses and release angles. If you worked through [Lab 3](../labs/unit-09.qmd), open its data again now. You can predict its period, its top speed and the shape of its energy graph from three numbers. For the circle behind the formulas, return to [Unit 7](unit-07.qmd).
+
+## Where this goes next
+
+Here one object oscillated alone. In [Unit 14](unit-14.qmd) we link many of them, so that each passes its motion on to the next. The result is a wave. Amplitude, frequency and resonance all come back, and so does the square root of a stiffness divided by a mass. What is new is that the pattern travels, even though nothing in it goes anywhere.

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 366" width="680" height="366" role="img" aria-labelledby="t d">
+<title id="t">The smaller of two predictions is the theoretical yield</title>
+<desc id="d">Three horizontal bars of titanium mass. If all the titanium chloride reacted, 126.2 g. If all the magnesium reacted, 147.7 g. Collected, 118.5 g, which is 93.9 percent of the smaller prediction.</desc>
+<rect x="0.5" y="0.5" width="679" height="365" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">The smaller of two predictions is the theoretical yield</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">500.0 g of TiCl<tspan dy="2.86" font-size="11">4</tspan><tspan dy="-2.86"> and 150.0 g of Mg, which react as TiCl</tspan><tspan dy="2.86" font-size="11">4</tspan><tspan dy="-2.86"> + 2 Mg → Ti + 2 MgCl</tspan><tspan dy="2.86" font-size="11">2</tspan></text>
+<line x1="206.0" y1="84.0" x2="206.0" y2="290.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="206.0" y1="290.0" x2="206.0" y2="295.0" stroke="#6b6862" stroke-width="1"/>
+<text x="206.0" y="309.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">0</text>
+<line x1="334.8" y1="84.0" x2="334.8" y2="290.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="334.8" y1="290.0" x2="334.8" y2="295.0" stroke="#6b6862" stroke-width="1"/>
+<text x="334.8" y="309.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">50</text>
+<line x1="463.6" y1="84.0" x2="463.6" y2="290.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="463.6" y1="290.0" x2="463.6" y2="295.0" stroke="#6b6862" stroke-width="1"/>
+<text x="463.6" y="309.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">100</text>
+<line x1="592.5" y1="84.0" x2="592.5" y2="290.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="592.5" y1="290.0" x2="592.5" y2="295.0" stroke="#6b6862" stroke-width="1"/>
+<text x="592.5" y="309.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">150</text>
+<line x1="206.0" y1="84.0" x2="206.0" y2="290.0" stroke="#6b6862" stroke-width="1.3"/>
+<text x="425.0" y="330.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">Titanium (g)</text>
+<text x="194.0" y="114.3" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="end">If all 500.0 g of</text>
+<text x="194.0" y="132.3" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="end">TiCl<tspan dy="2.97" font-size="11">4</tspan><tspan dy="-2.97"> reacted</tspan></text>
+<rect x="206.0" y="100.3" width="325.2" height="36.0" rx="0" fill="#cf8560" stroke="#9a4524" stroke-width="1.3"/>
+<text x="218.0" y="123.3" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" font-weight="bold">126.2 g, theoretical yield</text>
+<text x="194.0" y="183.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="end">If all 150.0 g of</text>
+<text x="194.0" y="201.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="end">Mg reacted</text>
+<rect x="206.0" y="169.0" width="380.5" height="36.0" rx="0" fill="#dedbd2" stroke="#57544d" stroke-width="1.3" stroke-dasharray="5 4"/>
+<text x="218.0" y="192.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" font-weight="bold">147.7 g, out of reach</text>
+<text x="194.0" y="251.7" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="end">Titanium actually</text>
+<text x="194.0" y="269.7" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="end">collected</text>
+<rect x="206.0" y="237.7" width="305.3" height="36.0" rx="0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1.3"/>
+<text x="218.0" y="260.7" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" font-weight="bold">118.5 g, actual yield</text>
+<line x1="531.2" y1="290.0" x2="531.2" y2="84.0" stroke="#9a4524" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="22.0" y="350.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" font-weight="bold">Percent yield = 118.5 g ÷ 126.2 g × 100% = 93.9%</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 404" width="680" height="404" role="img" aria-labelledby="t d">
+<title id="t">Compare Q with K to see which way the reaction will run</title>
+<desc id="d">Scale of Q with K = 4.0 marked. Mixture A, mostly reactants, Q 0.25, moves forward. Mixture B, Q 4.0, is at equilibrium. Mixture C, mostly products, Q 25, moves backward. All three end at K.</desc>
+<rect x="0.5" y="0.5" width="679" height="403" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Compare Q with K to see which way the reaction will run</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">CO + H<tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86">O ⇌ CO</tspan><tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86"> + H</tspan><tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86"> at 800 K, where </tspan><tspan font-style="italic">K</tspan> is 4.0</text>
+<rect x="60.0" y="163.0" width="331.2" height="18.0" rx="0" fill="#dce8f0"/>
+<rect x="391.2" y="163.0" width="228.8" height="18.0" rx="0" fill="#f8edd3"/>
+<rect x="60.0" y="163.0" width="560.0" height="18.0" rx="0" fill="none" stroke="#6b6862" stroke-width="1.2"/>
+<line x1="60.0" y1="181.0" x2="60.0" y2="187.0" stroke="#6b6862" stroke-width="1.1"/>
+<text x="60.0" y="202.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">0.01</text>
+<line x1="187.3" y1="181.0" x2="187.3" y2="187.0" stroke="#6b6862" stroke-width="1.1"/>
+<text x="187.3" y="202.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">0.1</text>
+<line x1="314.5" y1="181.0" x2="314.5" y2="187.0" stroke="#6b6862" stroke-width="1.1"/>
+<text x="314.5" y="202.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">1</text>
+<line x1="441.8" y1="181.0" x2="441.8" y2="187.0" stroke="#6b6862" stroke-width="1.1"/>
+<text x="441.8" y="202.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">10</text>
+<line x1="569.1" y1="181.0" x2="569.1" y2="187.0" stroke="#6b6862" stroke-width="1.1"/>
+<text x="569.1" y="202.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">100</text>
+<line x1="391.2" y1="110.0" x2="391.2" y2="181.0" stroke="#1c1b19" stroke-width="2.6"/>
+<text x="391.2" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#1c1b19" text-anchor="middle" font-weight="bold"><tspan font-style="italic">K</tspan> = 4.0</text>
+<text x="64.0" y="224.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d"><tspan font-style="italic">Q</tspan>, on a scale of powers of ten</text>
+<line x1="237.9" y1="144.0" x2="370.0" y2="144.0" stroke="#2a5d7b" stroke-width="4"/>
+<polygon points="381.2,144.0 367.2,150.4 367.2,137.6" fill="#2a5d7b"/>
+<text x="229.9" y="149.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2a5d7b" text-anchor="end" font-weight="bold"><tspan font-style="italic">Q</tspan> &lt; <tspan font-style="italic">K</tspan>: forward</text>
+<line x1="492.5" y1="144.0" x2="412.4" y2="144.0" stroke="#7d5a0e" stroke-width="4"/>
+<polygon points="401.2,144.0 415.2,137.6 415.2,150.4" fill="#7d5a0e"/>
+<text x="500.5" y="149.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#7d5a0e" font-weight="bold"><tspan font-style="italic">Q</tspan> &gt; <tspan font-style="italic">K</tspan>: back</text>
+<circle cx="237.9" cy="172.0" r="12.0" fill="#fdfdfc" stroke="#2a5d7b" stroke-width="2.2"/>
+<text x="237.9" y="177.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2a5d7b" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="391.2" cy="172.0" r="12.0" fill="#fdfdfc" stroke="#1c1b19" stroke-width="2.2"/>
+<text x="391.2" y="177.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="492.5" cy="172.0" r="12.0" fill="#fdfdfc" stroke="#7d5a0e" stroke-width="2.2"/>
+<text x="492.5" y="177.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#7d5a0e" text-anchor="middle" font-weight="bold">C</text>
+<rect x="34.0" y="244.0" width="196.0" height="136.0" rx="8" fill="#fdfdfc" stroke="#2a5d7b" stroke-width="1.4"/>
+<text x="48.0" y="267.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2a5d7b" font-weight="bold">Mixture A</text>
+<text x="216.0" y="267.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2a5d7b" text-anchor="end" font-weight="bold"><tspan font-style="italic">Q</tspan> = 0.25</text>
+<rect x="48.0" y="279.0" width="112.0" height="20.0" rx="0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1"/>
+<rect x="160.0" y="279.0" width="56.0" height="20.0" rx="0" fill="#d9b25a" stroke="#7d5a0e" stroke-width="1"/>
+<text x="48.0" y="319.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#2a5d7b">CO and H<tspan dy="2.97" font-size="11">2</tspan><tspan dy="-2.97">O: 0.040 M each</tspan></text>
+<text x="48.0" y="340.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#7d5a0e">CO<tspan dy="2.97" font-size="11">2</tspan><tspan dy="-2.97"> and H</tspan><tspan dy="2.97" font-size="11">2</tspan><tspan dy="-2.97">: 0.020 M each</tspan></text>
+<text x="48.0" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" font-weight="bold">makes more products</text>
+<rect x="250.0" y="244.0" width="196.0" height="136.0" rx="8" fill="#fdfdfc" stroke="#1c1b19" stroke-width="1.4"/>
+<text x="264.0" y="267.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" font-weight="bold">Mixture B</text>
+<text x="432.0" y="267.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="end" font-weight="bold"><tspan font-style="italic">Q</tspan> = 4.0</text>
+<rect x="264.0" y="279.0" width="56.0" height="20.0" rx="0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1"/>
+<rect x="320.0" y="279.0" width="112.0" height="20.0" rx="0" fill="#d9b25a" stroke="#7d5a0e" stroke-width="1"/>
+<text x="264.0" y="319.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#2a5d7b">CO and H<tspan dy="2.97" font-size="11">2</tspan><tspan dy="-2.97">O: 0.020 M each</tspan></text>
+<text x="264.0" y="340.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#7d5a0e">CO<tspan dy="2.97" font-size="11">2</tspan><tspan dy="-2.97"> and H</tspan><tspan dy="2.97" font-size="11">2</tspan><tspan dy="-2.97">: 0.040 M each</tspan></text>
+<text x="264.0" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" font-weight="bold">is at equilibrium</text>
+<rect x="466.0" y="244.0" width="196.0" height="136.0" rx="8" fill="#fdfdfc" stroke="#7d5a0e" stroke-width="1.4"/>
+<text x="480.0" y="267.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#7d5a0e" font-weight="bold">Mixture C</text>
+<text x="648.0" y="267.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#7d5a0e" text-anchor="end" font-weight="bold"><tspan font-style="italic">Q</tspan> = 25</text>
+<rect x="480.0" y="279.0" width="28.0" height="20.0" rx="0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1"/>
+<rect x="508.0" y="279.0" width="140.0" height="20.0" rx="0" fill="#d9b25a" stroke="#7d5a0e" stroke-width="1"/>
+<text x="480.0" y="319.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#2a5d7b">CO and H<tspan dy="2.97" font-size="11">2</tspan><tspan dy="-2.97">O: 0.010 M each</tspan></text>
+<text x="480.0" y="340.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#7d5a0e">CO<tspan dy="2.97" font-size="11">2</tspan><tspan dy="-2.97"> and H</tspan><tspan dy="2.97" font-size="11">2</tspan><tspan dy="-2.97">: 0.050 M each</tspan></text>
+<text x="480.0" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" font-weight="bold">makes more reactants</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 476" width="680" height="476" role="img" aria-labelledby="t d">
+  <title id="t">A book on a table: two separate third-law pairs</title>
+  <desc id="d">A book, the table top under it and Earth drawn apart from one another. The contact pair is the table pushing up on the book and the book pushing down on the table, 8.0 newtons each. The gravity pair is Earth pulling down on the book and the book pulling up on Earth, also 8.0 newtons each.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="475" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">A book on a table: two separate third-law pairs</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">The objects are drawn apart so that each arrow sits on the object it acts on</text>
+  <rect x="278" y="150" width="124" height="24" rx="3" fill="#ecebe7" stroke="#55524c" stroke-width="1.4"/>
+  <text x="340" y="167" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">book</text>
+  <rect x="228" y="268" width="224" height="14" rx="2" fill="#ecebe7" stroke="#55524c" stroke-width="1.4"/>
+  <line x1="244" y1="282" x2="244" y2="326" stroke="#55524c" stroke-width="4"/>
+  <line x1="436" y1="282" x2="436" y2="326" stroke="#55524c" stroke-width="4"/>
+  <text x="464" y="280" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">table</text>
+  <path d="M 150 452 Q 340 388 530 452" fill="#ecebe7" stroke="#55524c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="340" y="443" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">Earth</text>
+  <line x1="298" y1="150" x2="298" y2="100.8" stroke="#00876c" stroke-width="3.2"/>
+  <polygon points="298,92 302.3,102.13 293.7,102.13" fill="#00876c"/>
+  <line x1="298" y1="282" x2="298" y2="331.2" stroke="#00876c" stroke-width="3.2"/>
+  <polygon points="298,340 293.7,329.87 302.3,329.87" fill="#00876c"/>
+  <text x="284" y="106" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">table pushes book up, 8.0 N</text>
+  <text x="222" y="338" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">book pushes table down, 8.0 N</text>
+  <line x1="230" y1="334" x2="292" y2="334" stroke="#00876c" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <line x1="382" y1="174" x2="382" y2="223.2" stroke="#1f6fc4" stroke-width="3.2"/>
+  <polygon points="382,232 377.7,221.87 386.3,221.87" fill="#1f6fc4"/>
+  <line x1="382" y1="420" x2="382" y2="370.8" stroke="#1f6fc4" stroke-width="3.2"/>
+  <polygon points="382,362 386.3,372.13 377.7,372.13" fill="#1f6fc4"/>
+  <text x="396" y="222" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">Earth pulls book down, 8.0 N</text>
+  <text x="396" y="372" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">book pulls Earth up, 8.0 N</text>
+  <text x="36" y="212" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">contact pair</text>
+  <line x1="36" y1="220" x2="112" y2="220" stroke="#00876c" stroke-width="3"/>
+  <text x="546" y="320" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">gravity pair</text>
+  <line x1="546" y1="328" x2="622" y2="328" stroke="#1f6fc4" stroke-width="3"/>
+</svg>

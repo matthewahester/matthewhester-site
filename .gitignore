@@ -1,5 +1,7 @@
 /.quarto/
 /_site/
+/reference-courses/*/.quarto/
+/reference-courses/*/_site/
 **/*.quarto_ipynb
 .DS_Store
 Thumbs.db

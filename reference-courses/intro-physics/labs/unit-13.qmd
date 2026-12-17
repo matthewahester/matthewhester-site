@@ -1,0 +1,115 @@
+# Lab 5: Pendulum Period and Small-Angle Limits
+
+::: {.callout-note}
+This practice lab belongs to a synthetic demonstration course. An AI model wrote it. Its datasets were generated to behave like real stopwatch and light-sensor timings; no real pendulum was timed. The lab is ungraded practice: nothing from it is handed in.
+:::
+
+## What this lab is for
+
+The time a pendulum takes for one swing might depend on its length, on the mass of its bob, and on how far you pull it aside before you let go. Each of three data files changes one of these and holds the other two fixed. You will find out which of them matter, turn a curved graph into a straight line in order to measure $g$, and find the release angle at which the simple formula begins to go wrong.
+
+The lab goes with [Unit 13](../notes/unit-13.qmd). It practices these skills:
+
+- testing one quantity at a time;
+- reducing a timing error by timing many swings;
+- straightening a curve by plotting the square of the period;
+- finding a physical constant from a slope;
+- finding the limits of a formula by comparing it with data.
+
+Plan on about an hour, alone or with a partner.
+
+## Before you start: setup and tools
+
+You need a spreadsheet program that can open a CSV file, average a row, draw scatter plots and add a straight trend line.
+
+![A pendulum and the quantities that the three files change](../assets/figures/unit-13/lab-pendulum-setup.svg){fig-alt="A pendulum pulled aside. The length L runs from the pivot to the center of the bob, and the release angle is measured from the vertical. The files vary length, mass and release angle, one at a time."}
+
+Two definitions matter. The length is measured from the pivot to the *center* of the bob, not to its top. One full swing is out, across and back again, not just from one side to the other.
+
+Why were ten swings timed with the stopwatch and not one? A person starting and stopping a watch can easily be off by a tenth of a second. Spread over ten swings, that becomes a hundredth of a second for each. For the release-angle file this trick does not work. A wide swing shrinks as it goes, so ten swings would mix several different angles. There a light sensor timed the first full swing alone, to a thousandth of a second.
+
+For small swings, Unit 13 predicts $T = 2\pi\sqrt{L/g}$.
+
+Before you open any file, write down what you expect. If the length grows, will the period grow, shrink or stay the same? What about the mass, and the release angle?
+
+## Files you need for this lab
+
+- [pendulum_length.csv](../downloads/unit-13/pendulum_length.csv) holds seven lengths from 0.20 m to 1.20 m. The columns are the length in meters and three trials of the time for **ten** full swings, in seconds. The same bob was used throughout and released at 5°.
+- [pendulum_mass.csv](../downloads/unit-13/pendulum_mass.csv) holds five bobs from 50 g to 500 g, all on a pendulum 0.80 m long and released at 5°. The columns are the mass in grams and three trials of the time for **ten** full swings, in seconds.
+- [pendulum_angle.csv](../downloads/unit-13/pendulum_angle.csv) holds ten release angles from 5° to 90° for a pendulum 0.80 m long. The columns are the angle in degrees and three trials of the time for **one** full swing, in seconds, from the light sensor.
+
+## Watch it once: a worked demonstration
+
+The demonstration uses five masses hung from one spring. The method is the same as yours, but the physics is different, so none of it does your analysis for you.
+
+**Find each period.** Ten full cycles were timed for each mass, and the time was divided by ten.
+
+| Mass (kg) | Ten cycles (s) | Period (s) | Period squared (s²) |
+|---|---|---|---|
+| 0.100 | 7.05 | 0.705 | 0.497 |
+| 0.200 | 9.91 | 0.991 | 0.982 |
+| 0.300 | 12.20 | 1.220 | 1.488 |
+| 0.400 | 14.02 | 1.402 | 1.966 |
+| 0.500 | 15.73 | 1.573 | 2.474 |
+
+**Plot the period first.** The dots rise but bend over. From 0.100 kg to 0.400 kg the mass grows by a factor of four, and the period only doubles. That is how a square root behaves.
+
+**Square the period and plot again.** If $T = 2\pi\sqrt{m/k}$, then $T^2 = (4\pi^2/k)\,m$, which is a straight line through zero.
+
+![Period against mass, and period squared against mass](../assets/figures/unit-13/lab-demo-period-squared.svg){fig-alt="Demonstration readings. Left: period against mass is a curve that bends over. Right: period squared against mass is a straight line through zero with a slope of 4.94 s²/kg."}
+
+**Read the physics from the slope.** The trend line has a slope of 4.94 s²/kg and an intercept of zero. The slope stands for $4\pi^2/k$, so
+
+$$k = \frac{4\pi^2}{4.94} = 7.99\ \mathrm{N/m}.$$
+
+The spring was sold as 8.0 N/m.
+
+**Judge a small difference.** The 0.100 kg mass was then timed again with twice the amplitude, and the period came out as 0.704 s instead of 0.705 s. Is that a change? Repeated trials of the *same* setup differ from one another by several thousandths of a second. A difference of 0.001 s is smaller than that scatter, so it tells us nothing. Always compare a difference with the scatter of repeated trials before you believe it.
+
+## Your task, step by step
+
+1. Open `pendulum_length.csv`. For each length, average the three trials and divide by ten to get the period.
+2. Plot the period against the length. Does the graph rise in a straight line, or does it bend?
+3. Add a column for the period squared, plot it against the length, and add a straight trend line. Write down the slope with its unit, and the intercept.
+4. Find $g$ from the slope. Squaring the formula gives $T^2 = (4\pi^2/g)\,L$, so $g = 4\pi^2/\text{slope}$.
+
+### Checkpoint 1: does the length behave as predicted?
+
+- The periods should run from about 0.90 s at 0.20 m to about 2.20 s at 1.20 m.
+- The slope should lie between 3.95 and 4.10 s²/m, and the intercept should be within 0.03 s² of zero.
+- Your value of $g$ should be within about 1 percent of 9.80 m/s². If it is ten times too small, you squared the ten-swing times before dividing by ten. If it is a hundred times too small, you did not divide by ten at all.
+
+5. Open `pendulum_mass.csv`. Find the period for each mass in the same way and plot it against the mass, with the vertical axis starting at zero. Then compare the spread among the five periods with the spread among the three trials for a single mass.
+6. Open `pendulum_angle.csv` and average the three trials for each angle. These are times for *one* swing, so do not divide by ten.
+7. Calculate the period that the formula predicts for a length of 0.80 m. Divide each measured period by it, and plot this ratio against the release angle.
+
+### Checkpoint 2: what matters and what does not?
+
+- The five periods in the mass file should all lie within 0.01 s of one another, with no steady rise or fall.
+- The formula should predict 1.795 s for a length of 0.80 m.
+- The ratio should round to 1.00 for the smallest angles, be close to 1.02 at 30°, and be close to 1.18 at 90°.
+- If your ratios are near 0.1, you divided by ten in step 6.
+
+8. State the limits of the formula. At what release angle is it first wrong by 1 percent? By 5 percent? Read both from your graph of the ratio, between the measured angles if you need to.
+
+## What the numbers tell you
+
+Think about these questions before you read on.
+
+- The five averages in the mass file are not exactly equal. How can you still say that the mass does not matter?
+- Between 0.30 m and 0.60 m the length doubles. By what factor did the period grow? How long would a pendulum have to be to take 4.0 s for a full swing?
+- At large angles the measured period is longer than the formula says, never shorter. Why?
+
+The length matters, through its square root. The factor you found for doubling the length should be close to 1.41, and a swing of 4.0 s needs a pendulum almost 4 m long.
+
+The mass does not matter. The five averages differ by less than a hundredth of a second, which is no more than repeated trials of one bob differ from each other. A heavier bob is pulled harder and is harder to accelerate, in the same proportion.
+
+The release angle does matter, but so little at first that a stopwatch would never show it. At 10° the period is longer by only a few thousandths of a second. Galileo, who worked without such instruments, believed that the angle made no difference at all. The formula replaces $\sin\theta$ with $\theta$. For a wide swing the real force is weaker than that, and a weaker pull takes longer to bring the bob back.
+
+So is the formula wrong? It is better to ask how good it is, and for what purpose. Your limits in step 8 should be near 23° for 1 percent and near 50° for 5 percent. For a playground swing, a few percent is nothing. For a clock, even 5° matters. The period there is 0.05 percent longer than the formula's, and in a day that adds up to about 40 seconds. Every formula in this course has limits like these. Finding them is as much a part of physics as finding the formula.
+
+## What you will have at the end
+
+You will have two graphs of the length data, one curved and one straight, with a value of $g$; a graph that shows the mass making no difference; and a graph of the ratio against the release angle, with your two limits marked on it. Write three sentences to go with them: which quantities affect the period and how you can tell, what value of $g$ you found and how close it is, and up to what release angle you would trust the formula, and for what purpose.
+
+This is the last of the five labs. Look back at [Lab 1](../labs/unit-02.qmd), where you first found a physical quantity from the slope of a line. You have just done the same thing again, with one extra step that made the line straight.

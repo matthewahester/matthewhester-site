@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 450" width="680" height="450" role="img" aria-labelledby="t d">
+  <title id="t">A falling bucket turns a disk</title>
+  <desc id="d">Left, a 3.00 kilogram bucket hangs from a rope wound around a disk of mass 4.00 kilograms and radius 0.150 meters. Right, the bucket has a tension of 11.8 newtons up and its weight of 29.4 newtons down, and the disk has the same tension acting at its rim, 0.150 meters from the axis.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="449" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">A falling bucket turns a disk</text>
+  <text x="40" y="70" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">The scene</text>
+  <line x1="60" y1="92" x2="240" y2="92" stroke="#55524c" stroke-width="4"/>
+  <line x1="150" y1="92" x2="150" y2="186" stroke="#55524c" stroke-width="4"/>
+  <circle cx="150" cy="186" r="62" fill="#dce9f8" stroke="#1f6fc4" stroke-width="2"/>
+  <circle cx="150" cy="186" r="4.5" fill="#1c1b19"/>
+  <text x="150" y="214" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">4.00 kg</text>
+  <line x1="212" y1="186" x2="212" y2="320" stroke="#1c1b19" stroke-width="2.2"/>
+  <polygon points="186,322 238,322 232,366 192,366" fill="#d6ece7" stroke="#00876c" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="248" y="352" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">3.00 kg</text>
+  <line x1="256" y1="282" x2="256" y2="318" stroke="#c4571f" stroke-width="2.6"/>
+  <polygon points="256,326 252.09,316.79 259.91,316.79" fill="#c4571f"/>
+  <text x="266" y="300" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19"><tspan font-style="italic">a</tspan></text>
+  <polyline points="84.18,148 86.22,144.67 88.42,141.45 90.79,138.35 93.31,135.38 95.98,132.54 98.8,129.84 101.75,127.28 104.82,124.88 108.02,122.65 111.33,120.58 114.73,118.68 118.24,116.96 121.82,115.42 125.48,114.06 129.2,112.9 132.98,111.93 136.8,111.15" fill="none" stroke="#c4571f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="136.8,111.15 127.58,117.15 126.08,108.68" fill="#c4571f"/>
+  <text x="72" y="134" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" fill="#1c1b19"><tspan font-style="italic">α</tspan></text>
+  <text x="40" y="416" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">The rope links them: <tspan font-style="italic">a</tspan> = <tspan font-style="italic">Rα</tspan></text>
+  <line x1="350" y1="62" x2="350" y2="428" stroke="#e6e3dc" stroke-width="1.4" class="g"/>
+  <text x="372" y="70" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">Two diagrams, one tension</text>
+  <circle cx="470" cy="172" r="62" fill="#fdfcfa" stroke="#1f6fc4" stroke-width="2"/>
+  <circle cx="470" cy="172" r="4.5" fill="#1c1b19"/>
+  <line x1="470" y1="172" x2="532" y2="172" stroke="#55524c" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <text x="500" y="164" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#1c1b19">0.150 m</text>
+  <line x1="532" y1="172" x2="532" y2="200.83" stroke="#1c1b19" stroke-width="3.2"/>
+  <polygon points="532,209.63 527.7,199.51 536.3,199.51" fill="#1c1b19"/>
+  <text x="544" y="192" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">tension 11.8 N</text>
+  <text x="544" y="209" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">turns the disk</text>
+  <line x1="470" y1="316" x2="470" y2="287.17" stroke="#1c1b19" stroke-width="3.2"/>
+  <polygon points="470,278.37 474.3,288.49 465.7,288.49" fill="#1c1b19"/>
+  <line x1="470" y1="316" x2="470" y2="401.28" stroke="#1f6fc4" stroke-width="3.2"/>
+  <polygon points="470,410.08 465.7,399.95 474.3,399.95" fill="#1f6fc4"/>
+  <circle cx="470" cy="316" r="5.5" fill="#1c1b19"/>
+  <text x="482" y="294" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">tension 11.8 N</text>
+  <text x="482" y="392" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">weight 29.4 N</text>
+  <text x="456" y="320" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">bucket</text>
+</svg>

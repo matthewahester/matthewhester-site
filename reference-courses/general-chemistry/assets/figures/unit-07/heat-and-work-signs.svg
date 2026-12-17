@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 384" width="680" height="384" role="img" aria-labelledby="t d">
+<title id="t">Signs are always written from the system's point of view</title>
+<desc id="d">A box marked system with four arrows. Heat in, q positive, as in a cold pack. Heat out, q negative, as in a hot pack. Work done on the system, w positive, as in a bicycle pump. Work done by the system, w negative, as in an engine cylinder.</desc>
+<rect x="0.5" y="0.5" width="679" height="383" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Signs are always written from the system's point of view</text>
+<rect x="22.0" y="50.0" width="636.0" height="270.0" rx="8" fill="#f4f2ec" stroke="#d8d5cc" stroke-width="1.2"/>
+<text x="36.0" y="74.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d" font-weight="bold">surroundings</text>
+<rect x="240.0" y="118.0" width="200.0" height="134.0" rx="10" fill="#f8edd3" stroke="#7d5a0e" stroke-width="2"/>
+<text x="340.0" y="148.0" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1c1b19" text-anchor="middle" font-weight="bold">system</text>
+<text x="340.0" y="174.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">the part you</text>
+<text x="340.0" y="192.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">are studying</text>
+<text x="340.0" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#1c1b19" text-anchor="middle" font-weight="bold">Δ<tspan font-style="italic">E</tspan> = <tspan font-style="italic">q</tspan> + <tspan font-style="italic">w</tspan></text>
+<line x1="168.0" y1="148.0" x2="227.6" y2="148.0" stroke="#9a4524" stroke-width="4"/>
+<polygon points="238.0,148.0 225.0,154.0 225.0,142.0" fill="#9a4524"/>
+<text x="158.0" y="140.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#9a4524" text-anchor="end" font-weight="bold">heat in</text>
+<text x="158.0" y="158.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="end"><tspan font-style="italic">q</tspan> &gt; 0</text>
+<text x="158.0" y="176.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">cold pack</text>
+<line x1="238.0" y1="222.0" x2="178.4" y2="222.0" stroke="#2a5d7b" stroke-width="4"/>
+<polygon points="168.0,222.0 181.0,216.0 181.0,228.0" fill="#2a5d7b"/>
+<text x="158.0" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2a5d7b" text-anchor="end" font-weight="bold">heat out</text>
+<text x="158.0" y="232.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" text-anchor="end"><tspan font-style="italic">q</tspan> &lt; 0</text>
+<text x="158.0" y="250.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">hot pack</text>
+<line x1="512.0" y1="148.0" x2="452.4" y2="148.0" stroke="#9a4524" stroke-width="4"/>
+<polygon points="442.0,148.0 455.0,142.0 455.0,154.0" fill="#9a4524"/>
+<text x="522.0" y="140.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#9a4524" font-weight="bold">work on it</text>
+<text x="522.0" y="158.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19"><tspan font-style="italic">w</tspan> &gt; 0</text>
+<text x="522.0" y="176.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">bicycle pump</text>
+<line x1="442.0" y1="222.0" x2="501.6" y2="222.0" stroke="#2a5d7b" stroke-width="4"/>
+<polygon points="512.0,222.0 499.0,228.0 499.0,216.0" fill="#2a5d7b"/>
+<text x="522.0" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2a5d7b" font-weight="bold">work by it</text>
+<text x="522.0" y="232.0" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19"><tspan font-style="italic">w</tspan> &lt; 0</text>
+<text x="522.0" y="250.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">engine cylinder</text>
+<text x="340.0" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#9a4524" text-anchor="middle" font-weight="bold">Arrows in: the system gains energy.</text>
+<text x="340.0" y="304.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#2a5d7b" text-anchor="middle" font-weight="bold">Arrows out: the system loses energy.</text>
+<text x="22.0" y="346.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">The symbol Δ<tspan font-style="italic">E</tspan> is the change in the energy of the system. What the system loses, the surroundings</text>
+<text x="22.0" y="364.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">gain, so the total never changes.</text>
+</svg>

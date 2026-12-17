@@ -1,0 +1,23 @@
+# Schedule
+
+Spring 2027 runs from January 11 to April 30, 2027. Your section's meeting days and times are in its syllabus and in your course's learning management system.
+
+| Unit | Topic focus |
+|------|-------------|
+| [Matter, Measurement and Dimensional Analysis](notes/unit-01.qmd) | classification of matter, SI units, precision and accuracy, significant figures, unit conversions, density |
+| [Atoms, Ions, Nomenclature and Molar Mass](notes/unit-02.qmd) | atomic structure, isotopes and average atomic mass, organization of the periodic table, naming ionic and covalent compounds, the Avogadro constant, molar mass |
+| [Stoichiometry, Limiting Reactants and Yield](notes/unit-03.qmd) | balancing equations, mole ratios, mass-to-mass stoichiometry, limiting reactant, theoretical and percent yield, empirical and molecular formulas |
+| [Aqueous Solutions and Reaction Classes](notes/unit-04.qmd) | electrolytes, molarity, dilution, net ionic equations, precipitation rules, acid-base neutralization, oxidation numbers and redox reactions |
+| [Gas Laws and Gas Stoichiometry](notes/unit-05.qmd) | pressure units (atm, torr, kPa), Boyle's, Charles's and Avogadro's laws, the ideal gas law ($PV = nRT$), gas density, molar mass of a gas, gas stoichiometry |
+| [Gas Mixtures, Kinetic Molecular Theory and Real Gases](notes/unit-06.qmd) | Dalton's law of partial pressures, collecting a gas over water, Maxwell-Boltzmann speed distributions, effusion and diffusion, deviations from ideal behavior |
+| [Energy, Heat and Coffee-Cup Calorimetry](notes/unit-07.qmd) | system and surroundings, heat and work, specific heat capacity, constant-pressure calorimetry, reading calorimetry cooling curves |
+| [Reaction Enthalpy and Hess's Law](notes/unit-08.qmd) | enthalpy of reaction ($\Delta H_{\text{rxn}}$), thermochemical stoichiometry, Hess's law, standard enthalpies of formation, bond-energy estimates |
+| [Quantum Model and Electronic Structure](notes/unit-09.qmd) | electromagnetic spectrum, quantized energy, limits of the Bohr model, orbitals and quantum numbers, the Pauli principle and Hund's rule, electron configurations |
+| [Periodic Trends and Chemical Bonding](notes/unit-10.qmd) | effective nuclear charge, atomic and ionic radii, ionization energy, electronegativity, ionic and covalent bonding, Lewis structures, formal charge, resonance |
+| [Molecular Geometry and Intermolecular Forces](notes/unit-11.qmd) | VSEPR shapes and bond angles, bond polarity and molecular polarity, dispersion forces, dipole-dipole forces and hydrogen bonding, effects on boiling point and solubility |
+| [Chemical Kinetics and Catalysis](notes/unit-12.qmd) | reaction rates, differential and integrated rate laws (zero, first and second order), half-life, collision theory, activation energy ($E_a$), reaction mechanisms, catalysis |
+| [Dynamic Chemical Equilibrium and ICE Tables](notes/unit-13.qmd) | forward and reverse rates at equilibrium, the equilibrium constants $K_c$ and $K_p$, the reaction quotient $Q$ compared with $K$, ICE-table equilibrium calculations |
+| [Le Chatelier Perturbations and Acid-Base Equilibria](notes/unit-14.qmd) | concentration, volume or pressure, and temperature disturbances, separating real equilibrium shifts from catalyst rate effects, Brønsted-Lowry acids and bases, pH and $K_a$ |
+| [Review and Cross-Unit Quantitative Synthesis](notes/unit-15.qmd) | integrated problem solving linking stoichiometry, gases, thermochemistry, structure, kinetics and equilibrium |
+
+The LMS remains authoritative for section logistics and graded details.

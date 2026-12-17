@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 436" width="680" height="436" role="img" aria-labelledby="t d">
+<title id="t">A catalyst changes the waiting time, not the result</title>
+<desc id="d">Percent of CO converted against time. With a catalyst the curve reaches 67% within about 10 minutes. Without one it climbs slowly and reaches the same 67% after about an hour. Both level off on the same line.</desc>
+<rect x="0.5" y="0.5" width="679" height="435" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">A catalyst changes the waiting time, not the result</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">CO + H<tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86">O ⇌ CO</tspan><tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86"> + H</tspan><tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86"> at 800 K, from equal amounts of CO and H</tspan><tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86">O</tspan></text>
+<line x1="84.0" y1="84.0" x2="84.0" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="84.0" y1="350.0" x2="84.0" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="84.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">0</text>
+<line x1="164.6" y1="84.0" x2="164.6" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="164.6" y1="350.0" x2="164.6" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="164.6" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">10</text>
+<line x1="245.1" y1="84.0" x2="245.1" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="245.1" y1="350.0" x2="245.1" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="245.1" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">20</text>
+<line x1="325.7" y1="84.0" x2="325.7" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="325.7" y1="350.0" x2="325.7" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="325.7" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">30</text>
+<line x1="406.3" y1="84.0" x2="406.3" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="406.3" y1="350.0" x2="406.3" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="406.3" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">40</text>
+<line x1="486.9" y1="84.0" x2="486.9" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="486.9" y1="350.0" x2="486.9" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="486.9" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">50</text>
+<line x1="567.4" y1="84.0" x2="567.4" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="567.4" y1="350.0" x2="567.4" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="567.4" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">60</text>
+<line x1="648.0" y1="84.0" x2="648.0" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="648.0" y1="350.0" x2="648.0" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="648.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">70</text>
+<line x1="84.0" y1="350.0" x2="648.0" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="350.0" x2="84.0" y2="350.0" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="354.6" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0</text>
+<line x1="84.0" y1="287.4" x2="648.0" y2="287.4" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="287.4" x2="84.0" y2="287.4" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="292.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">20</text>
+<line x1="84.0" y1="224.8" x2="648.0" y2="224.8" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="224.8" x2="84.0" y2="224.8" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="229.4" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">40</text>
+<line x1="84.0" y1="162.2" x2="648.0" y2="162.2" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="162.2" x2="84.0" y2="162.2" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="166.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">60</text>
+<line x1="84.0" y1="99.6" x2="648.0" y2="99.6" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="99.6" x2="84.0" y2="99.6" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="104.2" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">80</text>
+<line x1="84.0" y1="350.0" x2="648.0" y2="350.0" stroke="#6b6862" stroke-width="1.3"/>
+<line x1="84.0" y1="84.0" x2="84.0" y2="350.0" stroke="#6b6862" stroke-width="1.3"/>
+<text x="366.0" y="390.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">Time (minutes)</text>
+<text x="51.5" y="217.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 51.5 217.0)">CO converted (%)</text>
+<line x1="84.0" y1="141.3" x2="648.0" y2="141.3" stroke="#1c1b19" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polyline points="84.0,350.0 90.3,337.9 96.5,326.5 102.8,315.7 109.1,305.6 115.3,296.0 121.6,287.0 127.9,278.6 134.1,270.6 140.4,263.1 146.7,256.0 152.9,249.4 159.2,243.1 165.5,237.2 171.7,231.6 178.0,226.4 184.3,221.4 190.5,216.8 196.8,212.4 203.1,208.2 209.3,204.4 215.6,200.7 221.9,197.2 228.1,194.0 234.4,190.9 240.7,188.0 246.9,185.3 253.2,182.8 259.5,180.4 265.7,178.1 272.0,175.9 278.3,173.9 284.5,172.0 290.8,170.3 297.1,168.6 303.3,167.0 309.6,165.5 315.9,164.1 322.1,162.8 328.4,161.5 334.7,160.3 340.9,159.2 347.2,158.2 353.5,157.2 359.7,156.3 366.0,155.4 372.3,154.6 378.5,153.8 384.8,153.1 391.1,152.4 397.3,151.7 403.6,151.1 409.9,150.6 416.1,150.0 422.4,149.5 428.7,149.0 434.9,148.6 441.2,148.2 447.5,147.8 453.7,147.4 460.0,147.0 466.3,146.7 472.5,146.4 478.8,146.1 485.1,145.8 491.3,145.5 497.6,145.3 503.9,145.1 510.1,144.8 516.4,144.6 522.7,144.4 528.9,144.3 535.2,144.1 541.5,143.9 547.7,143.8 554.0,143.6 560.3,143.5 566.5,143.4 572.8,143.2 579.1,143.1 585.3,143.0 591.6,142.9 597.9,142.8 604.1,142.7 610.4,142.6 616.7,142.6 622.9,142.5 629.2,142.4 635.5,142.3 641.7,142.3 648.0,142.2" fill="none" stroke="#9a4524" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="84.0,350.0 86.8,316.5 89.6,288.4 92.5,264.7 95.3,244.9 98.1,228.3 100.9,214.3 103.7,202.6 106.6,192.7 109.4,184.5 112.2,177.5 115.0,171.7 117.8,166.8 120.7,162.7 123.5,159.3 126.3,156.4 129.1,154.0 131.9,151.9 134.8,150.2 137.6,148.8 140.4,147.6 143.2,146.6 146.0,145.7 148.9,145.0 151.7,144.4 154.5,143.9 157.3,143.5 160.1,143.1 163.0,142.8 165.8,142.6 168.6,142.4 171.4,142.2 174.2,142.0 177.1,141.9 179.9,141.8 182.7,141.7 185.5,141.7 188.3,141.6 191.2,141.5 194.0,141.5 196.8,141.5 199.6,141.4 202.4,141.4 205.3,141.4 208.1,141.4 210.9,141.3 213.7,141.3 216.5,141.3 219.4,141.3 222.2,141.3 225.0,141.3 227.8,141.3 230.6,141.3 233.5,141.3 236.3,141.3 239.1,141.3 241.9,141.3 244.7,141.3 247.6,141.3 250.4,141.3 253.2,141.3 256.0,141.3 258.8,141.3 261.7,141.3 264.5,141.3 267.3,141.3 270.1,141.3 272.9,141.3 275.8,141.3 278.6,141.3 281.4,141.3 284.2,141.3 287.0,141.3 289.9,141.3 292.7,141.3 295.5,141.3 298.3,141.3 301.1,141.3 304.0,141.3 306.8,141.3 309.6,141.3 312.4,141.3 315.2,141.3 318.1,141.3 320.9,141.3 323.7,141.3 326.5,141.3 329.3,141.3 332.2,141.3 335.0,141.3 337.8,141.3 340.6,141.3 343.4,141.3 346.3,141.3 349.1,141.3 351.9,141.3 354.7,141.3 357.5,141.3 360.4,141.3 363.2,141.3 366.0,141.3 368.8,141.3 371.6,141.3 374.5,141.3 377.3,141.3 380.1,141.3 382.9,141.3 385.7,141.3 388.6,141.3 391.4,141.3 394.2,141.3 397.0,141.3 399.8,141.3 402.7,141.3 405.5,141.3 408.3,141.3 411.1,141.3 413.9,141.3 416.8,141.3 419.6,141.3 422.4,141.3 425.2,141.3 428.0,141.3 430.9,141.3 433.7,141.3 436.5,141.3 439.3,141.3 442.1,141.3 445.0,141.3 447.8,141.3 450.6,141.3 453.4,141.3 456.2,141.3 459.1,141.3 461.9,141.3 464.7,141.3 467.5,141.3 470.3,141.3 473.2,141.3 476.0,141.3 478.8,141.3 481.6,141.3 484.4,141.3 487.3,141.3 490.1,141.3 492.9,141.3 495.7,141.3 498.5,141.3 501.4,141.3 504.2,141.3 507.0,141.3 509.8,141.3 512.6,141.3 515.5,141.3 518.3,141.3 521.1,141.3 523.9,141.3 526.7,141.3 529.6,141.3 532.4,141.3 535.2,141.3 538.0,141.3 540.8,141.3 543.7,141.3 546.5,141.3 549.3,141.3 552.1,141.3 554.9,141.3 557.8,141.3 560.6,141.3 563.4,141.3 566.2,141.3 569.0,141.3 571.9,141.3 574.7,141.3 577.5,141.3 580.3,141.3 583.1,141.3 586.0,141.3 588.8,141.3 591.6,141.3 594.4,141.3 597.2,141.3 600.1,141.3 602.9,141.3 605.7,141.3 608.5,141.3 611.3,141.3 614.2,141.3 617.0,141.3 619.8,141.3 622.6,141.3 625.4,141.3 628.3,141.3 631.1,141.3 633.9,141.3 636.7,141.3 639.5,141.3 642.4,141.3 645.2,141.3 648.0,141.3" fill="none" stroke="#2a5d7b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="92.1" y="131.3" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c1b19" font-weight="bold">equilibrium: 67%, set by <tspan font-style="italic">K</tspan> and the starting amounts</text>
+<text x="156.5" y="170.1" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2a5d7b" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">with a catalyst</text>
+<text x="257.2" y="215.4" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#9a4524" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">without a catalyst</text>
+<text x="349.9" y="281.2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">Both directions speed up by the same factor,</text>
+<text x="349.9" y="299.2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">so neither side gains.</text>
+<text x="22.0" y="424.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">The times are invented for illustration. The final level is calculated from <tspan font-style="italic">K</tspan> = 4.0.</text>
+</svg>

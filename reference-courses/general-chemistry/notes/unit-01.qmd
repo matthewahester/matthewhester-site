@@ -1,0 +1,269 @@
+# Unit 1: Matter, Measurement and Dimensional Analysis
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The people, samples and readings in them are invented for teaching. Densities, conversion factors and other constants are ordinary reference values, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+A monitoring team stands on a bridge over a small stream. One person times how fast the water moves, another fills a bottle for the lab, and a week later their report says that the stream carries about 130 kilograms of nitrate past the bridge every day. Nobody weighed 130 kilograms of anything. The figure was built from a few small readings: a width, a depth, a speed, and a lab result of 4.5 milligrams of nitrate in each liter.
+
+How do a stopwatch and a bottle turn into kilograms per day, and how far should you trust the result? This unit answers both parts. It starts with the kinds of matter there are, so that "nitrate in water" means something definite. It then looks at what a measured number says and does not say, and it finishes with a way of calculating in which the units themselves tell you whether the problem is set up correctly.
+
+### Why a chemistry course starts with measuring
+
+Chemistry explains things you can see and weigh by way of particles you cannot. The bridge between the two is always a measurement: a mass, a volume, a temperature, a time. Every later unit leans on this one. When you work out how much product a reaction can make in [Unit 3](unit-03.qmd), how much heat it gives off in [Unit 7](unit-07.qmd) or how fast it runs in [Unit 12](unit-12.qmd), the chemistry will be new but the arithmetic will be the arithmetic of this unit. Students who get stuck later are often stuck on units and digits rather than on chemistry, so it pays to make these habits automatic now.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- classify a sample as an element, a compound, a homogeneous mixture or a heterogeneous mixture, and say what evidence supports the choice;
+- tell a physical change from a chemical change;
+- use SI units and their prefixes, and move between them;
+- read an instrument to the right number of digits and carry significant figures through a calculation;
+- judge a set of repeated measurements for precision and for accuracy, separately;
+- set up a conversion, including one with squared or cubed units, so that every unit cancels except the one you want;
+- use density to go between mass and volume, and to help identify a substance.
+
+## Words we will use carefully
+
+- **Pure substance.** Matter with one fixed composition and one set of properties. Elements and compounds are the two kinds.
+- **Element.** A pure substance that no chemical change can break into simpler substances, such as copper or oxygen.
+- **Compound.** A pure substance made of two or more elements bonded in a fixed ratio, such as water.
+- **Mixture.** Two or more substances together, each keeping its own identity. A *homogeneous* mixture, also called a solution, is uniform down to the scale of its particles. A *heterogeneous* mixture is not.
+- **Precision.** How closely repeated measurements agree with one another.
+- **Accuracy.** How closely a measurement, or the mean of several, agrees with the accepted value.
+- **Significant figures.** The digits in a measured number that carry information: all those read with certainty, plus one that is estimated.
+- **Conversion factor.** A fraction equal to 1, because its top and its bottom are the same amount in different units.
+- **Density, $d$.** The mass of a sample divided by its volume, $d = m/V$.
+
+## What matter is made of
+
+### Pure substances and mixtures
+
+Matter is anything that has mass and takes up space. That covers everything from stream water to the bridge above it, so chemists sort it with two questions. Can a physical change separate the sample into different substances? If it can, the sample is a mixture. If it cannot, the sample is a pure substance, and the second question is whether a chemical change can break it into something simpler.
+
+![A decision map for classifying matter, with a particle picture of each class](../assets/figures/unit-01/matter-classification.svg){fig-alt="Decision map. If physical changes can separate a sample it is a mixture, heterogeneous or homogeneous by whether its makeup is uniform. If not, it is a pure substance: a compound if chemical change breaks it down, otherwise an element."}
+
+Follow the stream water through the map. Filtering it leaves mud and bits of leaf on the paper, so the sample as collected is a mixture, and because the mud is not spread evenly it is a heterogeneous one. The clear water that runs through looks pure, but boiling it dry leaves a white film of dissolved minerals. It was still a mixture, only this time a uniform one. Catch the steam and cool it, and you have water itself, which no amount of further boiling or filtering will split. An electric current will split it: water turns into hydrogen gas and oxygen gas, always about eight grams of oxygen for each gram of hydrogen. A fixed ratio like that is the mark of a compound. The hydrogen and the oxygen cannot be broken down by any chemical change, so they are elements.
+
+Uniform does not mean pure. Air, vinegar and brass are the same throughout, yet each is a mixture whose makeup can vary from sample to sample. What marks a pure substance is a fixed composition and, with it, a fixed set of properties such as a sharp melting temperature.
+
+### Physical and chemical changes
+
+A physical property can be observed without turning the substance into something else: color, hardness, density, melting temperature, the ability to dissolve. A chemical property describes how a substance turns into others: iron rusts, propane burns, milk sours. Changes divide the same way. Melting ice is a physical change, since the particles are water molecules before and after. Rusting is a chemical change, because the iron atoms end up bonded to oxygen in a new substance with new properties.
+
+Clues to a chemical change include a gas given off, a change of color, a solid that appears when two clear liquids mix, and heat released or absorbed. They are clues rather than proof. Boiling water gives off bubbles, and some salts chill a beaker of water as they dissolve, yet neither makes a new substance. The deciding question is always whether the substances at the end are the ones you started with.
+
+## What a measured number says
+
+### SI units and prefixes
+
+A measurement is a number times a unit, and without the unit it says nothing. Scientists share the International System of Units, or SI. These are the base units you will meet most often:
+
+| Quantity | Unit | Symbol |
+|---|---|---|
+| length | meter | m |
+| mass | kilogram | kg |
+| time | second | s |
+| temperature | kelvin | K |
+| amount of substance | mole | mol |
+
+The mole counts particles, and it is the subject of [Unit 2](unit-02.qmd). Prefixes scale a unit by a power of ten so that the number in front stays easy to read:
+
+| Prefix | Symbol | Factor | Example |
+|---|---|---|---|
+| kilo | k | 10^3^ | 1 kg = 1000 g |
+| centi | c | 10^−2^ | 1 cm = 0.01 m |
+| milli | m | 10^−3^ | 1 mL = 0.001 L |
+| micro | µ | 10^−6^ | 1 µm = 0.000001 m |
+| nano | n | 10^−9^ | 1 nm = 10^−9^ m |
+
+Volume is built from length. A cube 10 cm on a side holds 1000 cm^3^, which is one liter, so 1 mL and 1 cm^3^ are the same volume. Temperatures in this course are read in degrees Celsius and usually calculated in kelvins:
+
+$$T(\mathrm{K}) = T({}^\circ\mathrm{C}) + 273.15.$$
+
+Body temperature, 37 °C, is 310 K. One kelvin and one Celsius degree are the same size, so a temperature *difference* has the same number on both scales.
+
+### Every reading ends in one estimated digit
+
+Read any scale the same way: write down every digit the marks fix, then estimate one more between the marks.
+
+![The same strip read on two rulers: certain digits plus one estimated digit](../assets/figures/unit-01/two-rulers.svg){fig-alt="A metal strip on two rulers. With centimeter marks the end lies between 4 and 5, read 4.7 cm: one certain digit, one estimated. With millimeter marks a magnified view shows it between 4.7 and 4.8, read 4.73 cm."}
+
+The figure measures one metal strip twice. On the first ruler the marks are a centimeter apart. The end of the strip is certainly past 4 and certainly short of 5, and it looks about seven tenths of the way across, so the reading is 4.7 cm. On the second ruler the marks are a millimeter apart. They fix 4.7, and the eye supplies the last digit, giving 4.73 cm. Neither reading is wrong. The second one says more, and the extra digit is how it says so.
+
+All the digits in such a reading, the certain ones and the estimated one, are its significant figures: two in 4.7 cm, three in 4.73 cm. On a digital display the last digit shown plays the part of the estimated one. Zeros need some care. They count when they were measured, and they do not count when they only hold the decimal place:
+
+- zeros between other digits count, so 4.07 g has three significant figures;
+- zeros at the end, after a decimal point, count, so 25.0 mL has three;
+- zeros in front do not count, so 0.0045 g has two;
+- zeros at the end with no decimal point are unclear, so 1300 mL might have two, three or four. Scientific notation settles it: 1.3 × 10^3^ mL has two.
+
+Counted things and defined relationships are exact. There are exactly 12 eggs in a dozen and exactly 1000 g in a kilogram, so numbers like these never limit a result.
+
+### Precision and accuracy
+
+A single reading cannot tell you how good it is. Repeated readings tell you half of what you want to know.
+
+![Four sets of density readings compared with the accepted value for aluminum](../assets/figures/unit-01/accuracy-precision.svg){fig-alt="Dot plot of density readings against the accepted 2.70. Ana: tight, mean 2.70. Ben: tight, mean 2.85. Cal: scattered 2.56 to 2.81, mean 2.70. Dee: scattered 2.48 to 2.63, mean 2.54."}
+
+Four students measured the density of the same aluminum block, whose accepted value is 2.70 g/cm^3^. Ana and Ben are equally precise: each one's readings span only 0.02 g/cm^3^. But Ben's cluster sits around 2.85, and repeating the work a hundred times would not help him, because something pushes every one of his readings the same way. Perhaps his balance was not set to zero. That is a *systematic* error. Cal's readings scatter widely in both directions, which is *random* error, yet their mean lands on the accepted value. Dee has both troubles.
+
+The practical lesson is that repeating a measurement shows you its precision but not its accuracy. To check accuracy you need something from outside the data: a standard of known value, a second method, or an instrument that has been calibrated. Cal's case carries a warning too. With only four scattered readings, a mean that falls exactly on target owes a good deal to luck, and the next four could easily average 2.62.
+
+### Significant figures in a calculation
+
+A calculator knows nothing about your ruler. It is up to you to report no more than the measurements support, and two rules cover most cases.
+
+For multiplication and division, the result keeps as many significant figures as the input that has the fewest. A rectangle 6.38 cm by 2.0 cm has an area of 12.76 cm^2^ on the display and 13 cm^2^ on the page, because 2.0 has two figures.
+
+For addition and subtraction, what matters is decimal places. A sum is only as good as its most coarsely known term:
+
+$$25.4\ \mathrm{g} + 3.276\ \mathrm{g} + 0.52\ \mathrm{g} = 29.196\ \mathrm{g}, \quad \text{reported as } 29.2\ \mathrm{g},$$
+
+because the first mass is known only to the nearest tenth of a gram.
+
+When a calculation has several steps, keep all the digits in your calculator and round once, at the end. Rounding at every step lets small losses pile up. For the same reason, these notes show intermediate values with a digit or two more than they deserve.
+
+## Letting the units do the work
+
+### One chain, every unit accounted for
+
+Multiplying by 1 changes nothing. Since 1 inch is exactly 2.54 cm, the fraction (2.54 cm)/(1 in) equals 1, and so does its inverse. *Dimensional analysis* is the habit of multiplying by such fractions, chosen so that every unit you do not want appears once on top and once underneath, and cancels. Here is a highway speed of 55 miles per hour in meters per second:
+
+$$\frac{55\ \mathrm{mi}}{1\ \mathrm{h}} \times \frac{1609.3\ \mathrm{m}}{1\ \mathrm{mi}} \times \frac{1\ \mathrm{h}}{3600\ \mathrm{s}} = 25\ \mathrm{m/s}.$$
+
+Miles cancel miles and hours cancel hours. The method also catches mistakes. Write the last fraction upside down and the units come out as meters times seconds per hour squared, and no speed is measured in those. A wrong setup usually announces itself in the units before you touch the calculator.
+
+Squared and cubed units need one more thought: the whole conversion factor is raised to the power, number and unit together. One foot is 30.48 cm, so one cubic foot is
+
+$$(30.48\ \mathrm{cm})^3 = 30.48^3\ \mathrm{cm^3} = 28{,}317\ \mathrm{cm^3},$$
+
+and not 30.48 cm^3^. Forgetting to cube the number is the most common slip in volume conversions, and here it would make the result about 930 times too small.
+
+### Density links mass and volume
+
+The density of a pure substance at a given temperature is the same for a drop and for a tankful. Density is usually quoted in g/cm^3^ or g/mL for solids and liquids, which are the same unit under two names, and in g/L for gases.
+
+![Mass against volume for three liquids, with an unlabeled sample that falls on the glycerol line](../assets/figures/unit-01/density-lines.svg){fig-alt="Mass against volume, 0 to 50 mL: ethanol, water and glycerol points lie on straight lines from zero with slopes 0.789, 0.998 and 1.261 g/mL. An unlabeled sample at 25.0 mL and 31.5 g lies on the glycerol line."}
+
+Plot mass against volume for several samples of one liquid and the readings fall along a straight line through zero: twice the volume has twice the mass. The slope of that line is the density. The unlabeled sample in the figure has a mass of 31.5 g in 25.0 mL, so
+
+$$d = \frac{31.5\ \mathrm{g}}{25.0\ \mathrm{mL}} = 1.26\ \mathrm{g/mL},$$
+
+which puts it on the glycerol line. Be careful about what that shows. The sample is certainly not water or ethanol, but a strong sugar syrup could have the same density as glycerol. A density rules candidates out with confidence. Ruling one in takes a second property.
+
+Density is also a conversion factor. For ethanol, 0.789 g and 1 mL describe the same sample, so 250. g of ethanol fills
+
+$$250.\ \mathrm{g} \times \frac{1\ \mathrm{mL}}{0.789\ \mathrm{g}} = 317\ \mathrm{mL}.$$
+
+Most substances expand a little when they warm, so a density belongs to a stated temperature. The values in the figure are for 20 °C.
+
+## Worked example: how much nitrate does the stream carry?
+
+The team on the bridge finds that 12.0 cubic feet of water pass each second. The lab reports 4.5 mg of nitrate per liter. How many kilograms of nitrate pass in one day?
+
+**Step 1: write down what you have and what you want.** You have 12.0 ft^3^/s and 4.5 mg/L, and you want kg/day. The two given quantities meet in the volume of water, one in cubic feet and the other in liters. So the plan is to turn cubic feet into liters, liters into milligrams of nitrate, milligrams into kilograms, and seconds into days.
+
+**Step 2: turn the flow into liters per second.**
+
+$$\frac{12.0\ \mathrm{ft^3}}{1\ \mathrm{s}} \times \frac{28{,}317\ \mathrm{cm^3}}{1\ \mathrm{ft^3}} \times \frac{1\ \mathrm{L}}{1000\ \mathrm{cm^3}} = 339.8\ \mathrm{L/s}.$$
+
+**Step 3: bring in the lab result.** A concentration is itself a conversion factor, from liters of water to milligrams of nitrate:
+
+$$\frac{339.8\ \mathrm{L}}{1\ \mathrm{s}} \times \frac{4.5\ \mathrm{mg}}{1\ \mathrm{L}} = 1529\ \mathrm{mg/s}.$$
+
+**Step 4: change milligrams to kilograms and seconds to days.**
+
+$$\frac{1529\ \mathrm{mg}}{1\ \mathrm{s}} \times \frac{1\ \mathrm{kg}}{10^6\ \mathrm{mg}} \times \frac{86{,}400\ \mathrm{s}}{1\ \mathrm{day}} = 132\ \mathrm{kg/day}.$$
+
+**Step 5: round.** The flow has three significant figures, the lab result has two, and the conversion factors are exact or known far better than the data. The report should say 1.3 × 10^2^ kg per day.
+
+![The nitrate calculation as a chain of conversion factors](../assets/figures/unit-01/nitrate-chain.svg){fig-alt="Chain of fractions: 12.0 cubic feet per second, to cubic centimeters, to liters (339.8 L/s), times 4.5 mg/L (1529 mg/s), times kilograms per million milligrams, times 86,400 s per day, giving 132 kg per day."}
+
+The figure sets the whole calculation out as one chain. Each color marks a pair of units that cancel, and the two that survive, kilograms on top and days underneath, are the two the question asked for.
+
+**Checking the result.** Try it with round numbers. Twelve cubic feet is roughly 340 L, which holds about 1.5 g of nitrate. A day has a little under 10^5^ seconds, so the daily load should be somewhat under 150 kg, in line with 132. Notice also what limits the report. Timing the stream more carefully would not improve it at all, because the flow is already the better-known number. A finer nitrate test would.
+
+## Worked example: which metal is it?
+
+A student finds a metal ring in a drawer of spare parts. Its mass is 48.62 g. Lowered into a graduated cylinder holding 25.0 mL of water, it raises the level to 30.7 mL. What is its density, and what might it be made of?
+
+**Step 1: find the volume from the water it pushes aside.**
+
+$$V = 30.7\ \mathrm{mL} - 25.0\ \mathrm{mL} = 5.7\ \mathrm{mL}.$$
+
+Each reading is good to a tenth of a milliliter, so the difference is too. Two readings of three figures have left a volume of only two.
+
+**Step 2: divide.**
+
+$$d = \frac{48.62\ \mathrm{g}}{5.7\ \mathrm{mL}} = 8.5\ \mathrm{g/mL} = 8.5\ \mathrm{g/cm^3}.$$
+
+**Step 3: compare with reference values.**
+
+| Metal | Density at 20 °C (g/cm^3^) |
+|---|---|
+| aluminum | 2.70 |
+| zinc | 7.14 |
+| iron | 7.87 |
+| brass, 70% copper and 30% zinc | 8.53 |
+| nickel | 8.91 |
+| copper | 8.96 |
+| lead | 11.3 |
+
+**Step 4: decide what the data support.** Either reading of the water level could be off by about 0.05 mL, so the volume could be off by 0.1 mL. With 5.6 mL the density would be 8.7 g/cm^3^, and with 5.8 mL it would be 8.4 g/cm^3^. That range rules out aluminum, zinc, iron and lead, and it makes nickel and copper unlikely. Brass fits.
+
+**Checking the result.** The four-figure mass did not rescue the two-figure volume. If the student wants to be surer, a better balance would be wasted money. The volume is the weak link, and a larger piece of the metal, or a narrower cylinder with finer marks, would supply a third figure. Color helps as well. Brass is yellow, nickel is silvery and copper is reddish, which is a second property at no extra cost.
+
+### The same reasoning in a new setting: how thick is a film of oil?
+
+In the 1770s Benjamin Franklin poured about a teaspoon of oil onto a pond in London and watched it smooth the ripples over roughly half an acre. Two rough quantities from that report are enough to estimate something he had no way to see.
+
+Oil that spreads freely on water keeps spreading until the film is as thin as it can be. The film is a very flat box, so its volume is its area times its thickness, and the thickness is the volume divided by the area. A teaspoon is about 5 mL:
+
+$$5\ \mathrm{mL} \times \frac{1\ \mathrm{cm^3}}{1\ \mathrm{mL}} \times \left(\frac{1\ \mathrm{m}}{100\ \mathrm{cm}}\right)^3 = 5 \times 10^{-6}\ \mathrm{m^3}.$$
+
+An acre is 4047 m^2^, so half an acre is about 2 × 10^3^ m^2^, and
+
+$$\text{thickness} = \frac{5 \times 10^{-6}\ \mathrm{m^3}}{2 \times 10^{3}\ \mathrm{m^2}} = 2.5 \times 10^{-9}\ \mathrm{m},$$
+
+or 2 to 3 nanometers.
+
+This is the metal ring in different clothes. A quantity that cannot be measured directly, a volume there and a thickness here, is found from two that can, and the units confirm the setup, since cubic meters divided by square meters leave meters. The inputs were rough, so only the size of the result means anything. But that size is telling. A molecule of olive oil is about two nanometers long, so the film on the pond was about one molecule thick. A measurement of the stopwatch-and-bottle kind, handled with care, reaches all the way down to the particles the next unit is about.
+
+## A misreading to avoid
+
+It is easy to believe that a number with many digits comes from a good measurement. Digital instruments encourage the belief, because they always look sure of themselves.
+
+Suppose a kitchen balance shows 102.48 g for a standard mass stamped 100.00 g. Set the standard on the pan ten times and the display might run from 102.47 to 102.49. Every reading has five figures and they agree beautifully, and every one of them is wrong by about two and a half percent. The digits on the display describe how finely the instrument reports and how well it repeats itself. They say nothing about whether it is right. Only the standard mass revealed that.
+
+The same mistake happens on paper. Divide 25.0 g by 3.0 mL and the calculator offers 8.333333333. Copying that down claims that you know a density to within a billionth of a gram per milliliter, from a volume you knew to the nearest tenth of a milliliter. The honest value is 8.3 g/mL.
+
+So ask two questions of any number, your own included. What was it checked against? That is the question about accuracy. And which measurement behind it was the least certain? That one decides how many of its digits deserve to be there.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. Write units on every line.
+
+1. Classify each sample, and name one test that would support your choice: black coffee that has run through a paper filter, the helium in a balloon, orange juice with pulp, baking soda, and a coin made of copper and nickel. Two of the five should turn out to be uniform mixtures.
+2. A buret is marked every 0.1 mL. To how many decimal places should it be read? Write a reasonable reading for a liquid level just past the 23.4 mL mark. It should have four significant figures.
+3. One inch of rain, 1.00 in, falls on one acre, 4047 m^2^. Find the volume of water in liters, starting from area times depth. The total should be a little over 100,000 L. If yours is off by a power of ten, check the conversion from cubic meters to liters.
+4. The air in a city holds 35 µg of fine particles in each cubic meter, and an adult breathes about 11 m^3^ of air a day. How many milligrams of particles is that in a year? Expect something between 100 and 200 mg. Which number limits the significant figures?
+5. A crown is said to be pure gold, which has a density of 19.3 g/cm^3^. Its mass is 965 g, and it pushes aside 61 mL of water. Find the volume that 965 g of pure gold would have, and compare. Could a mistake in reading the water level explain the difference?
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 1.2, Phases and Classification of Matter](https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter), and [Section 1.3, Physical and Chemical Properties](https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties), for kinds of matter and kinds of change;
+- [Section 1.4, Measurements](https://openstax.org/books/chemistry-2e/pages/1-4-measurements), for SI units, volume and density;
+- [Section 1.5, Measurement Uncertainty, Accuracy, and Precision](https://openstax.org/books/chemistry-2e/pages/1-5-measurement-uncertainty-accuracy-and-precision), for significant figures;
+- [Section 1.6, Mathematical Treatment of Measurement Results](https://openstax.org/books/chemistry-2e/pages/1-6-mathematical-treatment-of-measurement-results), for dimensional analysis.
+
+The [schedule](../schedule.qmd) shows how the units follow one another, and the [resources page](../resources/index.qmd) lists the course's free materials.
+
+## Where this goes next
+
+The oil film hinted that matter comes in pieces a nanometer or so across. [Unit 2](unit-02.qmd) takes up those pieces: what atoms are built from, how the periodic table organizes them, how compounds are named, and how chemists count particles far too small to see. Counting them turns out to be one more conversion factor. The *mole* links a mass you can weigh to a number of atoms you never could count, and it slots into a chain of units exactly as density did here.

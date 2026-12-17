@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="t d">
+<title id="t">Formal charges rank the possible drawings</title>
+<desc id="d">Three drawings of N, N, O in a row. Triple then single bond: formal charges 0, +1, −1, the best. Two double bonds: −1, +1, 0, also contributes. Single then triple bond: −2, +1, +1, unlikely.</desc>
+<rect x="0.5" y="0.5" width="679" height="419" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Formal charges rank the possible drawings</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Three ways to place the 16 valence electrons of nitrous oxide, N<tspan dy="2.86" font-size="11">2</tspan><tspan dy="-2.86">O, with every octet complete</tspan></text>
+<line x1="109.0" y1="116.4" x2="167.0" y2="116.4" stroke="#1c1b19" stroke-width="2.2"/>
+<line x1="109.0" y1="122.0" x2="167.0" y2="122.0" stroke="#1c1b19" stroke-width="2.2"/>
+<line x1="109.0" y1="127.6" x2="167.0" y2="127.6" stroke="#1c1b19" stroke-width="2.2"/>
+<line x1="201.0" y1="122.0" x2="259.0" y2="122.0" stroke="#1c1b19" stroke-width="2.2"/>
+<text x="92.0" y="130.6" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1c1b19" text-anchor="middle" font-weight="bold">N</text>
+<circle cx="72.0" cy="126.2" r="2.3" fill="#1c1b19"/>
+<circle cx="72.0" cy="117.8" r="2.3" fill="#1c1b19"/>
+<text x="92.0" y="172.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#57544d" text-anchor="middle" font-weight="bold">0</text>
+<text x="184.0" y="130.6" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1c1b19" text-anchor="middle" font-weight="bold">N</text>
+<text x="184.0" y="172.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#2f6d49" text-anchor="middle" font-weight="bold">+1</text>
+<text x="276.0" y="130.6" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1c1b19" text-anchor="middle" font-weight="bold">O</text>
+<circle cx="271.8" cy="102.0" r="2.3" fill="#1c1b19"/>
+<circle cx="280.2" cy="102.0" r="2.3" fill="#1c1b19"/>
+<circle cx="296.0" cy="117.8" r="2.3" fill="#1c1b19"/>
+<circle cx="296.0" cy="126.2" r="2.3" fill="#1c1b19"/>
+<circle cx="280.2" cy="142.0" r="2.3" fill="#1c1b19"/>
+<circle cx="271.8" cy="142.0" r="2.3" fill="#1c1b19"/>
+<text x="276.0" y="172.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#2f6d49" text-anchor="middle" font-weight="bold">−1</text>
+<text x="368.0" y="104.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#2f6d49" font-weight="bold">Best</text>
+<text x="368.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">Small charges, and the negative one</text>
+<text x="368.0" y="143.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">sits on oxygen, the more</text>
+<text x="368.0" y="161.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">electronegative element.</text>
+<line x1="109.0" y1="222.6" x2="167.0" y2="222.6" stroke="#1c1b19" stroke-width="2.2"/>
+<line x1="109.0" y1="229.4" x2="167.0" y2="229.4" stroke="#1c1b19" stroke-width="2.2"/>
+<line x1="201.0" y1="222.6" x2="259.0" y2="222.6" stroke="#1c1b19" stroke-width="2.2"/>
+<line x1="201.0" y1="229.4" x2="259.0" y2="229.4" stroke="#1c1b19" stroke-width="2.2"/>
+<text x="92.0" y="234.6" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1c1b19" text-anchor="middle" font-weight="bold">N</text>
+<circle cx="74.9" cy="214.8" r="2.3" fill="#1c1b19"/>
+<circle cx="80.8" cy="208.9" r="2.3" fill="#1c1b19"/>
+<circle cx="80.8" cy="243.1" r="2.3" fill="#1c1b19"/>
+<circle cx="74.9" cy="237.2" r="2.3" fill="#1c1b19"/>
+<text x="92.0" y="276.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#7d5a0e" text-anchor="middle" font-weight="bold">−1</text>
+<text x="184.0" y="234.6" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1c1b19" text-anchor="middle" font-weight="bold">N</text>
+<text x="184.0" y="276.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#7d5a0e" text-anchor="middle" font-weight="bold">+1</text>
+<text x="276.0" y="234.6" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1c1b19" text-anchor="middle" font-weight="bold">O</text>
+<circle cx="287.2" cy="208.9" r="2.3" fill="#1c1b19"/>
+<circle cx="293.1" cy="214.8" r="2.3" fill="#1c1b19"/>
+<circle cx="293.1" cy="237.2" r="2.3" fill="#1c1b19"/>
+<circle cx="287.2" cy="243.1" r="2.3" fill="#1c1b19"/>
+<text x="276.0" y="276.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#57544d" text-anchor="middle" font-weight="bold">0</text>
+<text x="368.0" y="208.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#7d5a0e" font-weight="bold">Also contributes</text>
+<text x="368.0" y="229.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">Small charges too, but the negative</text>
+<text x="368.0" y="247.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">one is on nitrogen. The real molecule</text>
+<text x="368.0" y="265.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">is a blend of this and the first.</text>
+<line x1="109.0" y1="330.0" x2="167.0" y2="330.0" stroke="#1c1b19" stroke-width="2.2"/>
+<line x1="201.0" y1="324.4" x2="259.0" y2="324.4" stroke="#1c1b19" stroke-width="2.2"/>
+<line x1="201.0" y1="330.0" x2="259.0" y2="330.0" stroke="#1c1b19" stroke-width="2.2"/>
+<line x1="201.0" y1="335.6" x2="259.0" y2="335.6" stroke="#1c1b19" stroke-width="2.2"/>
+<text x="92.0" y="338.6" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1c1b19" text-anchor="middle" font-weight="bold">N</text>
+<circle cx="87.8" cy="310.0" r="2.3" fill="#1c1b19"/>
+<circle cx="96.2" cy="310.0" r="2.3" fill="#1c1b19"/>
+<circle cx="72.0" cy="334.2" r="2.3" fill="#1c1b19"/>
+<circle cx="72.0" cy="325.8" r="2.3" fill="#1c1b19"/>
+<circle cx="96.2" cy="350.0" r="2.3" fill="#1c1b19"/>
+<circle cx="87.8" cy="350.0" r="2.3" fill="#1c1b19"/>
+<text x="92.0" y="380.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#9a4524" text-anchor="middle" font-weight="bold">−2</text>
+<text x="184.0" y="338.6" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1c1b19" text-anchor="middle" font-weight="bold">N</text>
+<text x="184.0" y="380.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#9a4524" text-anchor="middle" font-weight="bold">+1</text>
+<text x="276.0" y="338.6" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#1c1b19" text-anchor="middle" font-weight="bold">O</text>
+<circle cx="296.0" cy="325.8" r="2.3" fill="#1c1b19"/>
+<circle cx="296.0" cy="334.2" r="2.3" fill="#1c1b19"/>
+<text x="276.0" y="380.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#9a4524" text-anchor="middle" font-weight="bold">+1</text>
+<text x="368.0" y="312.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#9a4524" font-weight="bold">Unlikely</text>
+<text x="368.0" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">A charge of −2, and a positive charge</text>
+<text x="368.0" y="351.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">on oxygen, beside another positive</text>
+<text x="368.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19">charge.</text>
+<line x1="22.0" y1="181.0" x2="658.0" y2="181.0" stroke="#d8d5cc" stroke-width="1.2"/>
+<line x1="22.0" y1="285.0" x2="658.0" y2="285.0" stroke="#d8d5cc" stroke-width="1.2"/>
+<text x="22.0" y="408.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Colored numbers are formal charges. In each drawing they add up to zero, the charge of the molecule.</text>
+</svg>

@@ -1,0 +1,224 @@
+# Unit 7: Energy, Heat and Coffee-Cup Calorimetry
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The experiments and readings in them are invented for teaching. Specific heat capacities and other constants are ordinary reference values, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+A hiker with cold hands squeezes a plastic pouch. Something inside gives way with a pop, water runs into a white powder, and within a minute the pouch is almost too warm to hold. There is no flame, no battery and no wire. The powder is calcium chloride, and all it did was dissolve.
+
+Where did the heat come from? And if you were designing the pouch, how would you find out how much heat each gram of powder gives? The second question has a pleasantly cheap solution. Two foam cups, a lid and a thermometer are enough to measure it to within a few percent. This unit explains how, beginning with what heat is and how to keep track of which way it flows.
+
+### Why heat is worth measuring
+
+Every chemical change moves energy, and often the energy is the reason for doing it. We burn fuels for heat, eat food for it, and charge batteries to store it. Where the heat is not wanted, it still has to go somewhere, and an engineer who misjudges how much a reaction gives off may end up with a tank that boils.
+
+Heat cannot be seen or weighed, though. What you can see is its effect on something else, usually water. The whole method of this unit comes down to one idea: let the process you care about warm or cool a known mass of water, and read the thermometer. Every energy value in [Unit 8](unit-08.qmd) goes back to measurements of this kind.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- separate a system from its surroundings, and give heat and work the right signs;
+- calculate the work done when a gas expands against a constant pressure;
+- use specific heat capacity to relate heat, mass and temperature change;
+- find the final temperature, or an unknown specific heat, when a hot object meets a cold one;
+- find the heat of a process in solution from a coffee-cup experiment;
+- read a cooling curve, correct it for heat lost, and explain why the correction is needed.
+
+## Words we will use carefully
+
+- **System and surroundings.** The part of the world being studied, and everything else that can trade energy with it.
+- **Heat, $q$.** Energy that moves because of a difference in temperature.
+- **Work, $w$.** Energy that moves when a force pushes something through a distance.
+- **Exothermic and endothermic.** A process that gives heat to its surroundings ($q < 0$), and one that takes heat from them ($q > 0$).
+- **Joule, J.** The SI unit of energy. It takes 4.184 J to warm one gram of water by one degree Celsius. A food *Calorie* is 4184 J.
+- **Specific heat capacity, $c$.** The heat needed to raise one gram of a substance by one degree Celsius.
+- **Calorimeter.** An insulated container used to measure heat.
+- **Cooling curve.** A record of temperature against time after a process, used to correct for heat that leaks away.
+
+## Where the energy goes
+
+### Choosing a system, then keeping the signs straight
+
+Energy is never created or destroyed. If one thing loses it, something else gains it. The bookkeeping goes wrong only when it is unclear whose gain or loss is meant, so begin by choosing the system. For the hot pack, the sensible choice is the calcium chloride and the water it dissolves in. The plastic, the hiker's hands and the air are surroundings.
+
+![The four ways energy can enter or leave a system as heat or as work](../assets/figures/unit-07/heat-and-work-signs.svg){fig-alt="A box marked system with four arrows. Heat in, q positive, as in a cold pack. Heat out, q negative, as in a hot pack. Work done on the system, w positive, as in a bicycle pump. Work done by the system, w negative, as in an engine cylinder."}
+
+Energy crosses the boundary in two ways, as heat and as work, and their sum is the change in the energy of the system:
+
+$$\Delta E = q + w.$$
+
+Signs are written from the system's point of view. Energy coming in is positive and energy going out is negative. The hot pack gives heat away, so its $q$ is negative and the process is *exothermic*. A cold pack draws heat out of a sprained ankle, so its $q$ is positive and the process is *endothermic*.
+
+One detail trips up almost everyone. When an exothermic process happens in water, the thermometer goes *up*, although $q$ for the process is negative. The thermometer is measuring the surroundings of the process, and they gain exactly what the process lost.
+
+### Work done by an expanding gas
+
+In chemistry, work usually means a gas pushing back the air as it expands. If the outside pressure stays at $P$ while the volume changes by $\Delta V$,
+
+$$w = -P\,\Delta V.$$
+
+The minus sign is the same convention at work: a gas that expands does work on its surroundings and loses energy by doing it. Suppose a reaction releases gas that pushes back 2.50 L of air at 1.00 atm. Then
+
+$$w = -(1.00\ \mathrm{atm})(2.50\ \mathrm{L}) \times \frac{101.3\ \mathrm{J}}{1\ \mathrm{L \cdot atm}} = -253\ \mathrm{J}.$$
+
+That is a small amount. It would warm a cup of water by about a quarter of a degree. For processes in solution, where no gas forms, the volume hardly changes and the work can be ignored. Nearly all the energy then travels as heat, and this is what makes a foam cup good enough.
+
+## Heat you can calculate
+
+### Specific heat capacity
+
+Put equal masses of copper and water on identical hot plates, and the copper is too hot to touch while the water is still lukewarm.
+
+![Temperature rise against heat added for 100 g of four substances](../assets/figures/unit-07/warming-lines.svg){fig-alt="Temperature rise of 100 g samples against heat added. Copper climbs steeply to 100 degrees by 3.9 kJ, aluminum reaches 100 degrees at 9.0 kJ, ethanol rises 41 degrees and water only 24 degrees for 10 kJ."}
+
+For each substance the temperature rise is proportional to the heat added, so the graph is a straight line. The steepness differs, and the property behind it is the *specific heat capacity*, $c$. A large value means that a substance takes in a lot of heat for a small rise in temperature. Water has one of the largest values of any common substance, which is why a lake keeps its shores mild in winter and why water is used to cool engines.
+
+| Substance | $c$, J/(g·°C) |
+|---|---|
+| water (liquid) | 4.184 |
+| ethanol | 2.44 |
+| aluminum | 0.897 |
+| titanium | 0.523 |
+| iron | 0.449 |
+| copper | 0.385 |
+| lead | 0.129 |
+
+The heat needed depends on the mass, on the specific heat, and on the change in temperature:
+
+$$q = mc\,\Delta T, \qquad \Delta T = T_\mathrm{final} - T_\mathrm{initial}.$$
+
+To bring a liter of water (1000 g) from 20 °C to a boil takes
+
+$$q = (1000\ \mathrm{g})(4.184\ \mathrm{J/(g \cdot {}^\circ C)})(80\ {}^\circ\mathrm{C}) = 3.35 \times 10^5\ \mathrm{J} = 335\ \mathrm{kJ}.$$
+
+An electric kettle rated at 1500 watts delivers 1500 J each second, so it needs about 223 seconds, a little under four minutes. Time your own kettle and you will find it takes slightly longer, because some of the heat goes into the kettle and the room.
+
+Because only a *difference* in temperature appears, degrees Celsius and kelvins give the same result here. This is one of the few places in the course where you need not convert.
+
+### When hot meets cold
+
+Drop a hot piece of metal into cool water and heat flows from one to the other until their temperatures match. If nothing leaks away, the heat that the metal loses is the heat that the water gains:
+
+$$q_\mathrm{water} = -q_\mathrm{metal}.$$
+
+![Temperatures of a hot aluminum block and cool water as they reach a common value](../assets/figures/unit-07/metal-in-water.svg){fig-alt="Temperature against time. The aluminum block falls from 98.5 to 27.6 degrees Celsius, a drop of 70.9. The water rises from 21.4 to 27.6, a gain of 6.2. Both level off together after about 60 seconds. Each change corresponds to 3.1 kJ."}
+
+In the figure, the block cools by 70.9 °C and the water warms by only 6.2 °C. Yet the energy that moved was the same 3.1 kJ in both cases. There is more water than metal, and each gram of water needs almost five times as much heat per degree. The final temperature is nowhere near halfway between the two starting values. It sits close to the water's, since the water is much the harder of the two to shift.
+
+## Measuring the heat of a process
+
+### The coffee-cup calorimeter
+
+![A coffee-cup calorimeter for a process in solution at constant pressure](../assets/figures/unit-07/coffee-cup-calorimeter.svg){fig-alt="Cutaway of two nested foam cups with a lid, a thermometer and a stirrer. Calcium chloride dissolves in the water. Heat leaves the dissolving salt and stays in the liquid, whose temperature rise is read on the thermometer."}
+
+A coffee-cup calorimeter holds a process in solution while a thermometer records what it does to the temperature of the liquid. Foam conducts heat poorly, so over a few minutes almost all of the heat stays inside. The steps of the reasoning are always the same:
+
+1. the liquid's temperature change gives $q_\mathrm{liquid} = mc\,\Delta T$, where $m$ is the mass of *everything* in the liquid, the dissolved salt included;
+2. the process supplied that heat, so $q_\mathrm{process} = -q_\mathrm{liquid}$;
+3. dividing by the moles of substance gives a value that can be compared with other experiments.
+
+Two approximations are built in. The first treats the dilute solution as if it had the specific heat of water, which is usually good to a few percent. The second ignores the heat that the cup itself takes up. Careful work measures that separately and adds it as a term $C_\mathrm{cup}\,\Delta T$.
+
+The lid is loose, so the process happens at the steady pressure of the room. Heat measured at constant pressure has a name of its own, the *enthalpy change*, $\Delta H$, and it is the subject of the next unit.
+
+### Reading a cooling curve
+
+Which temperature should go into $\Delta T$? The obvious choice is the highest one the thermometer reached. It is a little too low.
+
+![Temperature record for dissolving calcium chloride, with the cooling line extended back to the moment of mixing](../assets/figures/unit-07/cooling-curve.svg){fig-alt="Temperature against time. It is level at 21.5 degrees until mixing at 3.0 minutes, climbs to a highest reading of 28.6, then falls slowly in a straight line. Extended back to 3.0 minutes, that line reads 29.0, a rise of 7.5 degrees."}
+
+The salt takes a couple of minutes to dissolve. All that time the cup is already warmer than the room and is leaking heat. By the time the thermometer peaks, some of the heat has gone. If the salt had dissolved in an instant, the reading would have been higher.
+
+The later part of the curve shows how fast the heat leaks. Once the dissolving is over, the temperature falls along a nearly straight line, because nothing is happening except cooling. Follow that line *backward* to the moment of mixing, and you have the temperature the liquid would have reached if no heat had escaped in the meantime. To read such a graph:
+
+1. use the flat readings before mixing to fix the starting temperature, here 21.5 °C;
+2. draw a straight line through the steady cooling readings, ignoring the peak and everything before it;
+3. extend that line back to the time of mixing, here 3.0 min, and read the temperature there, 29.0 °C;
+4. subtract: $\Delta T$ = 29.0 − 21.5 = 7.5 °C.
+
+The highest reading, 28.6 °C, would have given 7.1 °C, about 5% too small. An error like that always pushes the result in the same direction, so averaging more trials would not remove it. A cold pack gives the mirror image. Its curve drops and then drifts slowly upward as heat leaks in, and the same backward extension corrects it.
+
+## Worked example: what is the block made of?
+
+An unlabeled gray block has a mass of 48.6 g. It is heated in boiling water to 98.5 °C and dropped into 120.0 g of water at 21.4 °C. The temperature settles at 27.6 °C. Which metal in the table could it be?
+
+**Step 1: find the heat gained by the water.** Its temperature rose by 27.6 − 21.4 = 6.2 °C, so
+
+$$q_\mathrm{water} = (120.0\ \mathrm{g})(4.184\ \mathrm{J/(g \cdot {}^\circ C)})(6.2\ {}^\circ\mathrm{C}) = 3.11 \times 10^3\ \mathrm{J}.$$
+
+**Step 2: give the metal the opposite sign.** $q_\mathrm{metal} = -3.11 \times 10^3$ J, and its temperature changed by 27.6 − 98.5 = −70.9 °C.
+
+**Step 3: solve for the specific heat.**
+
+$$c = \frac{q}{m\,\Delta T} = \frac{-3.11 \times 10^3\ \mathrm{J}}{(48.6\ \mathrm{g})(-70.9\ {}^\circ\mathrm{C})} = 0.90\ \mathrm{J/(g \cdot {}^\circ C)}.$$
+
+The table's closest entry is aluminum, at 0.897.
+
+**Checking the result.** The two minus signs cancel, as they must, because a specific heat is always positive. The result has two significant figures, and the culprit is the 6.2 °C rise: subtracting two nearby temperatures left only two digits. This is the lesson of the metal ring in [Unit 1](unit-01.qmd) again. To do better, use less water, so that the rise is larger. The next most likely metal, titanium, has a value of 0.523, so two figures are plenty to tell them apart.
+
+## Worked example: how much heat is in a hot pack?
+
+In the experiment behind the cooling curve, 4.50 g of calcium chloride dissolved in 100.0 g of water, and the corrected temperature rise was 7.5 °C. How much heat is released for each mole of CaCl~2~?
+
+**Step 1: find the heat gained by the liquid.** Its mass is 100.0 + 4.50 = 104.5 g:
+
+$$q_\mathrm{liquid} = (104.5\ \mathrm{g})(4.184\ \mathrm{J/(g \cdot {}^\circ C)})(7.5\ {}^\circ\mathrm{C}) = 3.28 \times 10^3\ \mathrm{J} = 3.28\ \mathrm{kJ}.$$
+
+**Step 2: turn it around.** The dissolving salt lost what the liquid gained, so $q = -3.28$ kJ.
+
+**Step 3: divide by the moles.** The molar mass is 110.98 g/mol, so 4.50 g is 0.04055 mol, and
+
+$$\frac{-3.28\ \mathrm{kJ}}{0.04055\ \mathrm{mol}} = -81\ \mathrm{kJ/mol}.$$
+
+**Checking the result.** The negative sign says that heat was released, which agrees with a warm cup. The accepted value is −81.3 kJ/mol, so the foam cups did well. The uncorrected peak would have given −77 kJ/mol.
+
+As for where the heat comes from, two things happen when the salt dissolves. Pulling the ions of the solid apart costs energy. Surrounding each ion with water molecules, which are strongly attracted to its charge, releases energy. For calcium chloride the second amount is larger, and the difference is what warms the hiker's hands. For the salts used in cold packs it is the other way around.
+
+### The same reasoning in a new setting: the energy in a peanut
+
+A student sets fire to a 0.62 g peanut under a metal can holding 150. g of water. The water warms from 21.0 °C to 35.4 °C. The package says that peanuts supply 5.67 food Calories per gram, or 23.7 kJ/g. How do the two compare?
+
+The container and the process are different, and the peanut burns in air and not in the water. But the water is still doing the measuring:
+
+$$q_\mathrm{water} = (150.\ \mathrm{g})(4.184\ \mathrm{J/(g \cdot {}^\circ C)})(14.4\ {}^\circ\mathrm{C}) = 9.04\ \mathrm{kJ},$$
+
+$$\frac{9.04\ \mathrm{kJ}}{0.62\ \mathrm{g}} = 15\ \mathrm{kJ/g}.$$
+
+This is only about 60% of the label's value. The package is not lying. In the foam cup, the process took place inside the liquid, and the heat had almost nowhere else to go. Here most of the flame's heat rose past the can into the room, and some went into the metal. Food laboratories burn the sample in a sealed steel vessel that sits completely under water, which closes that escape route. Whenever a calorimetry result looks too small, ask first where the rest of the heat could have gone.
+
+## A misreading to avoid
+
+In ordinary speech, "heat" and "temperature" are used for the same thing. In chemistry, mixing them up leads to wrong predictions.
+
+Compare a cup of tea at 80 °C with a bathtub of water at 40 °C, in a bathroom at 20 °C. The tea has the higher temperature. But as each one cools to room temperature, 250 g of tea gives off about 63 kJ, while 150 kg of bath water gives off about 12,600 kJ, two hundred times as much. The bath would warm the room noticeably. The tea would not.
+
+Temperature says how energetic the molecules are on average, as [Unit 6](unit-06.qmd) explained, and it decides which way heat will flow. Heat is the quantity that flows, and it also depends on how much stuff there is and what it is made of. A spark from a grinding wheel can be at 1000 °C and land on your hand unnoticed, because it holds so little heat.
+
+The words themselves can help. An object *has* a temperature. It does not "have" heat any more than a river has a splash. Heat is energy on its way from one place to another.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. Decide on the system first, and predict the sign before you calculate.
+
+1. How much heat does a 1.20 kg iron pan take in as it warms from 22 °C to 180 °C? Expect between 80 and 90 kJ.
+2. You stir 20.0 g of milk at 5.0 °C into 250. g of coffee at 80.0 °C. Treat both as water and ignore the cup. Find the final temperature. Before calculating, decide whether it will be nearer 80 °C or nearer 5 °C.
+3. When 10.0 g of urea, CO(NH~2~)~2~, dissolves in 90.0 g of water, the temperature falls from 21.0 °C to a corrected value of 14.9 °C. Find the heat per mole of urea. The sign should be positive, and the size about one fifth of calcium chloride's.
+4. On a cooling curve, two substances were mixed at 2.0 min. On the straight part of the curve the readings are 31.2 °C at 6.0 min and 30.6 °C at 9.0 min. What temperature should be used for the moment of mixing? It must be higher than either reading.
+5. A gas in a cylinder absorbs 850 J of heat and expands by 3.40 L against a constant pressure of 1.00 atm. Find the work and the change in energy of the gas. The change should be positive but smaller than 850 J.
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 5.1, Energy Basics](https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics), for heat, temperature and specific heat;
+- [Section 5.2, Calorimetry](https://openstax.org/books/chemistry-2e/pages/5-2-calorimetry), for coffee-cup and other calorimeters;
+- [Section 5.3, Enthalpy](https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy), whose opening covers heat, work and the sign convention.
+
+The [resources page](../resources/index.qmd) lists the course's free materials.
+
+## Where this goes next
+
+You can now put a number on the heat of any process that will run in a cup. Many will not. Nobody wants to burn propane in a coffee cup, and some reactions are too slow, or too messy, to measure at all. [Unit 8](unit-08.qmd) shows how to get their heats anyway. It attaches a fixed amount of heat to a balanced equation, and then adds and subtracts equations until the one you want appears.

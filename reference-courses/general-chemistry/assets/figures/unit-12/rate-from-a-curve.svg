@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 432" width="680" height="432" role="img" aria-labelledby="t d">
+<title id="t">The rate is the steepness of the curve, and it keeps changing</title>
+<desc id="d">Dye concentration falls from 10.0 micromolar along a curve that flattens. A tangent at the start is steep, 0.150 micromolar per second. A tangent at 60 seconds, where 4.07 remains, is shallower, 0.061 micromolar per second.</desc>
+<rect x="0.5" y="0.5" width="679" height="431" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">The rate is the steepness of the curve, and it keeps changing</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">A blue food dye losing its color after bleach is added</text>
+<line x1="80.0" y1="84.0" x2="80.0" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="80.0" y1="350.0" x2="80.0" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="80.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">0</text>
+<line x1="193.6" y1="84.0" x2="193.6" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="193.6" y1="350.0" x2="193.6" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="193.6" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">40</text>
+<line x1="307.2" y1="84.0" x2="307.2" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="307.2" y1="350.0" x2="307.2" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="307.2" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">80</text>
+<line x1="420.8" y1="84.0" x2="420.8" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="420.8" y1="350.0" x2="420.8" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="420.8" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">120</text>
+<line x1="534.4" y1="84.0" x2="534.4" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="534.4" y1="350.0" x2="534.4" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="534.4" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">160</text>
+<line x1="648.0" y1="84.0" x2="648.0" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="648.0" y1="350.0" x2="648.0" y2="355.0" stroke="#6b6862" stroke-width="1"/>
+<text x="648.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">200</text>
+<line x1="80.0" y1="350.0" x2="648.0" y2="350.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="75.0" y1="350.0" x2="80.0" y2="350.0" stroke="#6b6862" stroke-width="1"/>
+<text x="71.0" y="354.6" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0</text>
+<line x1="80.0" y1="301.6" x2="648.0" y2="301.6" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="75.0" y1="301.6" x2="80.0" y2="301.6" stroke="#6b6862" stroke-width="1"/>
+<text x="71.0" y="306.2" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">2</text>
+<line x1="80.0" y1="253.3" x2="648.0" y2="253.3" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="75.0" y1="253.3" x2="80.0" y2="253.3" stroke="#6b6862" stroke-width="1"/>
+<text x="71.0" y="257.9" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">4</text>
+<line x1="80.0" y1="204.9" x2="648.0" y2="204.9" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="75.0" y1="204.9" x2="80.0" y2="204.9" stroke="#6b6862" stroke-width="1"/>
+<text x="71.0" y="209.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">6</text>
+<line x1="80.0" y1="156.5" x2="648.0" y2="156.5" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="75.0" y1="156.5" x2="80.0" y2="156.5" stroke="#6b6862" stroke-width="1"/>
+<text x="71.0" y="161.1" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">8</text>
+<line x1="80.0" y1="108.2" x2="648.0" y2="108.2" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="75.0" y1="108.2" x2="80.0" y2="108.2" stroke="#6b6862" stroke-width="1"/>
+<text x="71.0" y="112.8" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">10</text>
+<line x1="80.0" y1="350.0" x2="648.0" y2="350.0" stroke="#6b6862" stroke-width="1.3"/>
+<line x1="80.0" y1="84.0" x2="80.0" y2="350.0" stroke="#6b6862" stroke-width="1.3"/>
+<text x="364.0" y="390.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">Time after mixing (s)</text>
+<text x="47.5" y="217.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 47.5 217.0)">Dye concentration (µM)</text>
+<polyline points="80.0,108.2 86.3,116.1 92.6,123.8 98.9,131.2 105.2,138.4 111.6,145.3 117.9,152.0 124.2,158.5 130.5,164.8 136.8,170.9 143.1,176.7 149.4,182.4 155.7,187.9 162.0,193.2 168.4,198.4 174.7,203.3 181.0,208.1 187.3,212.8 193.6,217.3 199.9,221.6 206.2,225.8 212.5,229.9 218.8,233.9 225.2,237.7 231.5,241.3 237.8,244.9 244.1,248.4 250.4,251.7 256.7,254.9 263.0,258.0 269.3,261.0 275.6,264.0 282.0,266.8 288.3,269.5 294.6,272.1 300.9,274.7 307.2,277.2 313.5,279.6 319.8,281.9 326.1,284.1 332.4,286.3 338.8,288.3 345.1,290.4 351.4,292.3 357.7,294.2 364.0,296.0 370.3,297.8 376.6,299.5 382.9,301.2 389.2,302.8 395.6,304.3 401.9,305.8 408.2,307.3 414.5,308.7 420.8,310.0 427.1,311.3 433.4,312.6 439.7,313.8 446.0,315.0 452.4,316.2 458.7,317.3 465.0,318.3 471.3,319.4 477.6,320.4 483.9,321.4 490.2,322.3 496.5,323.2 502.8,324.1 509.2,324.9 515.5,325.8 521.8,326.6 528.1,327.3 534.4,328.1 540.7,328.8 547.0,329.5 553.3,330.2 559.6,330.8 566.0,331.4 572.3,332.0 578.6,332.6 584.9,333.2 591.2,333.7 597.5,334.3 603.8,334.8 610.1,335.3 616.4,335.8 622.8,336.2 629.1,336.7 635.4,337.1 641.7,337.6 648.0,338.0" fill="none" stroke="#2a5d7b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="80.0,108.2 210.6,275.0" fill="none" stroke="#9a4524" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="80.0" cy="108.2" r="6.0" fill="#cf8560" stroke="#9a4524" stroke-width="1.8"/>
+<polyline points="142.5,195.6 375.4,316.6" fill="none" stroke="#2f6d49" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="250.4" cy="251.7" r="6.0" fill="#82b598" stroke="#2f6d49" stroke-width="1.8"/>
+<text x="148.2" y="125.1" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#9a4524" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">at the start: 0.150 µM/s</text>
+<text x="295.8" y="226.7" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2f6d49" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">at 60 s: 0.061 µM/s</text>
+<text x="295.8" y="245.7" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#2f6d49" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">with 4.07 µM left</text>
+<text x="398.1" y="166.2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d">At 60 s, 41% of the dye is left,</text>
+<text x="398.1" y="184.2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d">and the rate is 41% of what it</text>
+<text x="398.1" y="202.2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#57544d">was at the start.</text>
+<text x="22.0" y="420.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Straight lines are tangents. They touch the curve at one point and show its slope there.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" role="img" aria-labelledby="t d">
+  <title id="t">The pendulum and the three things you can change</title>
+  <desc id="d">A pendulum pulled aside from the vertical. Its length is measured from the pivot to the center of the bob, and the release angle is measured from the vertical. The length is varied from 0.20 to 1.20 meters, the mass from 50 to 500 grams and the release angle from 5 to 90 degrees, one at a time.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="419" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">The pendulum and the three things you can change</text>
+  <line x1="98" y1="88" x2="216" y2="88" stroke="#55524c" stroke-width="6"/>
+  <line x1="172" y1="92" x2="172" y2="358" stroke="#8a8780" stroke-width="1.3" stroke-dasharray="5 5"/>
+  <polyline points="65.9,291.55 76.3,296.74 86.95,301.39 97.83,305.48 108.91,309.01 120.15,311.97 131.53,314.35 143.02,316.13 154.58,317.33 166.19,317.93 177.81,317.93 189.42,317.33 200.98,316.13 212.47,314.35 223.85,311.97 235.09,309.01 246.17,305.48 257.05,301.39 267.7,296.74 278.1,291.55" fill="none" stroke="#8a8780" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+  <circle cx="172" cy="318" r="15" fill="#fdfcfa" stroke="#8a8780" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <circle cx="65.9" cy="291.55" r="15" fill="#fdfcfa" stroke="#8a8780" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <line x1="172" y1="92" x2="278.1" y2="291.55" stroke="#1c1b19" stroke-width="2"/>
+  <circle cx="278.1" cy="291.55" r="15" fill="#dce9f8" stroke="#1f6fc4" stroke-width="2"/>
+  <circle cx="278.1" cy="291.55" r="2.4" fill="#1c1b19"/>
+  <circle cx="172" cy="92" r="3.6" fill="#1c1b19"/>
+  <line x1="200.02" y1="98.71" x2="296.22" y2="274.66" stroke="#55524c" stroke-width="1.3"/>
+  <polygon points="299.29,280.28 293.02,275.32 298.5,272.32" fill="#55524c"/>
+  <polygon points="196.95,93.09 203.22,98.06 197.74,101.05" fill="#55524c"/>
+  <text x="256.12" y="172.51" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">length <tspan font-style="italic">L</tspan>, to the</text>
+  <text x="256.12" y="189.51" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">center of the bob</text>
+  <polyline points="172,174 176.01,173.9 180,173.61 183.98,173.12 187.93,172.44 191.84,171.56 195.7,170.5 199.51,169.25 203.25,167.81 206.91,166.2 210.5,164.4" fill="none" stroke="#55524c" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="162" y="178" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">release angle <tspan font-style="italic">θ</tspan></text>
+  <text x="40" y="392" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">One full swing is out, across and back again.</text>
+  <text x="436" y="108" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">Change one thing at a time</text>
+  <text x="436" y="144" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">Length</text>
+  <text x="436" y="162" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">0.20 to 1.20 m, released at 5°</text>
+  <text x="436" y="198" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">Mass</text>
+  <text x="436" y="216" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">50 to 500 g, 0.80 m long, at 5°</text>
+  <text x="436" y="252" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19" font-weight="bold">Release angle</text>
+  <text x="436" y="270" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">5° to 90°, 0.80 m long</text>
+  <text x="436" y="320" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">Measure</text>
+  <text x="436" y="342" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">the period: the time for one</text>
+  <text x="436" y="359" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">full swing</text>
+</svg>

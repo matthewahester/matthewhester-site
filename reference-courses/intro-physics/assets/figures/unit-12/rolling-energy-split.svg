@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 370" width="680" height="370" role="img" aria-labelledby="t d">
+  <title id="t">How a rolling object shares its energy</title>
+  <desc id="d">Shares of kinetic energy at the bottom of an 0.80 meter high ramp. A sliding block puts all of it into moving along and reaches 3.96 meters per second. A solid sphere puts 71 percent into moving along and 29 into turning, 3.35. A disk 67 and 33, 3.23. A hoop 50 and 50, 2.80.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="369" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">How a rolling object shares its energy</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">All released from rest at a height of 0.80 m</text>
+  <text x="150" y="84" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">moving along</text>
+  <rect x="242" y="73" width="14" height="13" rx="2" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.4"/>
+  <text x="290" y="84" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">turning</text>
+  <rect x="342" y="73" width="14" height="13" rx="2" fill="#f7e2d6" stroke="#c4571f" stroke-width="1.4"/>
+  <text x="606" y="84" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">speed at bottom</text>
+  <text x="136" y="129" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">sliding block</text>
+  <rect x="150" y="106" width="380" height="36" rx="0" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.6" class="ok"/>
+  <text x="340" y="129" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">100%</text>
+  <text x="606" y="129" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">3.96 m/s</text>
+  <text x="136" y="187" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">solid sphere</text>
+  <rect x="150" y="164" width="270.43" height="36" rx="0" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.6" class="ok"/>
+  <text x="285.71" y="187" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">71%</text>
+  <rect x="422.43" y="164" width="107.57" height="36" rx="0" fill="#f7e2d6" stroke="#c4571f" stroke-width="1.6" class="ok"/>
+  <text x="475.71" y="187" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">29%</text>
+  <text x="606" y="187" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">3.35 m/s</text>
+  <text x="136" y="245" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">solid disk</text>
+  <rect x="150" y="222" width="252.33" height="36" rx="0" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.6" class="ok"/>
+  <text x="276.67" y="245" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">67%</text>
+  <rect x="404.33" y="222" width="125.67" height="36" rx="0" fill="#f7e2d6" stroke="#c4571f" stroke-width="1.6" class="ok"/>
+  <text x="466.67" y="245" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">33%</text>
+  <text x="606" y="245" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">3.23 m/s</text>
+  <text x="136" y="303" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="end" fill="#1c1b19">hoop</text>
+  <rect x="150" y="280" width="189" height="36" rx="0" fill="#dce9f8" stroke="#1f6fc4" stroke-width="1.6" class="ok"/>
+  <text x="245" y="303" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">50%</text>
+  <rect x="341" y="280" width="189" height="36" rx="0" fill="#f7e2d6" stroke="#c4571f" stroke-width="1.6" class="ok"/>
+  <text x="435" y="303" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" font-weight="bold">50%</text>
+  <text x="606" y="303" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">2.80 m/s</text>
+  <text x="150" y="350" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">Mass and radius do not appear. Only the shape matters.</text>
+</svg>

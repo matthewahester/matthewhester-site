@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 428" width="680" height="428" role="img" aria-labelledby="t d">
+<title id="t">Dropping x is safe only when little of the reactant reacts</title>
+<desc id="d">Percent reacted against C divided by K, on a log scale from 10 to 10,000. The exact curve falls from 27% to 1%. The shortcut reads 32% at 10 and then merges with it. Both are below 5% once C/K passes about 400.</desc>
+<rect x="0.5" y="0.5" width="679" height="427" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Dropping x is safe only when little of the reactant reacts</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">For one reactant giving two products, <tspan font-style="italic">K</tspan> = <tspan font-style="italic">x</tspan><tspan dy="-4.68" font-size="11">2</tspan><tspan dy="4.68"> / (</tspan><tspan font-style="italic">C</tspan> − <tspan font-style="italic">x</tspan>)</text>
+<line x1="84.0" y1="84.0" x2="84.0" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="84.0" y1="352.0" x2="84.0" y2="357.0" stroke="#6b6862" stroke-width="1"/>
+<text x="84.0" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">10</text>
+<line x1="272.0" y1="84.0" x2="272.0" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="272.0" y1="352.0" x2="272.0" y2="357.0" stroke="#6b6862" stroke-width="1"/>
+<text x="272.0" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">100</text>
+<line x1="460.0" y1="84.0" x2="460.0" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="460.0" y1="352.0" x2="460.0" y2="357.0" stroke="#6b6862" stroke-width="1"/>
+<text x="460.0" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">1000</text>
+<line x1="648.0" y1="84.0" x2="648.0" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="648.0" y1="352.0" x2="648.0" y2="357.0" stroke="#6b6862" stroke-width="1"/>
+<text x="648.0" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">10,000</text>
+<line x1="84.0" y1="352.0" x2="648.0" y2="352.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="352.0" x2="84.0" y2="352.0" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="356.6" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0</text>
+<line x1="84.0" y1="313.7" x2="648.0" y2="313.7" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="313.7" x2="84.0" y2="313.7" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="318.3" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">5</text>
+<line x1="84.0" y1="275.4" x2="648.0" y2="275.4" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="275.4" x2="84.0" y2="275.4" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="280.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">10</text>
+<line x1="84.0" y1="237.1" x2="648.0" y2="237.1" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="237.1" x2="84.0" y2="237.1" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="241.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">15</text>
+<line x1="84.0" y1="198.9" x2="648.0" y2="198.9" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="198.9" x2="84.0" y2="198.9" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="203.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">20</text>
+<line x1="84.0" y1="160.6" x2="648.0" y2="160.6" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="160.6" x2="84.0" y2="160.6" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="165.2" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">25</text>
+<line x1="84.0" y1="122.3" x2="648.0" y2="122.3" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="122.3" x2="84.0" y2="122.3" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="126.9" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">30</text>
+<line x1="84.0" y1="84.0" x2="648.0" y2="84.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="84.0" x2="84.0" y2="84.0" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="88.6" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">35</text>
+<line x1="84.0" y1="352.0" x2="648.0" y2="352.0" stroke="#6b6862" stroke-width="1.3"/>
+<line x1="84.0" y1="84.0" x2="84.0" y2="352.0" stroke="#6b6862" stroke-width="1.3"/>
+<text x="366.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle"><tspan font-style="italic">C</tspan> / <tspan font-style="italic">K</tspan>, the starting concentration divided by the equilibrium constant</text>
+<text x="51.5" y="218.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 51.5 218.0)">Reactant that reacts (%)</text>
+<rect x="385.2" y="84.0" width="262.8" height="268.0" rx="0" fill="#dfeee5"/>
+<line x1="84.0" y1="313.7" x2="648.0" y2="313.7" stroke="#2f6d49" stroke-width="1.6" stroke-dasharray="5 4"/>
+<polyline points="84.0,109.9 88.7,116.7 93.4,123.4 98.1,129.9 102.8,136.2 107.5,142.3 112.2,148.3 116.9,154.0 121.6,159.7 126.3,165.1 131.0,170.4 135.7,175.6 140.4,180.6 145.1,185.4 149.8,190.2 154.5,194.8 159.2,199.2 163.9,203.6 168.6,207.8 173.3,211.9 178.0,215.8 182.7,219.7 187.4,223.5 192.1,227.1 196.8,230.6 201.5,234.1 206.2,237.4 210.9,240.7 215.6,243.8 220.3,246.9 225.0,249.9 229.7,252.8 234.4,255.6 239.1,258.3 243.8,261.0 248.5,263.6 253.2,266.1 257.9,268.5 262.6,270.9 267.3,273.2 272.0,275.4 276.7,277.6 281.4,279.7 286.1,281.8 290.8,283.8 295.5,285.7 300.2,287.6 304.9,289.4 309.6,291.2 314.3,292.9 319.0,294.6 323.7,296.2 328.4,297.8 333.1,299.3 337.8,300.8 342.5,302.3 347.2,303.7 351.9,305.1 356.6,306.4 361.3,307.7 366.0,308.9 370.7,310.2 375.4,311.3 380.1,312.5 384.8,313.6 389.5,314.7 394.2,315.8 398.9,316.8 403.6,317.8 408.3,318.8 413.0,319.7 417.7,320.6 422.4,321.5 427.1,322.4 431.8,323.2 436.5,324.0 441.2,324.8 445.9,325.6 450.6,326.4 455.3,327.1 460.0,327.8 464.7,328.5 469.4,329.1 474.1,329.8 478.8,330.4 483.5,331.0 488.2,331.6 492.9,332.2 497.6,332.8 502.3,333.3 507.0,333.8 511.7,334.4 516.4,334.9 521.1,335.3 525.8,335.8 530.5,336.3 535.2,336.7 539.9,337.2 544.6,337.6 549.3,338.0 554.0,338.4 558.7,338.8 563.4,339.1 568.1,339.5 572.8,339.9 577.5,340.2 582.2,340.5 586.9,340.9 591.6,341.2 596.3,341.5 601.0,341.8 605.7,342.1 610.4,342.4 615.1,342.6 619.8,342.9 624.5,343.2 629.2,343.4 633.9,343.7 638.6,343.9 643.3,344.1 648.0,344.3" fill="none" stroke="#9a4524" stroke-width="2.6" stroke-dasharray="7 4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="84.0,145.1 88.7,150.1 93.4,155.0 98.1,159.8 102.8,164.5 107.5,169.1 112.2,173.6 116.9,178.0 121.6,182.3 126.3,186.5 131.0,190.7 135.7,194.7 140.4,198.7 145.1,202.6 149.8,206.4 154.5,210.1 159.2,213.7 163.9,217.2 168.6,220.7 173.3,224.1 178.0,227.4 182.7,230.6 187.4,233.8 192.1,236.9 196.8,239.9 201.5,242.8 206.2,245.7 210.9,248.5 215.6,251.2 220.3,253.9 225.0,256.5 229.7,259.0 234.4,261.5 239.1,263.9 243.8,266.2 248.5,268.5 253.2,270.8 257.9,272.9 262.6,275.1 267.3,277.1 272.0,279.2 276.7,281.1 281.4,283.0 286.1,284.9 290.8,286.7 295.5,288.5 300.2,290.2 304.9,291.9 309.6,293.5 314.3,295.1 319.0,296.7 323.7,298.2 328.4,299.7 333.1,301.1 337.8,302.5 342.5,303.9 347.2,305.2 351.9,306.5 356.6,307.7 361.3,308.9 366.0,310.1 370.7,311.3 375.4,312.4 380.1,313.5 384.8,314.6 389.5,315.6 394.2,316.6 398.9,317.6 403.6,318.6 408.3,319.5 413.0,320.4 417.7,321.3 422.4,322.1 427.1,322.9 431.8,323.8 436.5,324.5 441.2,325.3 445.9,326.1 450.6,326.8 455.3,327.5 460.0,328.2 464.7,328.8 469.4,329.5 474.1,330.1 478.8,330.7 483.5,331.3 488.2,331.9 492.9,332.5 497.6,333.0 502.3,333.5 507.0,334.1 511.7,334.6 516.4,335.0 521.1,335.5 525.8,336.0 530.5,336.4 535.2,336.9 539.9,337.3 544.6,337.7 549.3,338.1 554.0,338.5 558.7,338.9 563.4,339.3 568.1,339.6 572.8,340.0 577.5,340.3 582.2,340.6 586.9,340.9 591.6,341.3 596.3,341.6 601.0,341.9 605.7,342.1 610.4,342.4 615.1,342.7 619.8,343.0 624.5,343.2 629.2,343.5 633.9,343.7 638.6,343.9 643.3,344.2 648.0,344.4" fill="none" stroke="#2a5d7b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="136.4" y="151.4" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#9a4524" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">shortcut, dropping <tspan font-style="italic">x</tspan></text>
+<text x="119.8" y="249.4" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#2a5d7b" font-weight="bold" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">exact</text>
+<text x="398.4" y="122.3" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2f6d49" font-weight="bold">Safe: less than 5% reacts,</text>
+<text x="398.4" y="141.3" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2f6d49" font-weight="bold">and the two curves agree</text>
+<text x="398.4" y="160.3" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2f6d49" font-weight="bold">to within about 2.5%.</text>
+<text x="88.8" y="330.7" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#2f6d49" stroke="#fdfdfc" stroke-width="4" stroke-linejoin="round" paint-order="stroke">5% line</text>
+<text x="22.0" y="416.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Left of the shaded region, keep <tspan font-style="italic">x</tspan> and solve the quadratic equation.</text>
+</svg>

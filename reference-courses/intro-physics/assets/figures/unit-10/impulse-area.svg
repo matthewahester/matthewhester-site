@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" role="img" aria-labelledby="t d">
+  <title id="t">Two landings with the same impulse</title>
+  <desc id="d">Net force against time for a 65 kilogram person landing at 3.5 meters per second. With stiff legs the force peaks at 7.1 kilonewtons and lasts 0.05 seconds. With bent knees it peaks at 1.4 kilonewtons and lasts 0.25 seconds. The two areas are equal, 228 newton seconds.</desc>
+  <rect class="bg" x="0.5" y="0.5" width="679" height="409" rx="8" fill="#fdfcfa" stroke="#d8d6d0" stroke-width="1"/>
+  <text x="24" y="32" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" fill="#1c1b19" font-weight="bold">Two landings with the same impulse</text>
+  <text x="24" y="53" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#55524c">A 65.0 kg person lands at 3.50 m/s and comes to rest</text>
+  <line x1="72" y1="76" x2="72" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="166.67" y1="76" x2="166.67" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="261.33" y1="76" x2="261.33" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="356" y1="76" x2="356" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="450.67" y1="76" x2="450.67" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="545.33" y1="76" x2="545.33" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="640" y1="76" x2="640" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="352" x2="640" y2="352" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="283" x2="640" y2="283" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="214" x2="640" y2="214" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="145" x2="640" y2="145" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="76" x2="640" y2="76" stroke="#e6e3dc" stroke-width="1" class="g"/>
+  <line x1="72" y1="352" x2="640" y2="352" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <line x1="72" y1="76" x2="72" y2="352" stroke="#8a8780" stroke-width="1.3" class="g"/>
+  <text x="72" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.00</text>
+  <text x="166.67" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.05</text>
+  <text x="261.33" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.10</text>
+  <text x="356" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.15</text>
+  <text x="450.67" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.20</text>
+  <text x="545.33" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.25</text>
+  <text x="640" y="369" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#55524c">0.30</text>
+  <text x="64" y="356" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">0</text>
+  <text x="64" y="287" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">2</text>
+  <text x="64" y="218" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">4</text>
+  <text x="64" y="149" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">6</text>
+  <text x="64" y="80" font-family="Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#55524c">8</text>
+  <text x="356" y="390" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19">time (s)</text>
+  <text x="32" y="214" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#1c1b19" transform="rotate(-90 32 214)">net upward force (kN)</text>
+  <polygon points="72,352 72,352 79.89,349.42 87.78,346.85 95.67,344.29 103.56,341.75 111.44,339.24 119.33,336.76 127.22,334.33 135.11,331.94 143,329.61 150.89,327.34 158.78,325.14 166.67,323.01 174.56,320.96 182.44,319 190.33,317.13 198.22,315.35 206.11,313.67 214,312.1 221.89,310.64 229.78,309.29 237.67,308.06 245.56,306.95 253.44,305.96 261.33,305.1 269.22,304.37 277.11,303.76 285,303.29 292.89,302.96 300.78,302.75 308.67,302.68 316.56,302.75 324.44,302.96 332.33,303.29 340.22,303.76 348.11,304.37 356,305.1 363.89,305.96 371.78,306.95 379.67,308.06 387.56,309.29 395.44,310.64 403.33,312.1 411.22,313.67 419.11,315.35 427,317.13 434.89,319 442.78,320.96 450.67,323.01 458.56,325.14 466.44,327.34 474.33,329.61 482.22,331.94 490.11,334.33 498,336.76 505.89,339.24 513.78,341.75 521.67,344.29 529.56,346.85 537.44,349.42 545.33,352 545.33,352" fill="#dce9f8" fill-opacity="0.85" class="ok"/>
+  <polyline points="72,352 79.89,349.42 87.78,346.85 95.67,344.29 103.56,341.75 111.44,339.24 119.33,336.76 127.22,334.33 135.11,331.94 143,329.61 150.89,327.34 158.78,325.14 166.67,323.01 174.56,320.96 182.44,319 190.33,317.13 198.22,315.35 206.11,313.67 214,312.1 221.89,310.64 229.78,309.29 237.67,308.06 245.56,306.95 253.44,305.96 261.33,305.1 269.22,304.37 277.11,303.76 285,303.29 292.89,302.96 300.78,302.75 308.67,302.68 316.56,302.75 324.44,302.96 332.33,303.29 340.22,303.76 348.11,304.37 356,305.1 363.89,305.96 371.78,306.95 379.67,308.06 387.56,309.29 395.44,310.64 403.33,312.1 411.22,313.67 419.11,315.35 427,317.13 434.89,319 442.78,320.96 450.67,323.01 458.56,325.14 466.44,327.34 474.33,329.61 482.22,331.94 490.11,334.33 498,336.76 505.89,339.24 513.78,341.75 521.67,344.29 529.56,346.85 537.44,349.42 545.33,352" fill="none" stroke="#1f6fc4" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="72,352 72,352 73.58,339.1 75.16,326.23 76.73,313.43 78.31,300.73 79.89,288.18 81.47,275.8 83.04,263.64 84.62,251.71 86.2,240.06 87.78,228.71 89.36,217.71 90.93,207.07 92.51,196.82 94.09,187.01 95.67,177.64 97.24,168.76 98.82,160.37 100.4,152.52 101.98,145.2 103.56,138.46 105.13,132.3 106.71,126.74 108.29,121.8 109.87,117.49 111.44,113.83 113.02,110.81 114.6,108.46 116.18,106.78 117.76,105.76 119.33,105.42 120.91,105.76 122.49,106.78 124.07,108.46 125.64,110.81 127.22,113.83 128.8,117.49 130.38,121.8 131.96,126.74 133.53,132.3 135.11,138.46 136.69,145.2 138.27,152.52 139.84,160.37 141.42,168.76 143,177.64 144.58,187.01 146.16,196.82 147.73,207.07 149.31,217.71 150.89,228.71 152.47,240.06 154.04,251.71 155.62,263.64 157.2,275.8 158.78,288.18 160.36,300.73 161.93,313.43 163.51,326.23 165.09,339.1 166.67,352 166.67,352" fill="#f7e2d6" fill-opacity="0.85" class="ok"/>
+  <polyline points="72,352 73.58,339.1 75.16,326.23 76.73,313.43 78.31,300.73 79.89,288.18 81.47,275.8 83.04,263.64 84.62,251.71 86.2,240.06 87.78,228.71 89.36,217.71 90.93,207.07 92.51,196.82 94.09,187.01 95.67,177.64 97.24,168.76 98.82,160.37 100.4,152.52 101.98,145.2 103.56,138.46 105.13,132.3 106.71,126.74 108.29,121.8 109.87,117.49 111.44,113.83 113.02,110.81 114.6,108.46 116.18,106.78 117.76,105.76 119.33,105.42 120.91,105.76 122.49,106.78 124.07,108.46 125.64,110.81 127.22,113.83 128.8,117.49 130.38,121.8 131.96,126.74 133.53,132.3 135.11,138.46 136.69,145.2 138.27,152.52 139.84,160.37 141.42,168.76 143,177.64 144.58,187.01 146.16,196.82 147.73,207.07 149.31,217.71 150.89,228.71 152.47,240.06 154.04,251.71 155.62,263.64 157.2,275.8 158.78,288.18 160.36,300.73 161.93,313.43 163.51,326.23 165.09,339.1 166.67,352" fill="none" stroke="#c4571f" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="170.45" y="127.75" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">stiff legs: stopped in 0.050 s,</text>
+  <text x="170.45" y="145.75" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">average 4.55 kN</text>
+  <text x="356" y="270.93" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">bent knees: stopped in 0.25 s,</text>
+  <text x="356" y="288.93" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1c1b19">average 0.91 kN</text>
+  <text x="403.33" y="196.75" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" fill="#1c1b19" font-weight="bold">Each area is 228 N·s.</text>
+</svg>

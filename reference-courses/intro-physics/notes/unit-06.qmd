@@ -1,0 +1,227 @@
+# Unit 6: Friction, Inclined Planes and Connected Systems
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course. An AI model wrote them. The situations and measurements in them are invented for teaching; constants such as typical coefficients of friction are ordinary reference values, and no text is copied from a published book or website.
+:::
+
+## The question this unit answers
+
+You lean on a heavy crate and nothing happens. You lean harder, and still nothing. Then, all at once, it lurches forward, and you find it easier to keep it moving than it was to start it. Somewhere else a car sits safely on a steep street all summer and slides down the same street in January. What is friction doing in each case, and how large can it get?
+
+This unit answers four questions. How does friction behave before an object slips, and how does it behave afterward? Why is it worth tilting your axes on a ramp? What decides whether something on a slope stays or slides? And how do you handle two objects that are tied together and must move as one?
+
+### Why friction is worth understanding
+
+Friction has a poor reputation. It wears out bearings, heats up machines and wastes fuel. But without it you could not walk, hold a pencil, tie a knot or stop a bicycle. A nail stays in a board because of friction. Surgeons tie knots that hold because of friction, and your knees work well because there is so little of it.
+
+It is also the force students most often get wrong, because it adjusts. A weight is always $mg$. Friction can be zero, or a little, or a lot, depending on what else is happening. Once you know the two rules that govern it, ramps and connected systems become careful exercises in the method of Unit 5.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- tell static friction from kinetic friction, and decide which one applies;
+- use $f_s \le \mu_s N$ as a limit and $f_k = \mu_k N$ as a value, and say why the difference matters;
+- split a weight into parts along a ramp and into it;
+- find the steepest angle at which an object stays put, and its acceleration when it slides;
+- draw a separate diagram for each of two connected objects and solve for their shared acceleration and the tension;
+- decide the direction of friction by asking which way the surfaces would slip.
+
+## Words we will use carefully
+
+- **Friction.** The part of a surface's push that acts along the surface. The normal force is the part at a right angle to it.
+- **Static friction, $f_s$.** Friction between surfaces that are not slipping over each other. It takes whatever size is needed to prevent slipping, up to a maximum.
+- **Kinetic friction, $f_k$.** Friction between surfaces that are slipping. For many dry surfaces it stays nearly the same at any ordinary speed.
+- **Coefficient of friction, $\mu$.** A number without a unit that compares friction with the normal force for a pair of surfaces. There are two: $\mu_s$ for static and $\mu_k$ for kinetic. The letter is the Greek mu.
+- **Inclined plane.** A flat surface tilted at an angle, such as a ramp.
+- **Connected system.** Two or more objects joined so that their motions are linked, for example by a string.
+- **Light string.** A string whose mass is small enough to ignore. Its tension is then the same all along it.
+- **Ideal pulley.** A pulley whose mass and friction are small enough to ignore. It changes the direction of a string without changing its tension.
+
+## Two kinds of friction
+
+### Static friction adjusts itself
+
+A crate of mass 20.0 kg rests on a level floor, with $\mu_s = 0.45$ and $\mu_k = 0.30$. Push it sideways with a force that grows slowly from zero. The figure shows the friction force at each moment.
+
+![Friction on a crate as the horizontal push increases](../assets/figures/unit-06/friction-against-push.svg){fig-alt="Friction against push for a 20.0 kg crate. While it is at rest friction equals the push, up to 88.2 N, where the crate is about to slip. Once it slides, friction drops to a steady 58.8 N."}
+
+On the left, the crate is at rest. Its acceleration is zero, so the friction must equal your push. Push with 20 N and the friction is 20 N. Push with 60 N and the friction is 60 N. Stop pushing and the friction is zero. Static friction does not have one value. It responds.
+
+It cannot respond without limit. The surfaces can hold only so hard, and the largest static friction is proportional to the normal force that presses them together:
+
+$$f_s \le \mu_s N.$$
+
+For this crate $N = mg = 196$ N, so the limit is $(0.45)(196) = 88.2$ N. The sign in that formula is "less than or equal to", and it carries the meaning. Only at the edge of slipping does static friction equal $\mu_s N$.
+
+### Kinetic friction is steady
+
+Once the crate slips, the rule changes. Kinetic friction has a definite value,
+
+$$f_k = \mu_k N,$$
+
+which is $(0.30)(196) = 58.8$ N here. Push with 90 N or with 150 N, and it is 58.8 N either way. Anything beyond that is net force and speeds the crate up. Because $\mu_k$ is usually smaller than $\mu_s$, the friction drops the moment slipping starts. That is why the crate lurches, and why it takes less force to keep it moving than to start it.
+
+The table lists typical coefficients. Real values vary with the finish, the dirt and the moisture on the surfaces, so treat them as rough guides.
+
+| Surfaces | $\mu_s$ | $\mu_k$ |
+|---|---|---|
+| rubber on dry concrete | 1.0 | 0.8 |
+| rubber on wet concrete | 0.7 | 0.5 |
+| wood on wood | 0.4 | 0.3 |
+| shoe on ice | 0.1 | 0.05 |
+| healthy human joint | 0.02 | 0.02 |
+
+Two facts about these rules surprise people. Friction does not depend much on the area of contact: a brick slides about as easily on its face as on its edge. Touching surfaces meet only at tiny high spots, and spreading the same load over a larger face presses each spot less. Nor does kinetic friction depend much on speed. These are good approximations for dry, hard surfaces, not laws of nature. Tires, skin and wet surfaces break them.
+
+### Which way does friction point?
+
+Friction acts along the surface, in the direction that opposes *slipping*. That is not always the direction that opposes motion. When you walk, your back foot pushes backward on the floor. Without friction the foot would slip backward, so friction on the foot points forward. Friction is what moves you. The same is true of the driven wheels of a car.
+
+So ask: if this surface suddenly became ice, which way would the object slide over it? Friction points the other way.
+
+### Pull the crate or push it?
+
+Because friction depends on the normal force, and the normal force depends on every vertical push and pull, the direction of your effort matters. Take the 20.0 kg crate again and use a force of 100 N, angled at 30° to the horizontal.
+
+*Pull up and forward.* The upward part, $100\sin 30^\circ = 50$ N, carries some of the load, so the normal force falls to $196 - 50 = 146$ N. The largest static friction is now $(0.45)(146) = 65.7$ N. The forward part of the pull is $100\cos 30^\circ = 86.6$ N, which is more, and the crate slides.
+
+*Push down and forward.* The same 50 N now presses the crate into the floor, and the normal force rises to 246 N. The largest static friction is $(0.45)(246) = 111$ N. The forward part is still 86.6 N, which is no longer enough. The crate does not move.
+
+The same strength at the same angle gives two different outcomes, and the only change is the sign of one component. Movers who tilt a heavy box slightly toward themselves and pull, instead of leaning down on it and pushing, are using this, whether they put it in these words or not.
+
+## Inclined planes
+
+### Tilt your axes
+
+On a ramp, an object that moves at all moves along the slope. If your axes are level and upright, the acceleration has two components and so does the normal force, and every equation is messy. If you tilt the axes so that $x$ points down the slope and $y$ points away from it, the acceleration lies along one axis, and only the weight needs to be split.
+
+![A block on a 25° ramp with its weight split along tilted axes](../assets/figures/unit-06/tilted-axes.svg){fig-alt="A 5.00 kg block on a 25° ramp. Its 49.0 N weight splits into 20.7 N down the ramp and 44.4 N into the ramp. Normal force 44.4 N points away from the ramp; friction 13.3 N points up the slope."}
+
+The angle between the weight and the line into the ramp equals the angle of the ramp. You can check that with two extreme cases. On a level surface the weight points straight into the surface, so the angle is zero, like the slope. On a vertical wall the weight points along the surface, so the angle is 90°, like the slope. The components are therefore
+
+$$\text{along the ramp: } mg\sin\theta, \qquad \text{into the ramp: } mg\cos\theta.$$
+
+Sine goes with the part along the ramp, and cosine with the part pressing into it. The object does not leave the ramp or sink into it, so $a_y = 0$ and
+
+$$N = mg\cos\theta.$$
+
+The normal force is less than the weight, and it shrinks as the ramp gets steeper. That matters, because friction depends on it.
+
+### Will it slip?
+
+Put a block on a board and slowly raise one end. The pull along the slope, $mg\sin\theta$, grows, while the normal force shrinks. At first static friction matches the pull. The block is on the edge of slipping when the pull equals the largest friction available:
+
+$$mg\sin\theta = \mu_s mg\cos\theta, \qquad\text{so}\qquad \tan\theta = \mu_s.$$
+
+The mass cancels. A full box and an empty one slip at the same angle if their surfaces are the same. And you have a way to measure $\mu_s$ with a protractor: the tangent of the slipping angle is the coefficient. If $\mu_s = 0.40$ for wood on wood, the angle is $\tan^{-1}(0.40) = 21.8^\circ$.
+
+### Sliding down
+
+If the angle is steeper than that, the block slides, and the friction is kinetic. Along the slope,
+
+$$mg\sin\theta - \mu_k mg\cos\theta = ma, \qquad\text{so}\qquad a = g(\sin\theta - \mu_k\cos\theta).$$
+
+The mass cancels again. With no friction this becomes $a = g\sin\theta$, the prediction you may have tested in [Lab 1](../labs/unit-02.qmd). If the block is sliding *up* the slope, perhaps after a push, friction points down the slope instead and the two terms add. Never put the sign of friction into your memory as part of the formula. Work it out from the direction of slipping each time.
+
+## Connected objects
+
+### One string, one tension
+
+Join two objects with a light string and two things are shared. The string pulls on both ends with the same tension, and as long as it stays tight, the two objects have accelerations of the same size. An ideal pulley changes the direction of the string, but neither the tension nor the size of the acceleration.
+
+![A block on a table joined over a pulley to a hanging block, with both diagrams](../assets/figures/unit-06/connected-blocks.svg){fig-alt="A 4.00 kg block on a table joined over a pulley to a hanging 2.00 kg block. Table block: tension 16.3 N forward, friction 9.80 N back, 39.2 N up and down. Hanging block: tension 16.3 N up, weight 19.6 N down."}
+
+### Two diagrams, two equations
+
+The method is Unit 5 twice.
+
+1. Draw a free-body diagram for each object. Do not draw the tension twice on one object, and do not let one object's weight appear on the other's diagram.
+2. For each object, choose the positive direction along its own motion. If the table block moves right while the hanging block moves down, call right positive for the first and down positive for the second. Then both accelerations are $+a$.
+3. Write the second law for each. You have two equations with two unknowns, $T$ and $a$.
+4. Add the equations. The tension appears once with each sign and drops out, leaving $a$.
+5. Put $a$ back into either equation to find $T$, and use the other one as a check.
+
+Step 4 has a useful meaning. Adding the equations treats the two blocks as one system. The tension is then an internal force, like one hand pulling the other, and it cannot change the motion of the whole. But you still need the separate diagrams if the question asks for the tension.
+
+One warning. The tension is *not* equal to the weight of the hanging block, unless the block has no acceleration. If it were, the net force on the hanging block would be zero and it would never speed up.
+
+## Worked example 1: does the crate stay on the loading ramp?
+
+A 5.00 kg crate is placed at rest on a ramp tilted at 25.0°. The coefficients are $\mu_s = 0.40$ and $\mu_k = 0.30$. Does it stay? If not, how fast does it accelerate, and how long does it take to slide 2.00 m?
+
+**Step 1: find the parts of the weight.** The weight is $(5.00)(9.80) = 49.0$ N.
+
+$$49.0\sin 25.0^\circ = 20.7\ \mathrm{N\ along\ the\ ramp}, \qquad 49.0\cos 25.0^\circ = 44.4\ \mathrm{N\ into\ it}.$$
+
+The normal force is therefore 44.4 N.
+
+**Step 2: compare the pull with the limit.** The largest static friction is $(0.40)(44.4) = 17.8$ N. The pull along the ramp is 20.7 N. Static friction cannot hold it, and the crate slips. You could also compare angles: 25.0° is steeper than 21.8°.
+
+**Step 3: switch to kinetic friction.** $f_k = (0.30)(44.4) = 13.3$ N, up the slope, because the crate slides down.
+
+**Step 4: find the acceleration.**
+
+$$a = \frac{20.7 - 13.3}{5.00} = 1.48\ \mathrm{m/s^2}.$$
+
+**Step 5: find the time.** Starting from rest, $2.00 = \tfrac12 (1.477)t^2$ gives $t = 1.65$ s.
+
+**Checking the result.** The formula agrees: $9.80(\sin 25.0^\circ - 0.30\cos 25.0^\circ) = 1.48$ m/s². The value is well below $g\sin 25^\circ = 4.14$ m/s², as it should be with friction acting. Notice the order of the steps. The static question came first, and only after it failed did kinetic friction enter. If you had gone straight to kinetic friction with a ramp at 18°, the formula would have given a small positive acceleration for a crate that in fact never moves.
+
+## Worked example 2: a hanging block pulls one across a table
+
+A 4.00 kg block on a table is joined by a light string over an ideal pulley to a hanging 2.00 kg block. Between the table and the block $\mu_s = 0.35$ and $\mu_k = 0.25$. Find the acceleration and the tension after the blocks are released.
+
+**Step 1: check that they move.** The normal force on the table block is $(4.00)(9.80) = 39.2$ N, so static friction can supply at most $(0.35)(39.2) = 13.7$ N. The hanging weight is 19.6 N, which is more. The blocks move.
+
+**Step 2: write the second law for each.** Kinetic friction is $(0.25)(39.2) = 9.80$ N.
+
+$$\text{table block: } T - 9.80 = 4.00\,a, \qquad \text{hanging block: } 19.6 - T = 2.00\,a.$$
+
+**Step 3: add the equations.**
+
+$$19.6 - 9.80 = 6.00\,a, \qquad a = 1.63\ \mathrm{m/s^2}.$$
+
+**Step 4: find the tension.** From the table block, $T = 9.80 + (4.00)(1.633) = 16.3$ N.
+
+**Checking the result.** The other equation gives $19.6 - 16.3 = 3.3$ N, and $(2.00)(1.633) = 3.3$ N, so it agrees. The tension is less than the hanging weight of 19.6 N, as it must be for that block to speed up downward. It is more than the friction of 9.80 N, as it must be for the other block to speed up as well. Try the extremes too. If the hanging mass were enormous, the acceleration would approach $g$, as it should. If it were less than 1.40 kg, its weight could not overcome static friction. Step 1 would show that nothing moves, and the equations in step 2, which assume sliding, would not apply.
+
+### The same reasoning in a new setting: a box on the bed of a truck
+
+A box rests on the flat bed of a truck, with $\mu_s = 0.35$ between them. The truck is traveling at 15.0 m/s. What is the shortest distance in which it can stop without the box sliding forward?
+
+When the truck brakes, what slows the box? Only the truck bed touches it, so friction has to do the job, and it points backward. The box is not slipping, so the friction is static, and the most it can be is $\mu_s mg$. The largest deceleration it can give the box is
+
+$$a = \frac{\mu_s mg}{m} = \mu_s g = (0.35)(9.80) = 3.43\ \mathrm{m/s^2}.$$
+
+If the truck slows faster than that, friction cannot slow the box as quickly as the bed slows, and the box slides forward relative to the bed. The shortest safe stop is
+
+$$d = \frac{v^2}{2a} = \frac{(15.0)^2}{2(3.43)} = 32.8\ \mathrm{m}.$$
+
+The mass canceled, so a light box and a heavy box of the same material are equally at risk. A driver with an unstrapped load has to leave more room than the brakes alone would need: at 7.0 m/s² the empty truck could stop in 16.1 m. Straps add a second force and remove the limit.
+
+## A misreading to avoid
+
+The formula $f = \mu N$ is easy to remember, and so people use it every time the word "friction" appears. For a sliding object that is right. For an object at rest it is usually wrong.
+
+Take the 20.0 kg crate again and push it with only 30 N. Using $\mu_s N$ you would say that the friction is 88.2 N. Then the net force would be $30 - 88.2 = -58.2$ N, and the crate would accelerate backward, toward you. Friction would be pushing a resting crate at someone who had just leaned on it. That is absurd, and the mistake is in the first step: 88.2 N is the most that static friction *could* be, not what it *is*. The crate is at rest, so the net force is zero and the friction is 30 N.
+
+For an object at rest, find the friction from the second law, like any unknown force. Then compare it with $\mu_s N$ to see whether the surfaces can supply it. If they can, the object stays. If they cannot, it slips, and only then does $\mu_k N$ give you the value.
+
+## Try it yourself
+
+These are for practice, and nothing here is handed in. Ask first whether anything slips.
+
+1. A 30.0 kg box sits on a level floor with $\mu_s = 0.50$ and $\mu_k = 0.35$. Find the friction force when you push with 100 N, and again when you push with 160 N. Find the acceleration in the second case, which should be a little under 2 m/s². In which case is the friction not a coefficient times the normal force?
+2. A coin on a book begins to slide when the book is tilted to 19°. Find $\mu_s$. It should be about one third. Would a heavier coin of the same metal slip sooner? Give the reason in one sentence.
+3. A skier glides straight down a 20.0° slope with $\mu_k = 0.050$. Ignoring the air, find the acceleration, and the speed after 50.0 m from rest. The speed should be about 17 m/s. Which of your assumptions fails first in real life?
+4. An elevator car of mass 900 kg and a counterweight of mass 800 kg hang from the two ends of a cable over an ideal pulley, with the motor and the brakes off. Find the acceleration and the tension. The tension should lie between the two weights. Why do builders add a counterweight at all?
+5. A box is pushed up a ramp at a steady speed, and later it slides back down by itself. Draw the free-body diagram for each case. In which direction does friction act each time, and in which case is the net force zero?
+
+## Where to read more
+
+These notes are the reading for this unit. The companion lab, [Lab 2: Static and Kinetic Friction on Surfaces](../labs/unit-06.qmd), gives you force-sensor readings for three materials. You will see the peak and the drop from the first figure in measured values, and you will find the coefficients from slopes. If the diagrams still feel uncertain, go back to the five steps in [Unit 5](unit-05.qmd), and to the component rules in [Unit 1](unit-01.qmd).
+
+## Where this goes next
+
+Every path in this unit was straight, so the net force could only speed an object up or slow it down. [Unit 7](unit-07.qmd) bends the path. An object moving in a circle at a steady speed is accelerating all the time, toward the center, and something must supply the force. Static friction does it for a car on a level curve, a tilted normal force does it on a banked one, and gravity does it for the Moon.

@@ -1,0 +1,218 @@
+# Unit 9: Quantum Model and Electronic Structure
+
+::: {.callout-note}
+These notes belong to a synthetic demonstration course and were written by an AI model. The situations in them are invented for teaching. Wavelengths, bond energies and other constants are ordinary reference values, and no text is copied from a published book.
+:::
+
+## The question this unit answers
+
+A pot of salted water boils over on a gas stove. Where the water meets the blue flame, the flame flashes bright yellow. Sea water does the same, and so does soup, and so does a pinch of dry table salt. It is always the same yellow, and a chemist with a good instrument could tell you its wavelength to six figures without ever seeing your stove.
+
+Other elements have colors of their own. Copper turns a flame green, potassium pale violet, and strontium the deep red of a firework. Why should an atom have a color at all, and why never any color but its own? The explanation reaches much further than flames. It tells us how the electrons in an atom are arranged, and most of what is left in this course follows from that arrangement.
+
+### Why a flame is evidence
+
+Nobody can watch an electron inside an atom. What we can do is look at what comes out. When an atom loses energy, it can send that energy away as light, so the color of the light is a report on what happened inside.
+
+Suppose an electron in an atom could have any amount of energy. Then it could lose any amount, and a glowing gas of atoms would shine in every color of the rainbow. It does not. A glowing gas of sodium atoms gives a few sharp colors, and a gas of neon atoms gives a different few. That is a strong hint that the electrons inside have only certain energies to choose from.
+
+## What you will be able to do
+
+By the end of this unit you should be able to:
+
+- convert among the wavelength, frequency and energy of light, for one photon or for a mole;
+- explain what it means for energy to be quantized, and calculate the wavelength of a hydrogen line;
+- say what Bohr's model explains and where it fails;
+- describe an orbital, and use the four quantum numbers to count orbitals and electrons;
+- apply the Pauli principle and Hund's rule to fill orbitals;
+- write electron configurations for atoms and ions, and count unpaired electrons.
+
+## Words we will use carefully
+
+- **Wavelength, $\lambda$, and frequency, $\nu$.** The distance from one crest of a wave to the next, and the number of crests that pass each second. The unit of frequency is the hertz, 1 Hz = 1 s^−1^.
+- **Photon.** A single packet of light.
+- **Quantized.** Allowed to have only certain values, with nothing in between.
+- **Ground state and excited state.** The lowest energy arrangement of an atom's electrons, and any higher one.
+- **Orbital.** A description of where an electron of a certain energy is likely to be found. Each orbital holds two electrons at most.
+- **Shell and subshell.** All the orbitals with the same $n$, and the orbitals within a shell that have the same shape.
+- **Electron configuration.** A list of the subshells an atom uses and the number of electrons in each.
+- **Valence electrons.** The electrons in the outermost shell, which are the ones that other atoms meet.
+
+## Light, and the energy it carries
+
+### A wave with a speed limit
+
+Light travels as a wave, and every kind of light crosses empty space at the same speed, $c = 2.998 \times 10^8$ m/s. Wavelength and frequency are therefore tied together:
+
+$$\lambda\,\nu = c.$$
+
+If the crests are close together, more of them pass each second. The yellow of the salted flame has a wavelength of 589 nm, so its frequency is
+
+$$\nu = \frac{2.998 \times 10^8\ \mathrm{m/s}}{589 \times 10^{-9}\ \mathrm{m}} = 5.09 \times 10^{14}\ \mathrm{s^{-1}}.$$
+
+### A packet with a price
+
+Light also arrives in packets. Each packet is a *photon*, and the energy it carries depends only on its frequency:
+
+$$E = h\nu = \frac{hc}{\lambda}, \qquad h = 6.626 \times 10^{-34}\ \mathrm{J \cdot s}.$$
+
+One photon of the yellow light carries $3.37 \times 10^{-19}$ J. That number is hard to picture, so multiply by Avogadro's number to get the energy of a mole of photons: 203 kJ/mol. It is about the same size as the bond energies in [Unit 8](unit-08.qmd), and that is why light can do chemistry.
+
+![The electromagnetic spectrum, with the visible band enlarged](../assets/figures/unit-09/electromagnetic-spectrum.svg){fig-alt="Spectrum from radio waves, longer than 1 m, through microwave, infrared, visible, ultraviolet and X-ray to gamma rays. The visible band is enlarged: red near 700 nm, 171 kJ per mole of photons, to violet near 400 nm, 299 kJ per mole."}
+
+From left to right in the figure, each photon carries more energy. Photons of radio waves and microwaves carry so little that they can only set molecules turning, which is how a microwave oven warms food. Infrared makes bonds vibrate. Visible and ultraviolet light can move electrons from one level to another. X-rays can knock electrons out of atoms altogether, which is why the person taking your dental X-ray steps behind a screen.
+
+Brightness is a separate matter. A brighter lamp of the same color sends out *more* photons, not stronger ones. Shine red light on clean zinc, as bright as you like, and nothing happens. Shine faint ultraviolet light on it, and electrons leave the metal at once. This *photoelectric effect* helped convince physicists that light comes in packets, because one strong photon can do what a billion weak ones cannot.
+
+## Energy in steps
+
+### The lines of hydrogen
+
+Hydrogen has only one electron, so its light is the easiest to decode. Pass the glow of a hydrogen tube through a prism and you see, instead of a rainbow, four thin lines. Their wavelengths all fit one formula for the energies that the electron may have:
+
+$$E_n = -\frac{2.18 \times 10^{-18}\ \mathrm{J}}{n^2}, \qquad n = 1, 2, 3, \ldots$$
+
+The whole number $n$ labels the level. The electron may have the energy of level 2, or that of level 3, but nothing in between, just as you can stand on one stair or the next one but not at a height between them. The energies are negative because zero stands for an electron that has escaped from the atom, and an electron held by the nucleus has less energy than that.
+
+![Energy levels of hydrogen and the four visible lines they produce](../assets/figures/unit-09/hydrogen-levels.svg){fig-alt="Left, hydrogen energy levels 2 to 6, closer together toward zero, with arrows dropping to level 2 from 3, 4, 5 and 6. Right, the matching lines: 656 nm red, 486 nm blue-green, 434 nm violet and 410 nm violet."}
+
+The lowest level is the *ground state*. Heat, or an electric current through the gas, can lift the electron to a higher level. It soon falls back, and the energy it loses leaves as a single photon. Since only certain drops exist, only certain colors appear.
+
+The process also runs the other way. Cool hydrogen between us and a star removes exactly these colors from the starlight, because it absorbs only photons that fit its steps. Dark lines of this kind told astronomers what stars are made of long before any instrument had left the Earth.
+
+### What Bohr got right, and where his model fails
+
+In 1913 Niels Bohr explained the levels by supposing that the electron circles the nucleus, but only at certain fixed distances. His model gives every line of hydrogen correctly. Its central idea, energy in steps, is still the foundation of the subject. The circles are not.
+
+- The model works only for atoms and ions with a single electron. With helium, which has two, it already fails.
+- It gives no reason why some circles should be allowed and others not.
+- It claims to know exactly where the electron is and how it is moving at the same moment. Nothing as light as an electron can be pinned down in that way, a limit known as the *uncertainty principle*.
+
+What replaced the circles was the discovery that small particles behave like waves, with a wavelength of $h/mv$. For a thrown baseball this is about $10^{-34}$ m, far too small to notice. For an electron moving at 1% of the speed of light it is 0.24 nm, about the size of an atom. Inside an atom, then, an electron has to be treated as a wave. And a wave held in a small space, like the one on a plucked guitar string, can take only certain patterns. Each pattern has its own energy, and that is where the steps come from.
+
+![Where the electron of a hydrogen atom is found: Bohr's orbit and the quantum model](../assets/figures/unit-09/bohr-and-quantum.svg){fig-alt="Curve of the chance of finding hydrogen's electron at each distance. It rises from zero at the nucleus to a peak at 52.9 pm and tails off beyond 200 pm. A dashed line at 52.9 pm marks the single distance that Bohr's model allows."}
+
+The wave does not say where the electron *is*. It gives the chance of finding it in each place. For hydrogen in its ground state the most likely distance from the nucleus is 52.9 pm, which is exactly the radius of Bohr's smallest circle. Yet the electron is often closer, and about a quarter of the time it is more than 100 pm away. This description of where an electron is likely to be found is called an *orbital*. The name is an unlucky one, since an orbital is nothing like an orbit.
+
+## Orbitals and their addresses
+
+### Four quantum numbers
+
+Each electron in an atom is described by four numbers, which work together like the parts of a mailing address.
+
+| Quantum number | Allowed values | What it tells you |
+|---|---|---|
+| principal, $n$ | 1, 2, 3, and so on | the shell: its size, and most of its energy |
+| angular momentum, $\ell$ | 0 up to $n - 1$ | the subshell and its shape: 0 is s, 1 is p, 2 is d, 3 is f |
+| magnetic, $m_\ell$ | $-\ell$ to $+\ell$ | which orbital of the subshell, or its direction in space |
+| spin, $m_s$ | +½ or −½ | which of two spins the electron has |
+
+The limits on the values do most of the work. In the first shell $n = 1$, so $\ell$ can only be 0, and there is a single orbital, 1s. In the second shell $\ell$ can be 0 or 1. That gives one 2s orbital and, because $m_\ell$ can be −1, 0 or +1, three 2p orbitals. The d orbitals first appear in the third shell and the f orbitals in the fourth. There is no 1p orbital and no 2d.
+
+![Shapes of s, p and d orbitals, and how many of each there are in a subshell](../assets/figures/unit-09/orbital-shapes.svg){fig-alt="Orbital shapes. An s orbital is a sphere. The three p orbitals are pairs of lobes along the x, y and z axes. Most d orbitals have four lobes; one is drawn. A subshell holds one s, three p or five d orbitals, for 2, 6 or 10 electrons."}
+
+Counting this way explains the sizes of the shells. The first holds 2 electrons, the second 2 + 6 = 8, and the third 2 + 6 + 10 = 18.
+
+### Two rules for filling
+
+In the ground state, electrons take the lowest energy they can. If nothing else mattered, all 26 electrons of an iron atom would crowd into the 1s orbital. Two rules decide what happens.
+
+- **The Pauli principle.** No two electrons in an atom can have the same four quantum numbers. Within one orbital only the spin is left to differ, so an orbital holds at most two electrons, and their spins must be opposite.
+- **Hund's rule.** When several orbitals have the same energy, electrons go in one to each, with the same spin, before any of them pair up. Strangers boarding a bus do much the same.
+
+The subshells are filled in order of energy. Within a shell, s fills before p, because an s electron spends more of its time close to the nucleus. From the fourth shell on, the shells overlap, and 4s fills before 3d:
+
+1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p, 7s.
+
+There is no need to memorize the list, because the periodic table is built on it. Read the table row by row, like a page. The two columns on the left are an s subshell being filled, the six on the right a p subshell, the ten in the middle a d subshell, and the fourteen set out below an f subshell. The shape of the table, which chemists found by sorting elements on paper, turns out to be a map of electron arrangements.
+
+![Orbital filling for the iron atom, and for the two ions it forms](../assets/figures/unit-09/iron-filling.svg){fig-alt="Left, iron's 26 electrons fill 1s, 2s, 2p, 3s, 3p and 4s with pairs, then 3d with one pair and four unpaired electrons. Right, the Fe 2+ ion has lost its two 4s electrons and has four unpaired; Fe 3+ has five unpaired 3d electrons."}
+
+### From configurations to ions
+
+Sodium has 11 electrons, so its configuration is 1s^2^ 2s^2^ 2p^6^ 3s^1^. The first ten match neon, and it is usual to shorten them to the symbol of that noble gas: [Ne] 3s^1^. The electron outside the neon core is sodium's one *valence electron*.
+
+[Unit 2](unit-02.qmd) asked you to learn that sodium forms Na^+^, magnesium Mg^2+^ and chlorine Cl^−^. Now the pattern explains itself. Sodium's outer electron is far from the nucleus and easily lost, and what remains has the arrangement of neon, which holds its electrons tightly. Magnesium, [Ne] 3s^2^, reaches the same arrangement by losing two. Chlorine, [Ne] 3s^2^ 3p^5^, has one gap in its outer p subshell, and one extra electron fills it and gives the arrangement of argon.
+
+Transition metals hold a surprise. The 4s electrons go in before the 3d electrons, but they are also the first to come out, because in the ion the 3d level is the lower of the two. Iron loses its two 4s electrons to become Fe^2+^. If it loses a third, that one comes from 3d, where one orbital held a pair. This is why iron has two common ions. Two of its neighbors bend the filling order: chromium is [Ar] 4s^1^ 3d^5^ and copper is [Ar] 4s^1^ 3d^10^. Treat these as exceptions worth knowing.
+
+Now the yellow flame can be explained too. The heat of the flame lifts sodium's outer electron from 3s to 3p, and the 589 nm photon is what it gives off on the way back down. Every other element has its levels at other heights, so its colors differ.
+
+## Worked example: can light break a molecule?
+
+The refrigerants once used in most refrigerators, called CFCs, contain C–Cl bonds with a bond energy of 327 kJ/mol. What is the longest wavelength of light whose photons have enough energy to break one?
+
+**Step 1: find the energy for one bond.**
+
+$$\frac{327 \times 10^3\ \mathrm{J/mol}}{6.022 \times 10^{23}\ \mathrm{mol^{-1}}} = 5.43 \times 10^{-19}\ \mathrm{J}.$$
+
+**Step 2: find the wavelength of a photon with that energy.**
+
+$$\lambda = \frac{hc}{E} = \frac{(6.626 \times 10^{-34}\ \mathrm{J \cdot s})(2.998 \times 10^8\ \mathrm{m/s})}{5.43 \times 10^{-19}\ \mathrm{J}} = 3.66 \times 10^{-7}\ \mathrm{m},$$
+
+or 366 nm.
+
+**Checking the result.** 366 nm is in the ultraviolet, just past violet, about where a "black light" lamp shines. It is the *longest* wavelength that will do, because energy rises as wavelength falls. No visible light is strong enough, however bright.
+
+Having enough energy is necessary but not sufficient. The molecule also has to absorb the light, and CFCs absorb well only below about 230 nm. The ozone layer removes that light before it reaches the ground, so down here the molecules last for decades. Only after they have drifted up to the ozone layer does such light reach them. The chlorine atoms set free there attack the ozone itself, and [Unit 12](unit-12.qmd) shows why so few can do so much harm.
+
+## Worked example: naming a line in a distant cloud
+
+An astronomer finds a blue-green line at 486 nm in the light of a glowing cloud of gas. Could it come from hydrogen atoms falling from level 4 to level 2?
+
+**Step 1: find the two energies.**
+
+$$E_4 = -\frac{2.18 \times 10^{-18}\ \mathrm{J}}{4^2} = -1.36 \times 10^{-19}\ \mathrm{J},$$
+
+$$E_2 = -\frac{2.18 \times 10^{-18}\ \mathrm{J}}{2^2} = -5.45 \times 10^{-19}\ \mathrm{J}.$$
+
+**Step 2: subtract, final minus initial.**
+
+$$\Delta E = E_2 - E_4 = -4.09 \times 10^{-19}\ \mathrm{J}.$$
+
+**Step 3: find the wavelength of the photon that carries this energy away.**
+
+$$\lambda = \frac{hc}{|\Delta E|} = \frac{1.986 \times 10^{-25}\ \mathrm{J \cdot m}}{4.09 \times 10^{-19}\ \mathrm{J}} = 4.86 \times 10^{-7}\ \mathrm{m} = 486\ \mathrm{nm}.$$
+
+**Checking the result.** The match is good, and the color agrees with the hydrogen figure. The minus sign belongs to the atom, which lost energy. A wavelength is always positive, so use the size of $\Delta E$. One matching line is a clue and not a proof, since another element might have a line nearby. But if the cloud also shows lines at 656 and 434 nm, there is little room for doubt.
+
+### The same reasoning in a new setting: the iron in blood
+
+Hemoglobin, the protein that carries oxygen in blood, holds its iron as Fe^2+^. In some poisonings part of the iron is oxidized to Fe^3+^, which cannot carry oxygen. How many unpaired electrons does each ion have?
+
+The worked examples followed one electron between levels. Here each ion is in its ground state, and the filling rules do the work. Iron is [Ar] 4s^2^ 3d^6^. Remove the two 4s electrons and Fe^2+^ is [Ar] 3d^6^. Put six electrons into five equal orbitals by Hund's rule, and there is one pair and *four* unpaired electrons. Remove one more and Fe^3+^ is [Ar] 3d^5^, with one electron in each orbital and *five* unpaired.
+
+The count can be tested, because unpaired electrons act as tiny magnets. A substance that has them is drawn weakly toward a magnet and is called *paramagnetic*. Blood that has given up its oxygen is paramagnetic, as your four unpaired electrons predict. When oxygen binds to the iron, the electrons pair up and the effect disappears. Functional MRI, the scan that shows which parts of a brain are active, works by detecting that difference.
+
+## A misreading to avoid
+
+You have seen the atom drawn as a small solar system, with electrons running around the nucleus on neat rings. The picture is on logos, in cartoons, and in a good many schoolbooks. It is easy to remember, and it gets one thing right: the electrons have definite energy levels. Almost everything else that it suggests is wrong.
+
+Electrons do not follow paths. There is no ring at a fixed distance, because an electron in any shell may be found close to the nucleus or far out. Atoms are not flat. And an electron in an s orbital has no angular momentum at all, so it cannot be going around.
+
+The quantum model asks you to give up one question in order to get better replies to others. It will not tell you where an electron is now. It will tell you precisely what energy the electron has, and how likely it is to be in any region you name. When you meet a drawing with rings, read the rings as steps of energy and not as places.
+
+## Try it yourself
+
+These are for practice; nothing here is handed in. Watch the units: nanometers must become meters before they meet $c$.
+
+1. A microwave oven uses radiation with a wavelength of 12.2 cm. Find its frequency, and the energy of a mole of its photons. The energy should be close to 1 J/mol, hundreds of thousands of times too small to break a bond.
+2. Lamps used to kill germs give off ultraviolet light at 254 nm. How much energy does a mole of these photons carry? Compare it with the bond energies in Unit 8, and decide which bonds it could break.
+3. Use the energy formula to show that hydrogen's red line comes from a drop from level 3 to level 2. You should get 656 nm.
+4. Write the configurations of S, Cl^−^ and Ca^2+^. Two of the three should come out the same. How many unpaired electrons does sulfur have?
+5. Which of these sets of quantum numbers are impossible, and why? (a) $n = 2$, $\ell = 2$, $m_\ell = 0$; (b) $n = 3$, $\ell = 1$, $m_\ell = -1$; (c) $n = 4$, $\ell = 0$, $m_\ell = 1$. Only one of the three is allowed.
+
+## Where to read more
+
+For a second explanation and more practice, read these sections of OpenStax *Chemistry 2e*, the course's free textbook:
+
+- [Section 6.1, Electromagnetic Energy](https://openstax.org/books/chemistry-2e/pages/6-1-electromagnetic-energy), for waves, photons and line spectra;
+- [Section 6.2, The Bohr Model](https://openstax.org/books/chemistry-2e/pages/6-2-the-bohr-model), for hydrogen's energy levels;
+- [Section 6.3, Development of Quantum Theory](https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory), for orbitals and quantum numbers;
+- [Section 6.4, Electronic Structure of Atoms](https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations), for filling orbitals and writing configurations.
+
+The [resources page](../resources/index.qmd) lists the course's free materials.
+
+## Where this goes next
+
+You can now write down how the electrons of any element are arranged. [Unit 10](unit-10.qmd) puts the arrangement to work. It explains why atoms shrink as you cross a row of the periodic table, why magnesium gives up two electrons readily but a third only at enormous cost, and what happens when two atoms meet and their outer electrons have to come to terms.

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 446" width="680" height="446" role="img" aria-labelledby="t d">
+<title id="t">Ionization energy climbs across each row, then drops sharply</title>
+<desc id="d">Ionization energy against atomic number, 1 to 20. Peaks at the noble gases: helium 2372, neon 2081, argon 1521 kJ per mole. Low points at lithium 520, sodium 496 and potassium 419. Small dips at boron, oxygen, aluminum and sulfur.</desc>
+<rect x="0.5" y="0.5" width="679" height="445" rx="6" fill="#fdfdfc" stroke="#d8d5cc"/>
+<text x="22.0" y="31.0" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#1c1b19" font-weight="bold">Ionization energy climbs across each row, then drops sharply</text>
+<text x="22.0" y="51.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Energy needed to remove one electron from a gaseous atom, for the first twenty elements</text>
+<line x1="111.0" y1="84.0" x2="111.0" y2="366.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="111.0" y1="366.0" x2="111.0" y2="371.0" stroke="#6b6862" stroke-width="1"/>
+<text x="111.0" y="385.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">1</text>
+<line x1="219.2" y1="84.0" x2="219.2" y2="366.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="219.2" y1="366.0" x2="219.2" y2="371.0" stroke="#6b6862" stroke-width="1"/>
+<text x="219.2" y="385.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">5</text>
+<line x1="354.5" y1="84.0" x2="354.5" y2="366.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="354.5" y1="366.0" x2="354.5" y2="371.0" stroke="#6b6862" stroke-width="1"/>
+<text x="354.5" y="385.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">10</text>
+<line x1="489.7" y1="84.0" x2="489.7" y2="366.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="489.7" y1="366.0" x2="489.7" y2="371.0" stroke="#6b6862" stroke-width="1"/>
+<text x="489.7" y="385.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">15</text>
+<line x1="625.0" y1="84.0" x2="625.0" y2="366.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="625.0" y1="366.0" x2="625.0" y2="371.0" stroke="#6b6862" stroke-width="1"/>
+<text x="625.0" y="385.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="middle">20</text>
+<line x1="84.0" y1="366.0" x2="652.0" y2="366.0" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="366.0" x2="84.0" y2="366.0" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="370.6" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">0</text>
+<line x1="84.0" y1="311.8" x2="652.0" y2="311.8" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="311.8" x2="84.0" y2="311.8" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="316.4" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">500</text>
+<line x1="84.0" y1="257.5" x2="652.0" y2="257.5" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="257.5" x2="84.0" y2="257.5" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="262.1" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">1000</text>
+<line x1="84.0" y1="203.3" x2="652.0" y2="203.3" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="203.3" x2="84.0" y2="203.3" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="207.9" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">1500</text>
+<line x1="84.0" y1="149.1" x2="652.0" y2="149.1" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="149.1" x2="84.0" y2="149.1" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="153.7" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">2000</text>
+<line x1="84.0" y1="94.8" x2="652.0" y2="94.8" stroke="#e6e3dc" stroke-width="1"/>
+<line x1="79.0" y1="94.8" x2="84.0" y2="94.8" stroke="#6b6862" stroke-width="1"/>
+<text x="75.0" y="99.4" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d" text-anchor="end">2500</text>
+<line x1="84.0" y1="366.0" x2="652.0" y2="366.0" stroke="#6b6862" stroke-width="1.3"/>
+<line x1="84.0" y1="84.0" x2="84.0" y2="366.0" stroke="#6b6862" stroke-width="1.3"/>
+<text x="368.0" y="406.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle">Atomic number</text>
+<text x="37.1" y="225.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#1c1b19" text-anchor="middle" transform="rotate(-90 37.1 225.0)">First ionization energy (kJ/mol)</text>
+<polyline points="111.0,223.7 138.1,108.7 165.1,309.6 192.2,268.4 219.2,279.1 246.3,248.2 273.3,213.9 300.4,223.5 327.4,183.7 354.5,140.3 381.5,312.2 408.6,286.0 435.6,303.3 462.7,280.6 489.7,256.2 516.8,257.5 543.8,230.3 570.9,201.0 597.9,320.6 625.0,302.0" fill="none" stroke="#57544d" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="111.0" cy="223.7" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="101.0" y="228.7" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="end" font-weight="bold">H</text>
+<circle cx="138.1" cy="108.7" r="5.0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1.8"/>
+<text x="138.1" y="97.7" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2a5d7b" text-anchor="middle" font-weight="bold">He</text>
+<circle cx="165.1" cy="309.6" r="5.0" fill="#cf8560" stroke="#9a4524" stroke-width="1.8"/>
+<text x="165.1" y="330.6" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#9a4524" text-anchor="middle" font-weight="bold">Li</text>
+<circle cx="192.2" cy="268.4" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="192.2" y="257.4" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">Be</text>
+<circle cx="219.2" cy="279.1" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="219.2" y="300.1" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="246.3" cy="248.2" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="237.3" y="244.2" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="end" font-weight="bold">C</text>
+<circle cx="273.3" cy="213.9" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="273.3" y="202.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">N</text>
+<circle cx="300.4" cy="223.5" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="300.4" y="244.5" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">O</text>
+<circle cx="327.4" cy="183.7" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="318.4" y="179.7" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="end" font-weight="bold">F</text>
+<circle cx="354.5" cy="140.3" r="5.0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1.8"/>
+<text x="354.5" y="129.3" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2a5d7b" text-anchor="middle" font-weight="bold">Ne</text>
+<circle cx="381.5" cy="312.2" r="5.0" fill="#cf8560" stroke="#9a4524" stroke-width="1.8"/>
+<text x="381.5" y="333.2" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#9a4524" text-anchor="middle" font-weight="bold">Na</text>
+<circle cx="408.6" cy="286.0" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="408.6" y="275.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">Mg</text>
+<circle cx="435.6" cy="303.3" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="435.6" y="324.3" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">Al</text>
+<circle cx="462.7" cy="280.6" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="453.7" y="276.6" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="end" font-weight="bold">Si</text>
+<circle cx="489.7" cy="256.2" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="489.7" y="245.2" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">P</text>
+<circle cx="516.8" cy="257.5" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="516.8" y="278.5" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">S</text>
+<circle cx="543.8" cy="230.3" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="534.8" y="226.3" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="end" font-weight="bold">Cl</text>
+<circle cx="570.9" cy="201.0" r="5.0" fill="#7ba6c0" stroke="#2a5d7b" stroke-width="1.8"/>
+<text x="570.9" y="190.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2a5d7b" text-anchor="middle" font-weight="bold">Ar</text>
+<circle cx="597.9" cy="320.6" r="5.0" fill="#cf8560" stroke="#9a4524" stroke-width="1.8"/>
+<text x="597.9" y="341.6" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#9a4524" text-anchor="middle" font-weight="bold">K</text>
+<circle cx="625.0" cy="302.0" r="5.0" fill="#fdfdfc" stroke="#57544d" stroke-width="1.8"/>
+<text x="625.0" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1c1b19" text-anchor="middle" font-weight="bold">Ca</text>
+<text x="384.2" y="113.3" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#2a5d7b">The noble gases (blue) hold</text>
+<text x="384.2" y="131.3" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#2a5d7b">their electrons most tightly.</text>
+<text x="405.9" y="341.1" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#9a4524">The alkali metals (brown)</text>
+<text x="405.9" y="359.1" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#9a4524">give one up most easily.</text>
+<text x="22.0" y="434.0" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#57544d">Small dips at B and Al: a p electron is easier to remove. At O and S: one of a pair is easier to remove.</text>
+</svg>
