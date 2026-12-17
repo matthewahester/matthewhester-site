@@ -65,6 +65,7 @@
   group: "Synthetic STEM reference"
   summary: "Full 15-week algebra and trigonometry mechanics synthetic demonstration course built with governed-courseware-harness: 15 weekly units, 5 ungraded companion CSV practice labs (67,148 words), 67 SVG figures, and 11 datasets at zero textbook cost. No real university, instructor, or graded LMS data stands behind it."
   path: "/intro-physics/"
+  image: "assets/images/course-motifs/marks/intro-physics-mark.webp"
   categories: ["Undergraduate", "Synthetic reference", "Synthetic STEM reference"]
 
 - order: 120
@@ -76,4 +77,5 @@
   group: "Synthetic STEM reference"
   summary: "Full 15-week lecture synthetic demonstration course built with governed-courseware-harness: 15 weekly units (56,630 words), 75 SVG figures, and 58 live-verified OpenStax Chemistry 2e section links under CC BY-NC-SA 4.0. No real university, instructor, or graded LMS data stands behind it."
   path: "/general-chemistry/"
+  image: "assets/images/course-motifs/marks/general-chemistry-mark.webp"
   categories: ["Undergraduate", "Synthetic reference", "Synthetic STEM reference"]

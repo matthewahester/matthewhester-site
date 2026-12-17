@@ -16,7 +16,10 @@ lang: en
 website:
   title: 'Introductory Physics I: Mechanics'
   site-url: https://matthewhester.com/intro-physics/
+  favicon: assets/intro-physics-icon-128.png
   navbar:
+    logo: assets/intro-physics-icon-128.png
+    logo-alt: 'Introductory Physics I inclined plane and pulley mark'
     left:
     - href: index.qmd
       text: Home

@@ -14,9 +14,9 @@ toc: false
      the title block on wide screens.
 
      Card-image policy: the three section links (Teaching / Research /
-     Governed courseware) are text-only blocks under a rule. Intro to
-     Statistics carries its course poster artwork; the two synthetic
-     reference courses use text-only ruled blocks with no placeholder art. -->
+     Governed courseware) are text-only blocks under a rule. All three
+     featured courses carry matched 4:3 course poster plates in the
+     Governed Courseware visual series. -->
 
 ::: {.hero-split}
 
@@ -67,8 +67,8 @@ STEM reference courses built to stress-test `governed-courseware-harness`.
 The [Course Library](courses.qmd) holds the full catalog; graded work and
 section logistics stay in the LMS, never on these public sites.
 
-::: {.course-hero-card-featured}
-[![](assets/images/course-motifs/thumbs/intro-stats-hero-480.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/intro-stats-hero-480.webp 480w, assets/images/course-motifs/thumbs/intro-stats-hero.webp 800w" sizes="(min-width: 992px) 340px, (min-width: 660px) 42vw, 90vw" fig-alt="Course identity hero for Intro to Statistics showing an amber crystal cluster surrounded by introductory statistics graphics including distributions, uncertainty, scatterplots, center and spread, and sampling distributions, with the course title."}](/intro-stats/)
+::: {.course-hero-card .course-hero-card-lead}
+[![](assets/images/course-motifs/thumbs/intro-stats-hero.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/intro-stats-hero-480.webp 480w, assets/images/course-motifs/thumbs/intro-stats-hero.webp 800w, assets/images/course-motifs/thumbs/intro-stats-hero-1400.webp 1400w" sizes="(min-width: 992px) 800px, 94vw" fig-alt="Course identity plate for Intro to Statistics showing a stepped normal distribution with a three-node causal diagram beside regression, group comparison, and meta-analysis figures."}](/intro-stats/)
 
 ::: {.course-hero-card-caption}
 ::: {.course-hero-card-meta}
@@ -85,38 +85,42 @@ all graded work and LMS logistics strictly separated in Blackboard.
 :::
 :::
 
-::: {.reference-course-grid}
+::: {.course-hero-card-grid}
 
-::: {.reference-course-card}
+::: {.course-hero-card}
+[![](assets/images/course-motifs/thumbs/intro-physics-hero-480.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/intro-physics-hero-480.webp 480w, assets/images/course-motifs/thumbs/intro-physics-hero.webp 800w" sizes="(min-width: 992px) 388px, (min-width: 660px) 46vw, 90vw" fig-alt="Course identity plate for Introductory Physics I: Mechanics showing an inclined plane with a sliding block, pulley, and force vectors beside projectile motion, energy accounting, and harmonic wave figures."}](/intro-physics/)
+
+::: {.course-hero-card-caption}
 ::: {.course-hero-card-meta}
 `SYN-PHYS-1410` [Synthetic reference]{.course-status .course-status-synthetic-reference}
 :::
 
-### [Introductory Physics I: Mechanics](/intro-physics/)
+[**Introductory Physics I: Mechanics**](/intro-physics/)
 
 Full 15-week algebra and trigonometry mechanics synthetic demonstration
 course built with `governed-courseware-harness`: 15 weekly units, 5
 ungraded companion CSV practice labs (67,148 words), 67 SVG figures,
 and 11 CSV datasets at zero textbook cost. No real university,
 instructor, or graded LMS data stands behind it.
-
-[Open the reference site](/intro-physics/)
+:::
 :::
 
-::: {.reference-course-card}
+::: {.course-hero-card}
+[![](assets/images/course-motifs/thumbs/general-chemistry-hero-480.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/general-chemistry-hero-480.webp 480w, assets/images/course-motifs/thumbs/general-chemistry-hero.webp 800w" sizes="(min-width: 992px) 388px, (min-width: 660px) 46vw, 90vw" fig-alt="Course identity plate for General Chemistry I showing an Erlenmeyer flask with a tetrahedral molecular model beside enthalpy profile, particle kinetics, and atomic structure figures."}](/general-chemistry/)
+
+::: {.course-hero-card-caption}
 ::: {.course-hero-card-meta}
 `SYN-CHEM-1402` [Synthetic reference]{.course-status .course-status-synthetic-reference}
 :::
 
-### [General Chemistry I](/general-chemistry/)
+[**General Chemistry I**](/general-chemistry/)
 
 Full 15-week lecture synthetic demonstration course built with
 `governed-courseware-harness`: 15 weekly units (56,630 words), 75 SVG
 figures, and 58 live-verified OpenStax *Chemistry 2e* section links under
 `CC BY-NC-SA 4.0`. No real university, instructor, or graded LMS data
 stands behind it.
-
-[Open the reference site](/general-chemistry/)
+:::
 :::
 
 :::

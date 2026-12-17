@@ -68,6 +68,7 @@ checked out as siblings:
 
 Pillow is the only dependency (already used by the other image tools here).
 """
+import argparse
 import math
 import os
 import sys
@@ -115,6 +116,8 @@ MASTERS = [
     ("computational-statistics", os.path.join(HERE, "computational-statistics-icon.png")),
     ("bayesian-modeling", os.path.join(HERE, "bayesian-modeling-icon.png")),
     ("causal-inference", os.path.join(HERE, "causal-inference-icon.png")),
+    ("intro-physics", os.path.join(HERE, "intro-physics-icon.png")),
+    ("general-chemistry", os.path.join(HERE, "general-chemistry-icon.png")),
 ]
 
 
@@ -188,7 +191,20 @@ def make_mark(slug, master_path):
 
 
 def main():
-    missing = [(slug, rel) for slug, rel in MASTERS
+    ap = argparse.ArgumentParser(description="Write optically sized Course Library marks.")
+    ap.add_argument("--only", nargs="+", metavar="SLUG",
+                    help="regenerate only the named course slug(s)")
+    args = ap.parse_args()
+
+    selected = MASTERS
+    if args.only:
+        wanted = set(args.only)
+        selected = [(slug, rel) for slug, rel in MASTERS if slug in wanted]
+        unknown = wanted - {slug for slug, _ in selected}
+        if unknown:
+            raise SystemExit("unknown slug(s): %s" % ", ".join(sorted(unknown)))
+
+    missing = [(slug, rel) for slug, rel in selected
                if not os.path.isfile(os.path.join(ROOT, rel))]
     if missing:
         for slug, rel in missing:
@@ -196,14 +212,14 @@ def main():
         raise SystemExit("No marks written. Check out the course repos beside this one.")
     os.makedirs(MARKS, exist_ok=True)
     print("%-26s %-14s %s" % ("mark", "object, px", "files (KB): 1x, 2x, 3x"))
-    for slug, rel in MASTERS:
+    for slug, rel in selected:
         box, scale, written = make_mark(slug, os.path.join(ROOT, rel))
         print("%-26s %-14s %s" % (
             slug,
             "%.0f x %.0f" % ((box[2] - box[0]) * scale, (box[3] - box[1]) * scale),
             ", ".join("%.1f" % (os.path.getsize(path) / 1024) for path in written)))
     print("%d marks, %d files, in %s" % (
-        len(MASTERS), len(MASTERS) * len(SIZES), os.path.relpath(MARKS, ROOT).replace(os.sep, "/")))
+        len(selected), len(selected) * len(SIZES), os.path.relpath(MARKS, ROOT).replace(os.sep, "/")))
 
 
 if __name__ == "__main__":

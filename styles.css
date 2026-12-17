@@ -514,6 +514,15 @@ main a {
   gap: 1.25rem;
   margin: 1.5rem 0 2.5rem 0;
 }
+/* Full-width stacked lead course card on index.qmd: spans the full 800px
+   column above the two-column reference grid so the live university course
+   reads as the primary showcase while sharing the exact stacked card grammar. */
+.course-hero-card-lead {
+  margin: 1.25rem 0 0 0;
+}
+.course-hero-card-lead + .course-hero-card-grid {
+  margin-top: 1.25rem;
+}
 .course-hero-card {
   border: 1px solid var(--stone-200);
   overflow: hidden;

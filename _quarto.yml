@@ -29,7 +29,11 @@ project:
   # index.qmd and teaching.qmd name in srcset.
   resources:
     - assets/images/course-motifs/thumbs/intro-stats-hero*.webp
+    - assets/images/course-motifs/thumbs/intro-physics-hero*.webp
+    - assets/images/course-motifs/thumbs/general-chemistry-hero*.webp
     - assets/images/course-motifs/marks/intro-stats-mark*.webp
+    - assets/images/course-motifs/marks/intro-physics-mark*.webp
+    - assets/images/course-motifs/marks/general-chemistry-mark*.webp
 website:
   title: "Matt Hester"
   site-url: https://matthewhester.com

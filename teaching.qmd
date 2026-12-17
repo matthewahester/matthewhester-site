@@ -21,7 +21,7 @@ course. All graded work, due dates, rosters, and section logistics live
 in Blackboard, not on the public website.
 
 ::: {.course-hero-card-featured}
-[![](assets/images/course-motifs/thumbs/intro-stats-hero-480.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/intro-stats-hero-480.webp 480w, assets/images/course-motifs/thumbs/intro-stats-hero.webp 800w" sizes="(min-width: 992px) 340px, (min-width: 660px) 42vw, 90vw" fig-alt="Course identity hero for Intro to Statistics showing an amber crystal cluster surrounded by introductory statistics graphics including distributions, uncertainty, scatterplots, center and spread, and sampling distributions, with the course title."}](/intro-stats/)
+[![](assets/images/course-motifs/thumbs/intro-stats-hero-480.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/intro-stats-hero-480.webp 480w, assets/images/course-motifs/thumbs/intro-stats-hero.webp 800w" sizes="(min-width: 992px) 340px, (min-width: 660px) 42vw, 90vw" fig-alt="Course identity plate for Intro to Statistics showing a stepped normal distribution with a three-node causal diagram beside regression, group comparison, and meta-analysis figures."}](/intro-stats/)
 
 ::: {.course-hero-card-caption}
 ::: {.course-hero-card-meta}

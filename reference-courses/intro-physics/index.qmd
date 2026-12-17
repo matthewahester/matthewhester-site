@@ -1,3 +1,5 @@
+![](assets/intro-physics-hero-web-800.webp){srcset="assets/intro-physics-hero-web-800.webp 800w, assets/intro-physics-hero-web.webp 1400w" sizes="(min-width: 1200px) 560px, 92vw" fig-alt="Course identity plate for Introductory Physics I: Mechanics showing an inclined plane with a sliding block, pulley, and force vectors beside projectile motion, energy accounting, and harmonic wave figures." style="display:block; width:100%; max-width:560px; height:auto; margin:0 0 1.5rem 0; border-radius:0;"}
+
 ::: {.course-hero}
 
 # Introductory Physics I: Mechanics

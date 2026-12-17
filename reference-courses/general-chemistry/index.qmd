@@ -1,3 +1,5 @@
+![](assets/general-chemistry-hero-web-800.webp){srcset="assets/general-chemistry-hero-web-800.webp 800w, assets/general-chemistry-hero-web.webp 1400w" sizes="(min-width: 1200px) 560px, 92vw" fig-alt="Course identity plate for General Chemistry I showing an Erlenmeyer flask with a tetrahedral molecular model beside enthalpy profile, particle kinetics, and atomic structure figures." style="display:block; width:100%; max-width:560px; height:auto; margin:0 0 1.5rem 0; border-radius:0;"}
+
 ::: {.course-hero}
 
 # General Chemistry I

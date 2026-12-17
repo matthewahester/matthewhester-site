@@ -14,7 +14,10 @@ lang: en
 website:
   title: General Chemistry I
   site-url: https://matthewhester.com/general-chemistry/
+  favicon: assets/general-chemistry-icon-128.png
   navbar:
+    logo: assets/general-chemistry-icon-128.png
+    logo-alt: 'General Chemistry I Erlenmeyer flask and tetrahedral molecule mark'
     left:
     - href: index.qmd
       text: Home
