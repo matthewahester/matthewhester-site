@@ -68,7 +68,7 @@ The [Course Library](courses.qmd) holds the full catalog; graded work and
 section logistics stay in the LMS, never on these public sites.
 
 ::: {.course-hero-card .course-hero-card-lead}
-[![](assets/images/course-motifs/thumbs/intro-stats-hero.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/intro-stats-hero-480.webp 480w, assets/images/course-motifs/thumbs/intro-stats-hero.webp 800w, assets/images/course-motifs/thumbs/intro-stats-hero-1400.webp 1400w" sizes="(min-width: 992px) 800px, 94vw" fig-alt="Course identity plate for Intro to Statistics showing an inspection lens framing a three-node causal diagram beside regression, group comparison, and meta-analysis figures."}](/intro-stats/)
+[![](assets/images/course-motifs/thumbs/intro-stats-hero-1400.webp){.course-hero-card-img fig-alt="Course identity plate for Intro to Statistics showing an inspection lens framing a three-node causal diagram beside regression, group comparison, and meta-analysis figures."}](/intro-stats/)
 
 ::: {.course-hero-card-caption}
 ::: {.course-hero-card-meta}
@@ -88,7 +88,7 @@ all graded work and LMS logistics strictly separated in Blackboard.
 ::: {.course-hero-card-grid}
 
 ::: {.course-hero-card}
-[![](assets/images/course-motifs/thumbs/intro-physics-hero-480.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/intro-physics-hero-480.webp 480w, assets/images/course-motifs/thumbs/intro-physics-hero.webp 800w" sizes="(min-width: 992px) 388px, (min-width: 660px) 46vw, 90vw" fig-alt="Course identity plate for Introductory Physics I: Mechanics showing an inclined plane with a sliding block, pulley, and force vectors beside projectile motion, energy accounting, and harmonic wave figures."}](/intro-physics/)
+[![](assets/images/course-motifs/thumbs/intro-physics-hero.webp){.course-hero-card-img fig-alt="Course identity plate for Introductory Physics I: Mechanics showing an inclined plane with a sliding block, pulley, and force vectors beside projectile motion, energy accounting, and harmonic wave figures."}](/intro-physics/)
 
 ::: {.course-hero-card-caption}
 ::: {.course-hero-card-meta}
@@ -106,7 +106,7 @@ instructor, or graded LMS data stands behind it.
 :::
 
 ::: {.course-hero-card}
-[![](assets/images/course-motifs/thumbs/general-chemistry-hero-480.webp){.course-hero-card-img srcset="assets/images/course-motifs/thumbs/general-chemistry-hero-480.webp 480w, assets/images/course-motifs/thumbs/general-chemistry-hero.webp 800w" sizes="(min-width: 992px) 388px, (min-width: 660px) 46vw, 90vw" fig-alt="Course identity plate for General Chemistry I showing an Erlenmeyer flask with a tetrahedral molecular model beside enthalpy profile, particle kinetics, and atomic structure figures."}](/general-chemistry/)
+[![](assets/images/course-motifs/thumbs/general-chemistry-hero.webp){.course-hero-card-img fig-alt="Course identity plate for General Chemistry I showing an Erlenmeyer flask with a tetrahedral molecular model beside enthalpy profile, particle kinetics, and atomic structure figures."}](/general-chemistry/)
 
 ::: {.course-hero-card-caption}
 ::: {.course-hero-card-meta}
